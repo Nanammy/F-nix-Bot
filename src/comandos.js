@@ -279,7 +279,7 @@ function fmtMenuMissoes() {
       faixaAtual = faixa;
       r += `\n📍 *Nível ${faixa === null ? '?' : faixa + '–' + (faixa + 49)}*\n`;
     }
-    const chamada = (m.aliases && m.aliases[0]) || norm(m.nome);
+    const chamada = norm(m.nome).split(' ').slice(0,3).join(' ');
     r += `• nv.~${m.nivel || '?'} *${m.nome}* → /missao ${chamada}\n`;
   }
   r += `\n_Nível é recomendado/estimativa; confere no jogo. Missão nova entra na Fase 2 — pede pro Hikary!_`;

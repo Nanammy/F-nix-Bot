@@ -1,9 +1,10 @@
 {
  "cenowa": {
   "aliases": [
+   "dofus cenowa",
    "cenowa"
   ],
-  "nome": "Dofus Cenowa (rota)",
+  "nome": "Dofus Cenowa",
   "nota": "Se o Cenowa de missão fica ligado antes de vender: confere a descrição no jogo.",
   "passos": [
    "Pandala introdutória + Ilha dos Wabbit até a missão final.",
@@ -67,10 +68,11 @@
  },
  "comecar-bem": {
   "aliases": [
+   "comear bem",
    "bien debuter",
    "bien débuter"
   ],
-  "nome": "Começar bem (Bien débuter)",
+  "nome": "Começar bem",
   "nivel": 1,
   "nivelNota": "tutorial de criação; Albuera é faixa 1-15 (guia Papycha)",
   "passos": [
@@ -82,10 +84,11 @@
  },
  "a-caminho-de-albuera": {
   "aliases": [
+   "a caminho de albuera",
    "en route pour albuera",
    "en route pour albuera"
   ],
-  "nome": "A caminho de Albuera (En route pour Albuera)",
+  "nome": "A caminho de Albuera",
   "nivel": 5,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -97,10 +100,11 @@
  },
  "os-indesejaveis-de-albuera": {
   "aliases": [
+   "os indesejveis de albuera",
    "les indesirables d albuera",
    "les indésirables d'albuera"
   ],
-  "nome": "Os indesejáveis de Albuera (Les indésirables d'Albuera)",
+  "nome": "Os indesejáveis de Albuera",
   "nivel": 8,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -113,10 +117,11 @@
  },
  "na-lama-ou-de-pe-ficar-melhor-em-albuera": {
   "aliases": [
+   "na lama ou de p ficar melhor em albuera",
    "dans la boue ou debout",
    "dans la boue ou debout"
   ],
-  "nome": "Na lama ou de pé: ficar melhor em Albuera (Dans la boue ou debout)",
+  "nome": "Na lama ou de pé: ficar melhor em Albuera",
   "nivel": 8,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -128,10 +133,11 @@
  },
  "a-caca-as-bruxas": {
   "aliases": [
+   "a caa s bruxas",
    "la chasse aux sorcieres",
    "la chasse aux sorcières"
   ],
-  "nome": "A caça às bruxas (La chasse aux sorcières)",
+  "nome": "A caça às bruxas",
   "nivel": 12,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -144,10 +150,11 @@
  },
  "limpeza-expressa": {
   "aliases": [
+   "limpeza expressa",
    "nettoyage express",
    "nettoyage express"
   ],
-  "nome": "Limpeza expressa (Nettoyage express)",
+  "nome": "Limpeza expressa",
   "nivel": 12,
   "nivelNota": "repetível; nível não verificado",
   "passos": [
@@ -159,10 +166,11 @@
  },
  "proxima-parada-astrub": {
   "aliases": [
+   "prxima parada astrub",
    "prochain arret astrub",
    "prochain arrêt : astrub !"
   ],
-  "nome": "Próxima parada: Astrub (Prochain arrêt : Astrub !)",
+  "nome": "Próxima parada: Astrub",
   "nivel": 15,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -174,10 +182,11 @@
  },
  "o-kanojedo": {
   "aliases": [
+   "o kanojedo",
    "le kanojedo",
    "le kanojedo"
   ],
-  "nome": "O Kanojedo (Le Kanojedo)",
+  "nome": "O Kanojedo",
   "nivel": 15,
   "nivelNota": "visita do tutorial; troca de classe até nível 40 (fonte)",
   "passos": [
@@ -189,10 +198,11 @@
  },
  "a-descoberta-de-um-destino": {
   "aliases": [
+   "a descoberta de um destino",
    "la decouverte d un destin",
    "la découverte d'un destin"
   ],
-  "nome": "A descoberta de um destino (La découverte d'un destin)",
+  "nome": "A descoberta de um destino",
   "nivel": 15,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -204,10 +214,11 @@
  },
  "devocao-aos-deuses": {
   "aliases": [
+   "devoo aos deuses",
    "devotion aux dieux",
    "dévotion aux dieux"
   ],
-  "nome": "Devoção aos deuses (Dévotion aux dieux)",
+  "nome": "Devoção aos deuses",
   "nivel": 15,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -219,10 +230,11 @@
  },
  "a-lenda-do-cavaleiro-do-outono": {
   "aliases": [
+   "a lenda do cavaleiro do outono",
    "la legende du chevalier de l automne",
    "la légende du chevalier de l'automne"
   ],
-  "nome": "A lenda do Cavaleiro do Outono (La légende du Chevalier de l'Automne)",
+  "nome": "A lenda do Cavaleiro do Outono",
   "nivel": 15,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -234,10 +246,11 @@
  },
  "nos-passos-do-cavaleiro-do-outono": {
   "aliases": [
+   "nos passos do cavaleiro do outono",
    "dans les pas du chevalier de l automne",
    "dans les pas du chevalier de l'automne"
   ],
-  "nome": "Nos passos do Cavaleiro do Outono (Dans les pas du Chevalier de l'Automne)",
+  "nome": "Nos passos do Cavaleiro do Outono",
   "nivel": 15,
   "nivelNota": "missão guarda-chuva; travas de nível mínimo 20/25/30/35/45/50 nas etapas (Papycha)",
   "passos": [
@@ -249,10 +262,11 @@
  },
  "encontro-do-tipo-ratesimo": {
   "aliases": [
+   "encontro do tipo ratsimo",
    "rencontre du ratieme type",
    "rencontre du ratième type"
   ],
-  "nome": "Encontro do tipo ratésimo (Rencontre du ratième type)",
+  "nome": "Encontro do tipo ratésimo",
   "nivel": 15,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -264,10 +278,11 @@
  },
  "a-astrub-de-baixo": {
   "aliases": [
+   "a astrub de baixo",
    "l astrub d en bas",
    "l'astrub d'en bas"
   ],
-  "nome": "A Astrub de baixo (L'Astrub d'en bas)",
+  "nome": "A Astrub de baixo",
   "nivel": 15,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -279,10 +294,11 @@
  },
  "origem-inpiounhecida": {
   "aliases": [
+   "origem inpiounhecida",
    "origine inpiounnue",
    "origine inpiounnue"
   ],
-  "nome": "Origem Inpiounhecida (Origine Inpiounnue)",
+  "nome": "Origem Inpiounhecida",
   "nivel": 18,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -294,10 +310,11 @@
  },
  "a-viagem-para-incarnam": {
   "aliases": [
+   "a viagem para incarnam",
    "le voyage vers incarnam",
    "le voyage vers incarnam"
   ],
-  "nome": "A viagem para Incarnam (Le voyage vers Incarnam)",
+  "nome": "A viagem para Incarnam",
   "nivel": 18,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -309,10 +326,11 @@
  },
  "a-ilha-celeste": {
   "aliases": [
+   "a ilha celeste",
    "l ile celeste",
    "l'île céleste"
   ],
-  "nome": "A ilha Celeste (L'île Céleste)",
+  "nome": "A ilha Celeste",
   "nivel": 18,
   "nivelNota": "após o sucesso dos Pious, a cadeia principal exige nível 20",
   "passos": [
@@ -324,10 +342,11 @@
  },
  "a-revolta-botanica": {
   "aliases": [
+   "a revolta botnica",
    "la revolte botanique",
    "la révolte botanique"
   ],
-  "nome": "A revolta botânica (La révolte botanique)",
+  "nome": "A revolta botânica",
   "nivel": 20,
   "nivelNota": "bloco da lista da Archie; nível 25 pra seguir depois do sucesso",
   "passos": [
@@ -339,10 +358,11 @@
  },
  "a-capina-de-amy-gui-eaumin": {
   "aliases": [
+   "a capina de amy guieaumin",
    "le desherbage d amy gui eaumin",
    "le désherbage d'amy gui-eaumin"
   ],
-  "nome": "A capina de Amy Gui-Eaumin (Le désherbage d'Amy Gui-Eaumin)",
+  "nome": "A capina de Amy Gui-Eaumin",
   "nivel": 20,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -354,10 +374,11 @@
  },
  "ouse-mauvais": {
   "aliases": [
+   "ouse mauvais",
    "osez mauvais",
    "osez mauvais !"
   ],
-  "nome": "Ouse Mauvais (Osez Mauvais !)",
+  "nome": "Ouse Mauvais",
   "nivel": 22,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -369,10 +390,11 @@
  },
  "o-filho-dado-como-desaparecido": {
   "aliases": [
+   "o filho dado como desaparecido",
    "le fils porte disparu",
    "le fils porté disparu"
   ],
-  "nome": "O filho dado como desaparecido (Le fils porté disparu)",
+  "nome": "O filho dado como desaparecido",
   "nivel": 25,
   "nivelNota": "bloco da lista da Archie; nível 30 pra seguir depois do sucesso",
   "passos": [
@@ -384,10 +406,11 @@
  },
  "cuidado-com-as-queimaduras-de-sol": {
   "aliases": [
+   "cuidado com as queimaduras de sol",
    "attention aux coups de soleil",
    "attention aux coups de soleil !"
   ],
-  "nome": "Cuidado com as queimaduras de sol (Attention aux coups de soleil !)",
+  "nome": "Cuidado com as queimaduras de sol",
   "nivel": 25,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -399,10 +422,11 @@
  },
  "um-momento-de-pausa": {
   "aliases": [
+   "um momento de pausa",
    "un moment de coupure",
    "un moment de coupure"
   ],
-  "nome": "Um momento de pausa (Un moment de coupure)",
+  "nome": "Um momento de pausa",
   "nivel": 28,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -414,10 +438,11 @@
  },
  "a-sabotagem-do-astrub-tofu-frit": {
   "aliases": [
+   "a sabotagem do astrub tofu frit",
    "le sabotage d astrub tofu frit",
    "le sabotage d'astrub tofu frit"
   ],
-  "nome": "A sabotagem do Astrub Tofu Frit (Le sabotage d'Astrub Tofu Frit)",
+  "nome": "A sabotagem do Astrub Tofu Frit",
   "nivel": 30,
   "nivelNota": "bloco da lista da Archie; nível 35 pra seguir depois do sucesso",
   "passos": [
@@ -429,10 +454,11 @@
  },
  "a-besta-negra-de-herve-caflip": {
   "aliases": [
+   "a besta negra de herv caflip",
    "la bete noire d herve caflip",
    "la bête noire d'hervé caflip"
   ],
-  "nome": "A besta negra de Hervé Caflip (La bête noire d'Hervé Caflip)",
+  "nome": "A besta negra de Hervé Caflip",
   "nivel": 32,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -444,10 +470,11 @@
  },
  "comida-alternativa": {
   "aliases": [
+   "comida alternativa",
    "nourriture alternative",
    "nourriture alternative"
   ],
-  "nome": "Comida alternativa (Nourriture Alternative)",
+  "nome": "Comida alternativa",
   "nivel": 32,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -459,10 +486,11 @@
  },
  "a-mao-oculta": {
   "aliases": [
+   "a mo oculta",
    "la main occulte",
    "la main occulte"
   ],
-  "nome": "A mão oculta (La main occulte)",
+  "nome": "A mão oculta",
   "nivel": 35,
   "nivelNota": "bloco da lista da Archie; nível 40 pra seguir depois do sucesso",
   "passos": [
@@ -474,10 +502,11 @@
  },
  "a-sombra-do-fanatismo": {
   "aliases": [
+   "a sombra do fanatismo",
    "l ombre du fanatisme",
    "l'ombre du fanatisme"
   ],
-  "nome": "A sombra do fanatismo (L'Ombre du fanatisme)",
+  "nome": "A sombra do fanatismo",
   "nivel": 37,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -489,10 +518,11 @@
  },
  "a-fera-a-espreita-na-sombra": {
   "aliases": [
+   "a fera  espreita na sombra",
    "la bete tapie dans l ombre",
    "la bête tapie dans l'ombre"
   ],
-  "nome": "A fera à espreita na sombra (La bête tapie dans l'ombre)",
+  "nome": "A fera à espreita na sombra",
   "nivel": 40,
   "nivelNota": "bloco da lista da Archie; nível 45 pra seguir depois do sucesso",
   "passos": [
@@ -519,10 +549,11 @@
  },
  "uma-brecha-em-astrub": {
   "aliases": [
+   "uma brecha em astrub",
    "une breche dans astrub",
    "une brèche dans astrub"
   ],
-  "nome": "Uma brecha em Astrub (Une brèche dans Astrub)",
+  "nome": "Uma brecha em Astrub",
   "nivel": 44,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -534,10 +565,11 @@
  },
  "um-prato-exotico": {
   "aliases": [
+   "um prato extico",
    "un mets exotique",
    "un mets exotique"
   ],
-  "nome": "Um prato exótico (Un mets exotique)",
+  "nome": "Um prato exótico",
   "nivel": 30,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -549,10 +581,11 @@
  },
  "na-agua-ate-o-pescoco": {
   "aliases": [
+   "na gua at o pescoo",
    "dans la mer jusqu au cou",
    "dans la mer jusqu'au cou"
   ],
-  "nome": "Na água até o pescoço (Dans la mer jusqu'au cou)",
+  "nome": "Na água até o pescoço",
   "nivel": 35,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -564,10 +597,11 @@
  },
  "as-sombras-do-passado": {
   "aliases": [
+   "as sombras do passado",
    "les ombres du passe",
    "les ombres du passé"
   ],
-  "nome": "As sombras do passado (Les ombres du passé)",
+  "nome": "As sombras do passado",
   "nivel": 45,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -579,10 +613,11 @@
  },
  "o-templo-de-bakara": {
   "aliases": [
+   "o templo de bakara",
    "le temple de bakara",
    "le temple de bakara"
   ],
-  "nome": "O Templo de Bakara (Le Temple de Bakara)",
+  "nome": "O Templo de Bakara",
   "nivel": 48,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -594,10 +629,11 @@
  },
  "o-fim-de-um-reinado": {
   "aliases": [
+   "o fim de um reinado",
    "la fin d un regne",
    "la fin d'un règne"
   ],
-  "nome": "O fim de um reinado (La fin d'un règne)",
+  "nome": "O fim de um reinado",
   "nivel": 50,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -609,10 +645,11 @@
  },
  "o-trabalho-esta-no-pasto": {
   "aliases": [
+   "o trabalho est no pasto",
    "le labeur est dans le pre",
    "le labeur est dans le pré"
   ],
-  "nome": "O trabalho está no pasto (Le labeur est dans le pré)",
+  "nome": "O trabalho está no pasto",
   "nivel": 45,
   "nivelNota": "bloco final da lista da Archie; nível 50 pra seguir depois do sucesso",
   "passos": [
@@ -624,10 +661,11 @@
  },
  "bem-vindo-a-familia-kulteur": {
   "aliases": [
+   "bemvindo  famlia kulteur",
    "bienvenue chez la famille kulteur",
    "bienvenue chez la famille kulteur"
   ],
-  "nome": "Bem-vindo à família Kulteur (Bienvenue chez la famille Kulteur)",
+  "nome": "Bem-vindo à família Kulteur",
   "nivel": 47,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -639,10 +677,11 @@
  },
  "o-segredo-de-orphelia-kulteur": {
   "aliases": [
+   "o segredo de orphlia kulteur",
    "le pot au rose d orphelia kulteur",
    "le pot-au-rose d'orphélia kulteur"
   ],
-  "nome": "O segredo de Orphélia Kulteur (Le pot-au-rose d'Orphélia Kulteur)",
+  "nome": "O segredo de Orphélia Kulteur",
   "nivel": 50,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -654,10 +693,11 @@
  },
  "proteger-e-punir": {
   "aliases": [
+   "proteger e punir",
    "proteger et sevir",
    "protéger et sévir"
   ],
-  "nome": "Proteger e Punir (Protéger et Sévir)",
+  "nome": "Proteger e Punir",
   "nivel": 30,
   "nivelNota": "diária; adversários escalam com teu nível; nível mínimo não verificado",
   "passos": [
@@ -669,10 +709,11 @@
  },
  "fantasmas-contra-fantasmas": {
   "aliases": [
+   "fantasmas contra fantasmas",
    "fantomes contre fantomes",
    "fantômes contre fantômes"
   ],
-  "nome": "Fantasmas contra Fantasmas (Fantômes contre Fantômes)",
+  "nome": "Fantasmas contra Fantasmas",
   "nivel": 50,
   "nivelNota": "calabouço Maison Fantôme nv. 50 (Papycha)",
   "passos": [
@@ -684,10 +725,11 @@
  },
  "a-ascensao": {
   "aliases": [
+   "a ascenso",
    "l ascension",
    "l'ascension"
   ],
-  "nome": "A Ascensão (L'Ascension)",
+  "nome": "A Ascensão",
   "nivel": 50,
   "nivelNota": "calabouço Nid du Kwakwa nv. 50 (Papycha)",
   "passos": [
@@ -699,10 +741,11 @@
  },
  "o-guia-do-ladino": {
   "aliases": [
+   "o guia do ladino",
    "le guide du roublard",
    "le guide du roublard"
   ],
-  "nome": "O guia do Ladino (Le guide du Roublard)",
+  "nome": "O guia do Ladino",
   "nivel": 20,
   "nivelNota": "nível mínimo 20 (Papycha); 1ª de 9 do sucesso do castelo",
   "passos": [
@@ -714,10 +757,11 @@
  },
  "a-maldicao-da-orla-encantada": {
   "aliases": [
+   "a maldio da orla encantada",
    "la malediction de l oree enchantee",
    "la malédiction de l'orée enchantée"
   ],
-  "nome": "A maldição da Orla Encantada (La malédiction de l'Orée Enchantée)",
+  "nome": "A maldição da Orla Encantada",
   "nivel": 40,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -729,10 +773,11 @@
  },
  "a-seita-secreta-de-hell-mina": {
   "aliases": [
+   "a seita secreta de hell mina",
    "la secte secrete d hell mina",
    "la secte secrète d'hell mina"
   ],
-  "nome": "A seita secreta de Hell Mina (La secte secrète d'Hell Mina)",
+  "nome": "A seita secreta de Hell Mina",
   "nivel": 42,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -744,10 +789,11 @@
  },
  "a-guardia-dos-polters": {
   "aliases": [
+   "a guardi dos polters",
    "la gardienne des polters",
    "la gardienne des polters"
   ],
-  "nome": "A guardiã dos Polters (La gardienne des Polters)",
+  "nome": "A guardiã dos Polters",
   "nivel": 45,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -759,10 +805,11 @@
  },
  "como-colocar-um-tubarao-na-cerveja": {
   "aliases": [
+   "como colocar um tubaro na cerveja",
    "comment mettre un requin en biere",
    "comment mettre un requin en bière"
   ],
-  "nome": "Como colocar um tubarão na cerveja (Comment mettre un requin en bière)",
+  "nome": "Como colocar um tubarão na cerveja",
   "nivel": 30,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -773,10 +820,11 @@
  },
  "intrusao-entre-os-wabbits": {
   "aliases": [
+   "intruso entre os wabbits",
    "intrusion chez les wabbits",
    "intrusion chez les wabbits"
   ],
-  "nome": "Intrusão entre os Wabbits (Intrusion chez les Wabbits)",
+  "nome": "Intrusão entre os Wabbits",
   "nivel": 30,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -788,10 +836,11 @@
  },
  "salvar-a-especie": {
   "aliases": [
+   "salvar a espcie",
    "sauvegarder l espece",
    "sauvegarder l'espèce"
   ],
-  "nome": "Salvar a espécie (Sauvegarder l'espèce)",
+  "nome": "Salvar a espécie",
   "nivel": 35,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -803,10 +852,11 @@
  },
  "facam-amor-nao-guerra": {
   "aliases": [
+   "faam amor no guerra",
    "faites l amour pas la guerre",
    "faites l'amour, pas la guerre"
   ],
-  "nome": "Façam amor, não guerra (Faites l'amour, pas la guerre)",
+  "nome": "Façam amor, não guerra",
   "nivel": 37,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -818,10 +868,11 @@
  },
  "cheiro-de-cenowa": {
   "aliases": [
+   "cheiro de cenowa",
    "ca sent la cawotte",
    "ça sent la cawotte"
   ],
-  "nome": "Cheiro de Cenowa (Ça sent la Cawotte)",
+  "nome": "Cheiro de Cenowa",
   "nivel": 40,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -833,10 +884,11 @@
  },
  "nunca-dois-sem-tres": {
   "aliases": [
+   "nunca dois sem trs",
    "jamais deux sans trois",
    "jamais deux sans trois"
   ],
-  "nome": "Nunca dois sem três (Jamais deux sans trois)",
+  "nome": "Nunca dois sem três",
   "nivel": 30,
   "nivelNota": "nível mínimo 30 (Papycha)",
   "passos": [
@@ -848,10 +900,11 @@
  },
  "isso-deixa-amavel": {
   "aliases": [
+   "isso deixa amvel",
    "ca rend aimable",
    "ça rend aimable"
   ],
-  "nome": "Isso deixa amável (Ça rend aimable)",
+  "nome": "Isso deixa amável",
   "nivel": 35,
   "nivelNota": "repetível; nível não verificado",
   "passos": [
@@ -863,10 +916,11 @@
  },
  "um-novo-dofus": {
   "aliases": [
+   "um novo dofus",
    "un nouveau dofus",
    "un nouveau dofus ?"
   ],
-  "nome": "Um novo Dofus (Un nouveau Dofus ?)",
+  "nome": "Um novo Dofus",
   "nivel": 45,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -881,7 +935,7 @@
    "pandavignon",
    "pandavignon"
   ],
-  "nome": "Pandavignon (Pandavignon)",
+  "nome": "Pandavignon",
   "nivel": 50,
   "nivelNota": "nível mínimo 50 (Papycha)",
   "passos": [
@@ -892,10 +946,11 @@
  },
  "bem-vindo-a-pandala": {
   "aliases": [
+   "bemvindo a pandala",
    "bienvenue a pandala",
    "bienvenue à pandala"
   ],
-  "nome": "Bem-vindo a Pandala (Bienvenue à Pandala)",
+  "nome": "Bem-vindo a Pandala",
   "nivel": 50,
   "nivelNota": "contexto nível 50; mínimo não verificado",
   "passos": [
@@ -907,10 +962,11 @@
  },
  "desencadeamento-de-espiritualidade": {
   "aliases": [
+   "desencadeamento de espiritualidade",
    "dechainement de spiritualite",
    "déchaînement de spiritualité"
   ],
-  "nome": "Desencadeamento de espiritualidade (Déchaînement de spiritualité)",
+  "nome": "Desencadeamento de espiritualidade",
   "nivel": 50,
   "nivelNota": "nível mínimo 50 (Papycha)",
   "passos": [
@@ -922,10 +978,11 @@
  },
  "o-despertar-de-pandala": {
   "aliases": [
+   "o despertar de pandala",
    "l eveil de pandala",
    "l'éveil de pandala"
   ],
-  "nome": "O despertar de Pandala (L'éveil de Pandala)",
+  "nome": "O despertar de Pandala",
   "nivel": 50,
   "nivelNota": "introdução nível 50; mínimo não verificado",
   "passos": [
@@ -937,10 +994,11 @@
  },
  "detonar-calaboucos-pela-gloria": {
   "aliases": [
+   "detonar calabouos pela glria",
    "pourfendre des donjons pour la gloire",
    "pourfendre des donjons, pour la gloire !"
   ],
-  "nome": "Detonar calabouços, pela glória (Pourfendre des donjons, pour la gloire !)",
+  "nome": "Detonar calabouços, pela glória",
   "nivel": 25,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -951,10 +1009,11 @@
  },
  "a-estrela-do-gerbe": {
   "aliases": [
+   "a estrela do gerb",
    "l etoile du gerbe",
    "l'étoile du gerbé"
   ],
-  "nome": "A estrela do gerbé (L'Étoile du gerbé)",
+  "nome": "A estrela do gerbé",
   "nivel": 30,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -965,10 +1024,11 @@
  },
  "calabouco-de-espuma": {
   "aliases": [
+   "calabouo de espuma",
    "donjon en mousse",
    "donjon en mousse"
   ],
-  "nome": "Calabouço de espuma (Donjon en mousse)",
+  "nome": "Calabouço de espuma",
   "nivel": 40,
   "nivelNota": "calabouço Ensablé nv. 40 (guia Papycha)",
   "passos": [
@@ -979,10 +1039,11 @@
  },
  "calabouco-em-farrapos": {
   "aliases": [
+   "calabouo em farrapos",
    "donjon en lambeaux",
    "donjon en lambeaux"
   ],
-  "nome": "Calabouço em farrapos (Donjon en lambeaux)",
+  "nome": "Calabouço em farrapos",
   "nivel": 50,
   "nivelNota": "calabouço Maison Fantôme nv. 50",
   "passos": [
@@ -993,10 +1054,11 @@
  },
  "calabouco-aconchegante": {
   "aliases": [
+   "calabouo aconchegante",
    "donjon douillet",
    "donjon douillet"
   ],
-  "nome": "Calabouço aconchegante (Donjon douillet)",
+  "nome": "Calabouço aconchegante",
   "nivel": 50,
   "nivelNota": "calabouço Nid du Kwakwa nv. 50",
   "passos": [
@@ -1007,10 +1069,11 @@
  },
  "calabouco-magistral": {
   "aliases": [
+   "calabouo magistral",
    "donjon magistral",
    "donjon magistral"
   ],
-  "nome": "Calabouço magistral (Donjon magistral)",
+  "nome": "Calabouço magistral",
   "nivel": 50,
   "nivelNota": "calabouço Grotte Hesque nv. 50",
   "passos": [
@@ -1021,10 +1084,11 @@
  },
  "o-mestre-das-chaves": {
   "aliases": [
+   "o mestre das chaves",
    "le maitre des clefs",
    "le maître des clefs"
   ],
-  "nome": "O mestre das chaves (Le maître des clefs)",
+  "nome": "O mestre das chaves",
   "nivel": 30,
   "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
   "passos": [
@@ -1036,10 +1100,11 @@
  },
  "os-capangas-do-mestre": {
   "aliases": [
+   "os capangas do mestre",
    "les sbires du maitre",
    "les sbires du maître"
   ],
-  "nome": "Os capangas do mestre (Les sbires du maître)",
+  "nome": "Os capangas do mestre",
   "nivel": 40,
   "nivelNota": "calabouços 40-50 no guia, mas inclui Craqueleurs (nível não verificado)",
   "passos": [
@@ -1051,10 +1116,11 @@
  },
  "endurecer-para-conseguir": {
   "aliases": [
+   "endurecer para conseguir",
    "s endurcir pour reussir",
    "s'endurcir pour réussir"
   ],
-  "nome": "Endurecer para conseguir (S'endurcir pour réussir)",
+  "nome": "Endurecer para conseguir",
   "nivel": 25,
   "nivelNota": "nível mínimo 25 (Papycha); tanières Piou 25, Ploup 35, Tofu 45, Bouftou 55",
   "passos": [
