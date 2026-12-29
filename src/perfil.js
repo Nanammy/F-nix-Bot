@@ -1,26 +1,26 @@
 'use strict';
 // Registro e perfil 👤 — até 5 fichas de personagens por pessoa:
-//   /registrar nome_classe_lvl (ex.: /registrar Hikary-Chan_osamodas_185)
+//   !registrar nome_classe_lvl (ex.: !registrar Hikary-Chan_osamodas_185)
 //     cria uma ficha nova se houver vaga (máx. 5).
-//   /personagens — lista as fichas numeradas, principal marcada com ⭐.
-//   /principal <número> — escolhe o personagem principal.
-//   /apagar personagem <número> — apaga uma ficha (pede confirmação:
+//   !personagens — lista as fichas numeradas, principal marcada com ⭐.
+//   !principal <número> — escolhe o personagem principal.
+//   !apagar personagem <número> — apaga uma ficha (pede confirmação:
 //     responder "sim" ou repetir o comando).
-//   /perfil ou !perfil — só CONSULTA: todas as fichas (principal em
+//   !perfil ou !perfil — só CONSULTA: todas as fichas (principal em
 //     destaque), kamenis 🪙, AlmaHero 🤝, desafio do dia e Almanax feito
 //     ou não. Não pergunta nem credita nada.
-//   /atualizar perfil (também /atualizarperfil / /atualizar) — fluxo
+//   !atualizar perfil (também /atualizarperfil / !atualizar) — fluxo
 //     guiado curto: subiu de nível? trocou de set? quantas kamas tem?
 //     (opcional, total da ficha) fez o
 //     Almanax? ("pular" pula a pergunta). No fim credita o bônus diário
 //     e mostra o resumo. Atalhos:
-//       /atualizar perfil <número> <novo_nível>
-//       /atualizar perfil nome_classe_lvl   (mexe na ficha principal)
-//       /kamas <número> <quantidade>  (define o total de kamas da ficha)
-//       /set <número> <nome do set>   (troca o set da ficha)
+//       !atualizar perfil <número> <novo_nível>
+//       !atualizar perfil nome_classe_lvl   (mexe na ficha principal)
+//       !kamas <número> <quantidade>  (define o total de kamas da ficha)
+//       !set <número> <nome do set>   (troca o set da ficha)
 // Cada ficha guarda kamas 💰 (null = não informado) e set atual.
 // Bônus diário: +10 kamenis 🪙 uma vez por dia por PESSOA (não por ficha),
-// via /atualizar perfil (ao responder sim/não) ou primeiro /registrar do dia.
+// via !atualizar perfil (ao responder sim/não) ou primeiro !registrar do dia.
 // Streak do Almanax também é por pessoa.
 // Dia = data de Paris (vira 19h em Rondônia no inverno, igual ao Almanax).
 // Perfis em data/perfis.json (runtime, fora do zip). Formato antigo (uma
@@ -166,14 +166,14 @@ function totalKamas(p) {
   const informados = p.personagens.filter((f) => f.kamas != null);
   return informados.length ? informados.reduce((a, f) => a + f.kamas, 0) : null;
 }
-const USO_REGISTRAR = 'Uso: */registrar nome_classe_lvl_sexo* — ex.: */registrar Hikary-Chan_osamodas_185_f* (f = feminino, m = masculino)\n' +
+const USO_REGISTRAR = 'Uso: *!registrar nome_classe_lvl_sexo* — ex.: *!registrar Hikary-Chan_osamodas_185_f* (f = feminino, m = masculino)\n' +
   'Nome pode ter hífen; classe e nível (1 a 200) separados por underline (_). ' +
   `Cada pessoa pode ter até *${MAX_FICHAS} fichas* de personagens.`;
 const SEM_PERFIL = (ctx) => `👤 Tu ainda não tem perfil, *${nomeDe(ctx)}*!\n` +
-  'Registra assim: */registrar nome_classe_lvl_sexo* — ex.: */registrar Hikary-Chan_osamodas_185_f*\n' +
-  `Dá pra ter até *${MAX_FICHAS} personagens*. Depois o */perfil* mostra tudo.`;
+  'Registra assim: *!registrar nome_classe_lvl_sexo* — ex.: *!registrar Hikary-Chan_osamodas_185_f*\n' +
+  `Dá pra ter até *${MAX_FICHAS} personagens*. Depois o *!perfil* mostra tudo.`;
 
-// ---------- /registrar nome_classe_lvl (cria ficha nova) ----------
+// ---------- !registrar nome_classe_lvl (cria ficha nova) ----------
 function registrar(resto, ctx) {
   const token = (resto || '').trim().split(/\s+/)[0] || '';
   const ficha = parseFicha(token, USO_REGISTRAR);
@@ -182,8 +182,8 @@ function registrar(resto, ctx) {
   const p = garantirPerfil(perfis, ctx);
   if (p.personagens.length >= MAX_FICHAS) {
     return `⚠️ Tu já tem *${MAX_FICHAS} fichas* (o máximo), *${nomePessoa(ctx, p)}*:\n${fmtFichas(p)}\n` +
-      'Pra trocar: apaga uma com */apagar personagem <número>* ou atualiza uma existente ' +
-      'com */atualizar perfil <número> <novo_nível>* (ou */atualizar perfil nome_classe_lvl* pra principal).';
+      'Pra trocar: apaga uma com *!apagar personagem <número>* ou atualiza uma existente ' +
+      'com *!atualizar perfil <número> <novo_nível>* (ou *!atualizar perfil nome_classe_lvl* pra principal).';
   }
   const agora = new Date().toISOString();
   p.personagens.push({ nome: ficha.nome, classe: ficha.classe, nivel: ficha.nivel, sexo: ficha.sexo, kamas: null, set: null,
@@ -198,19 +198,19 @@ function registrar(resto, ctx) {
     ? `✅ Registrado, *${ficha.nome}*! *${ficha.classe} nível ${ficha.nivel}* — bem-vindo(a) ao grupo! 🎉\n` +
       `É teu personagem principal ⭐. Dá pra registrar até ${MAX_FICHAS} fichas.`
     : `✅ Ficha ${numero}/${MAX_FICHAS} criada: *${ficha.nome}* — *${ficha.classe} nível ${ficha.nivel}*.\n` +
-      `Principal continua sendo ⭐ *${fichaPrincipal(p).nome}* (troca com */principal ${numero}*).`;
+      `Principal continua sendo ⭐ *${fichaPrincipal(p).nome}* (troca com *!principal ${numero}*).`;
   if (creditou) r += MSG_BONUS + ` (saldo: ${saldoDe(ctx)} kamenis 🪙)`;
-  r += premio + '\nVê tudo com */perfil* ou */personagens*.';
+  r += premio + '\nVê tudo com *!perfil* ou *!personagens*.';
   return r;
 }
 
-// ---------- /personagens / /principal / /apagar personagem ----------
+// ---------- !personagens / !principal / !apagar personagem ----------
 function personagens(ctx) {
   const p = perfilDe(lerPerfis(), ctx);
   if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
   return `👥 *Personagens de ${nomePessoa(ctx, p)}* (${p.personagens.length}/${MAX_FICHAS})\n${fmtFichas(p)}\n` +
-    '⭐ = principal · troca com */principal <número>* · apaga com */apagar personagem <número>*\n' +
-    'Nova ficha: */registrar nome_classe_lvl*';
+    '⭐ = principal · troca com *!principal <número>* · apaga com *!apagar personagem <número>*\n' +
+    'Nova ficha: *!registrar nome_classe_lvl*';
 }
 function principal(resto, ctx) {
   const perfis = lerPerfis();
@@ -219,7 +219,7 @@ function principal(resto, ctx) {
   const n = parseInt((resto || '').trim(), 10);
   if (!n) {
     return `⭐ Teu principal é *${fichaPrincipal(p).nome}* (ficha ${p.principal + 1}).\n` +
-      `Pra trocar: */principal <número>*\n${fmtFichas(p)}`;
+      `Pra trocar: *!principal <número>*\n${fmtFichas(p)}`;
   }
   if (n < 1 || n > p.personagens.length) {
     return `⚠️ Não tem ficha ${n} — tu tem ${p.personagens.length}:\n${fmtFichas(p)}`;
@@ -242,7 +242,7 @@ function apagarPersonagem(resto, ctx) {
   const numTxt = tokens.find((t) => /^\d+$/.test(t));
   const n = numTxt ? parseInt(numTxt, 10) : NaN;
   if (!n || n < 1 || n > p.personagens.length) {
-    return `Uso: */apagar personagem <número>*\n${fmtFichas(p)}`;
+    return `Uso: *!apagar personagem <número>*\n${fmtFichas(p)}`;
   }
   const ficha = p.personagens[n - 1];
   const pendente = pendentes.get(chavePendente(ctx));
@@ -253,7 +253,7 @@ function apagarPersonagem(resto, ctx) {
       expira: Date.now() + EXPIRA_MS });
     return `🗑️ Apagar a ficha ${n}, *${ficha.nome}* (${ficha.classe} nível ${ficha.nivel})` +
       (n - 1 === p.principal ? ' — é teu principal ⭐' : '') +
-      `?\nResponde *sim* pra confirmar (ou repete */apagar personagem ${n}*). *não* cancela.`;
+      `?\nResponde *sim* pra confirmar (ou repete *!apagar personagem ${n}*). *não* cancela.`;
   }
   pendentes.delete(chavePendente(ctx));
   return executarApagar(ctx, perfis, p, n - 1);
@@ -267,12 +267,12 @@ function executarApagar(ctx, perfis, p, indice) {
   if (p.personagens.length) {
     r += `\nRestam ${p.personagens.length}/${MAX_FICHAS}:\n${fmtFichas(p)}`;
   } else {
-    r += '\nTu ficou sem fichas — registra de novo com */registrar nome_classe_lvl*.';
+    r += '\nTu ficou sem fichas — registra de novo com *!registrar nome_classe_lvl*.';
   }
   return r;
 }
 
-// ---------- /perfil e !perfil (só consulta) ----------
+// ---------- !perfil e !perfil (só consulta) ----------
 const FOTOS_DIR = process.env.FENIX_FOTOS || path.join(__dirname, '..', 'data', 'fotos-perfil');
 const CLASSES_DIR = process.env.FENIX_CLASSES || path.join(__dirname, '..', 'assets', 'classes');
 const slugClasse = (c) => norm(c).replace(/\s+/g, '-');
@@ -310,15 +310,15 @@ async function png(ctx) {
   const perfis = lerPerfis();
   const p = perfilDe(perfis, ctx);
   if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
-  if (!ctx.baixarImagem) return '📸 Manda a imagem com a legenda */png* ou responde uma imagem com */png*.';
+  if (!ctx.baixarImagem) return '📸 Manda a imagem com a legenda *!png* ou responde uma imagem com *!png*.';
   const buf = await ctx.baixarImagem();
-  if (!buf) return '📸 Não achei imagem aí. Manda a imagem com a legenda */png* ou responde (marca) uma imagem com */png*.';
+  if (!buf) return '📸 Não achei imagem aí. Manda a imagem com a legenda *!png* ou responde (marca) uma imagem com *!png*.';
   const destino = caminhoFoto(ctx);
   fs.mkdirSync(FOTOS_DIR, { recursive: true });
   fs.writeFileSync(destino, buf);
-  return `🖼️ Foto do perfil de *${fichaPrincipal(p).nome}* atualizada! Manda */perfil* pra ver.`;
+  return `🖼️ Foto do perfil de *${fichaPrincipal(p).nome}* atualizada! Manda *!perfil* pra ver.`;
 }
-// /ping perfil <classe> [feminina|masculino|angelical] — escolhe a foto do perfil
+// !ping perfil <classe> [feminina|masculino|angelical] — escolhe a foto do perfil
 // entre as fichas registradas. Angelical só com ficha nível 200.
 async function pingPerfil(resto, ctx) {
   const perfis = lerPerfis();
@@ -326,7 +326,7 @@ async function pingPerfil(resto, ctx) {
   if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
   const tokens = norm(resto).split(/\s+/).filter(Boolean);
   if (tokens[0] === 'perfil') tokens.shift();
-  const uso = 'Uso: */ping perfil <classe> [feminina|masculino]* — ex.: */ping perfil iop feminina*\n' +
+  const uso = 'Uso: *!ping perfil <classe> [feminina|masculino]* — ex.: *!ping perfil iop feminina*\n' +
     'A foto angelical entra sozinha quando a ficha chega no nível 200.';
   if (!tokens.length) {
     const atual = fichaFoto(p);
@@ -343,19 +343,19 @@ async function pingPerfil(resto, ctx) {
     f.classe === classe && (!sexo || (f.sexo || 'm') === sexo));
   if (!candidatas.length) {
     return `⚠️ Tu não tem ficha de *${classe}*${sexo ? (sexo === 'f' ? ' feminina' : ' masculina') : ''} registrada.\n` +
-      `Tuas fichas:\n${fmtFichas(p)}\nRegistra com */registrar nome_classe_lvl_sexo*.`;
+      `Tuas fichas:\n${fmtFichas(p)}\nRegistra com *!registrar nome_classe_lvl_sexo*.`;
   }
   candidatas.sort((a, b) => b.f.nivel - a.f.nivel);
   const { f: ficha, i: indice } = candidatas[0];
   if (querAngelical && ficha.nivel < 200) {
     return `👼 A foto angelical de *${classe}* só libera no nível 200 — tua ficha *${ficha.nome}* tá no ${ficha.nivel}.\n` +
-      `Posso deixar a foto normal dela por enquanto: */ping perfil ${norm(classe)}${sexo ? (sexo === 'f' ? ' feminina' : ' masculino') : ''}*`;
+      `Posso deixar a foto normal dela por enquanto: *!ping perfil ${norm(classe)}${sexo ? (sexo === 'f' ? ' feminina' : ' masculino') : ''}*`;
   }
   p.fotoEscolhida = indice;
   salvarPerfis(perfis);
   const foto = fotoClasse(ficha);
   const msg = `🖼️ Foto do perfil agora é a de *${ficha.nome}* — ${ficha.classe} nível ${ficha.nivel}` +
-    (ficha.nivel >= 200 ? ' 👼 angelical' : '') + `! Manda */perfil* pra ver.`;
+    (ficha.nivel >= 200 ? ' 👼 angelical' : '') + `! Manda *!perfil* pra ver.`;
   if (ctx.enviar && foto && fs.existsSync(foto)) {
     await ctx.enviar({ image: fs.readFileSync(foto), caption: msg });
     return null;
@@ -377,26 +377,26 @@ async function perfil(ctx) {
     `👥 Personagens (${p.personagens.length}/${MAX_FICHAS}):\n${fmtFichas(p)}\n` +
     (totalKamas(p) != null ? `💰 Kamas total informado: *${fmtNum(totalKamas(p))} kamas*\n` : '') +
     `🪙 Kamenis: *${saldoDe(ctx)}*` +
-    (kam.posicao ? ` (${kam.posicao}º de ${kam.total} no /placar)` : '') + '\n' +
+    (kam.posicao ? ` (${kam.posicao}º de ${kam.total} no !placar)` : '') + '\n' +
     `🤝 AlmaHero: *${alma.pontos}* — título *${alma.titulo}*` +
     (alma.posicao ? ` (${alma.posicao}º de ${alma.total})` : '') + '\n';
   if (desafio) {
-    const st = { pendente: '⏳ aguardando teu print (/entregar)', entregue: '📸 entregue, aguardando o líder 👑',
+    const st = { pendente: '⏳ aguardando teu print (!entregar)', entregue: '📸 entregue, aguardando o líder 👑',
       aprovado: '✅ aprovado!', recusado: '❌ recusado — pode reentregar' }[desafio.status];
     r += `🏅 Desafio do dia: *${desafio.titulo}* (${desafio.pontos} kamenis 🪙) — ${st}\n`;
   } else {
-    r += `🏅 Desafio do dia: ainda não pegou — */desafio ${principalFicha.nivel}*\n`;
+    r += `🏅 Desafio do dia: ainda não pegou — *!desafio ${principalFicha.nivel}*\n`;
   }
   const alm = p.almanax || {};
   if (alm.ultimoDia === hoje) {
     r += `✅ Almanax de hoje feito!` + (alm.streak > 1 ? ` Sequência: *${alm.streak} dias* 🔥` : '');
   } else if (p.almanaxRespondeuDia === hoje) {
-    r += '📅 Almanax de hoje: ainda não feito. Bônus/oferenda: */almanax* · fez depois? */atualizar perfil*';
+    r += '📅 Almanax de hoje: ainda não feito. Bônus/oferenda: *!almanax* · fez depois? *!atualizar perfil*';
   } else {
-    r += '📅 Almanax de hoje: ainda não confirmado — */atualizar perfil* pra confirmar.';
+    r += '📅 Almanax de hoje: ainda não confirmado — *!atualizar perfil* pra confirmar.';
   }
   if (p.bonusDia !== hoje) {
-    r += `\n🎁 Usa */atualizar perfil* pra pegar teus +${BONUS_DIARIO} kamenis 🪙 de hoje!`;
+    r += `\n🎁 Usa *!atualizar perfil* pra pegar teus +${BONUS_DIARIO} kamenis 🪙 de hoje!`;
   }
   const pessoal = caminhoFoto(ctx);
   const foto = (pessoal && fs.existsSync(pessoal)) ? pessoal : fotoClasse(fichaFoto(p));
@@ -407,13 +407,13 @@ async function perfil(ctx) {
   return r;
 }
 
-// ---------- /atualizar perfil (fluxo guiado) + atalhos /kamas//set ----------
+// ---------- !atualizar perfil (fluxo guiado) + atalhos !kamas//set ----------
 const USO_ATUALIZAR = 'Uso:\n' +
-  '• */atualizar perfil* — atualização do dia guiada: nível, set, kamas e Almanax (+10 kamenis 🪙)\n' +
-  '• */atualizar perfil <número> <novo_nível>* — sobe o nível de uma ficha\n' +
-  '• */atualizar perfil nome_classe_lvl* — atualiza a ficha principal ⭐\n' +
-  '• */kamas <número> <quantidade>* — define quantas kamas a ficha tem (ex.: /kamas 1 210393)\n' +
-  '• */set <número> <nome do set>* — troca o set da ficha (ex.: /set 1 Minotot)';
+  '• *!atualizar perfil* — atualização do dia guiada: nível, set, kamas e Almanax (+10 kamenis 🪙)\n' +
+  '• *!atualizar perfil <número> <novo_nível>* — sobe o nível de uma ficha\n' +
+  '• *!atualizar perfil nome_classe_lvl* — atualiza a ficha principal ⭐\n' +
+  '• *!kamas <número> <quantidade>* — define quantas kamas a ficha tem (ex.: !kamas 1 210393)\n' +
+  '• *!set <número> <nome do set>* — troca o set da ficha (ex.: !set 1 Minotot)';
 
 const PERGUNTAS = {
   nivel: '⬆️ *1/4 — Subiu de nível* em algum personagem? Responde *sim*, *não* ou *pular*.',
@@ -464,7 +464,7 @@ function finalizarAtualizacao(ctx, perfis, p, pendente, prefixo) {
   else r += '\n• Nada mudou hoje — tá tudo igual.';
   if (creditou) r += MSG_BONUS + ` (saldo: ${saldoDe(ctx)} kamenis 🪙)`;
   else r += `\n🎁 Bônus diário de hoje já tinha sido pego (saldo: ${saldoDe(ctx)} kamenis 🪙).`;
-  r += '\nVê como ficou com */perfil*.';
+  r += '\nVê como ficou com *!perfil*.';
   return r;
 }
 
@@ -476,7 +476,7 @@ function atualizar(resto, ctx) {
   if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
 
   if (!tokens.length) return iniciarAtualizacao(ctx, perfis, p, '', []);
-  // /atualizar perfil <número> <novo_nível> | <número> nome_classe_lvl
+  // !atualizar perfil <número> <novo_nível> | <número> nome_classe_lvl
   if (/^\d+$/.test(tokens[0])) {
     const n = parseInt(tokens[0], 10);
     if (n < 1 || n > p.personagens.length || tokens.length < 2) {
@@ -498,7 +498,7 @@ function atualizar(resto, ctx) {
     return iniciarAtualizacao(ctx, perfis, p, '',
       [`⬆️ *${ficha.nome}*: nível ${antes} → ${ficha.nivel}` + premio200(ctx, ficha)], 'set');
   }
-  // /atualizar perfil nome_classe_lvl -> ficha principal
+  // !atualizar perfil nome_classe_lvl -> ficha principal
   const nova = parseFicha(tokens[0], USO_ATUALIZAR);
   if (nova.erro) return nova.erro;
   const ficha = fichaPrincipal(p);
@@ -509,8 +509,8 @@ function atualizar(resto, ctx) {
     [`⭐ Principal atualizado: *${ficha.nome}* — ${ficha.classe} nível ${ficha.nivel}` + premio200(ctx, ficha)], 'set');
 }
 
-// Atalhos diretos: /kamas <número> <quantidade> | /kamas <quantidade>
-//                  /set <número> <nome> | /set <nome>
+// Atalhos diretos: !kamas <número> <quantidade> | !kamas <quantidade>
+//                  !set <número> <nome> | !set <nome>
 function atalhoKamas(resto, ctx) {
   const perfis = lerPerfis();
   const p = perfilDe(perfis, ctx);
@@ -521,7 +521,7 @@ function atalhoKamas(resto, ctx) {
   const ficha = p.personagens[indice];
   const qtd = parseKamas(qtdTxt || '');
   if (!ficha || qtd == null) {
-    return 'Uso: */kamas <número da ficha> <quantidade>* — define quantas kamas a ficha tem, ex.: */kamas 1 210393* (vale 210k, 1.5kk, 2.314.041).\n' + fmtFichas(p);
+    return 'Uso: *!kamas <número da ficha> <quantidade>* — define quantas kamas a ficha tem, ex.: *!kamas 1 210393* (vale 210k, 1.5kk, 2.314.041).\n' + fmtFichas(p);
   }
   ficha.kamas = qtd;
   ficha.atualizadoEm = new Date().toISOString();
@@ -538,7 +538,7 @@ function atalhoSet(resto, ctx) {
   const ficha = p.personagens[indice];
   const nome = nomeTokens.join(' ').trim();
   if (!ficha || !nome) {
-    return 'Uso: */set <número da ficha> <nome do set>* — ex.: */set 1 Minotot* (/set 1 nenhum limpa).\n' + fmtFichas(p);
+    return 'Uso: *!set <número da ficha> <nome do set>* — ex.: *!set 1 Minotot* (!set 1 nenhum limpa).\n' + fmtFichas(p);
   }
   ficha.set = norm(nome) === 'nenhum' ? null : nome;
   ficha.atualizadoEm = new Date().toISOString();
@@ -571,7 +571,7 @@ function marcarAlmanax(ctx, p, sim, mudancas) {
     let m = '📅 Almanax de hoje: ainda não feito';
     const a = almanaxDoCache();
     if (a) m += ` (oferenda *${a.oferenda}* · bônus: ${a.bonus})`;
-    else m += ' (confere com */almanax*)';
+    else m += ' (confere com *!almanax*)';
     mudancas.push(m);
   }
 }
@@ -596,7 +596,7 @@ function responderPendente(texto, ctx) {
     if (!sim && !nao && t !== 'cancelar') return null;
     pendentes.delete(chavePendente(ctx));
     const ficha = p.personagens[pendente.indice];
-    if (!ficha || ficha.nome !== pendente.nome) return '⚠️ Essa ficha já mudou — vê com */personagens*.';
+    if (!ficha || ficha.nome !== pendente.nome) return '⚠️ Essa ficha já mudou — vê com *!personagens*.';
     if (!sim) return `Beleza, *${ficha.nome}* continua na tua lista. Nada apagado. 😉`;
     return executarApagar(ctx, perfis, p, pendente.indice);
   }
@@ -606,7 +606,7 @@ function responderPendente(texto, ctx) {
     pendentes.delete(chavePendente(ctx));
     salvarPerfis(perfis);
     return '🔄 Atualização cancelada — o que já tinha mudado ficou salvo. ' +
-      'Quando quiser, */atualizar perfil* de novo.';
+      'Quando quiser, *!atualizar perfil* de novo.';
   }
   const etapa = pendente.etapa;
   const proxima = ORDEM[ORDEM.indexOf(etapa.replace('_detalhe', '')) + 1] || 'fim';
@@ -687,7 +687,7 @@ function responderPendente(texto, ctx) {
 // Retorna a resposta (string) ou null se não for registro/perfil/resposta.
 async function tratarPerfil(texto, ctx) {
   const t = (texto || '').trim();
-  if (!t.startsWith('/') && !t.startsWith('/')) return responderPendente(t, ctx);
+  if (!t.startsWith('!') && !t.startsWith('!')) return responderPendente(t, ctx);
   const partes = t.slice(1).split(/\s+/);
   const cmd = norm(partes[0]);
   const resto = partes.slice(1).join(' ');

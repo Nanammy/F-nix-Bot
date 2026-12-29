@@ -1,5 +1,5 @@
 'use strict';
-// Aviso do Almanax nos grupos que ligarem com /avisoalmanax on.
+// Aviso do Almanax nos grupos que ligarem com !avisoalmanax on.
 // Horários (Rondônia): 9h, 13h e 19h — o das 19h é a virada do dia.
 // Checa a cada 30s e manda uma vez por horário por dia.
 const fs = require('fs');
@@ -54,7 +54,7 @@ async function checar(sock) {
   const texto = `📅 *Almanax de hoje* (${dia}/${mes})\n` +
     `🎁 Oferenda: *${a.oferenda}*\n✨ Bônus: ${a.bonus}\n` +
     `📍 Entregar no Bibliotemplo [-4,-24]\n` +
-    `_Aviso automático da Fênix (9h, 13h e 19h). Desliga com /avisoalmanax off._`;
+    `_Aviso automático da Fênix (9h, 13h e 19h). Desliga com !avisoalmanax off._`;
   for (const id of destinos) {
     try { await sock.sendMessage(id, { text: texto }); } catch (e) { /* grupo saiu, etc. */ }
   }

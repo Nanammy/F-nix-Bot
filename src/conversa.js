@@ -1,12 +1,12 @@
 'use strict';
-// Modo conversa 💬: quando ligado na conversa (/conversa on, só ADM do
+// Modo conversa 💬: quando ligado na conversa (!conversa on, só ADM do
 // grupo ou líder 👑), o bot responde dúvidas — mas SÓ mensagens que
 // terminam com "." (ponto final), pra não sair respondendo tudo.
 // Mensagem sem ponto final = silêncio. Comandos com ! não entram aqui.
 // Cérebro: API de IA compatível com OpenAI (chat completions), configurada
 // em data/config.json no campo "ia": { url, chave, modelo }. Sem chave,
 // o bot avisa honestamente que o dono precisa configurar.
-// Estado por conversa em data/config-grupos.json (mesmo arquivo do /jogos);
+// Estado por conversa em data/config-grupos.json (mesmo arquivo do !jogos);
 // padrão DESLIGADO. Memória curta por conversa (últimas ~10 mensagens),
 // só em RAM — reiniciou o bot, esqueceu o papo.
 const fs = require('fs');
@@ -29,7 +29,7 @@ const SYSTEM_PROMPT = [
   'Responde sempre em português, curto e direto (poucas linhas), com bom humor leve.',
   'Tu ajuda com dúvidas de Dofus Touch (missões, calabouços, profissões, builds, Almanax) e conversa geral do grupo.',
   'IMPORTANTE: só afirma mecânica, valor de item ou coordenada do Dofus Touch se tiver certeza.',
-  'Se não tiver certeza, diz honestamente que não sabe/não tem certeza e sugere conferir no jogo ou usar os comandos do bot (/menu, /missao, /calabouco, /almanax) — nunca inventa número, coordenada nem mecânica.',
+  'Se não tiver certeza, diz honestamente que não sabe/não tem certeza e sugere conferir no jogo ou usar os comandos do bot (!menu, !missao, !calabouco, !almanax) — nunca inventa número, coordenada nem mecânica.',
   'Não confunde Dofus Touch com Dofus PC/3/Retro: valores e mecânicas mudam entre versões.',
   'Se pedirem preço de HdV/mercado, diz que depende do servidor e tu não tem acesso ao mercado do jogo.',
 ].join(' ');
@@ -89,20 +89,20 @@ const AVISO_ERRO =
   '💬😵 Tô sem cérebro agora, tenta de novo daqui a pouco. ' +
   'Se continuar, o dono confere a chave/modelo da IA no *data/config.json*.';
 
-// ---------- comando /conversa on/off/status ----------
+// ---------- comando !conversa on/off/status ----------
 async function comandoConversa(resto, ctx) {
   const sub = norm(resto).split(/\s+/)[0];
   const ehGrupo = String(ctx.chatId || '').endsWith('@g.us');
   if (!sub || sub === 'status') {
     if (!conversaLigada(ctx.chatId)) {
-      return '💬 Modo conversa *desligado* nesta conversa. Um ADM pode ligar com */conversa on*';
+      return '💬 Modo conversa *desligado* nesta conversa. Um ADM pode ligar com *!conversa on*';
     }
     return configIA().chave
       ? '💬 Modo conversa *ligado*! Me chama no fim da mensagem: *fênix?.* (com ou sem acento) que eu respondo. Sem meu nome no fim, fico quieto. 🤫'
       : '💬 Modo conversa *ligado*, mas sem chave de IA configurada ainda.\n' + AVISO_SEM_CHAVE;
   }
   if (!['on', 'off', 'ligar', 'desligar', 'ativa', 'ativar', 'desativa', 'desativar'].includes(sub)) {
-    return 'Uso: */conversa on* (liga) · */conversa off* (desliga) · */conversa status*';
+    return 'Uso: *!conversa on* (liga) · *!conversa off* (desliga) · *!conversa status*';
   }
   const ligar = ['on', 'ligar', 'ativa', 'ativar'].includes(sub);
   // Em grupo: só ADM do grupo ou líder do bot. No privado: a própria pessoa.
@@ -110,7 +110,7 @@ async function comandoConversa(resto, ctx) {
     return '🔒 Só *ADM do grupo* (ou o líder 👑/líder supremo do bot) pode ligar/desligar o modo conversa aqui.';
   }
   definirConversa(ctx.chatId, ligar);
-  if (!ligar) return '💬🔕 Modo conversa *desligado*. Pra religar: */conversa on* (ADM)';
+  if (!ligar) return '💬🔕 Modo conversa *desligado*. Pra religar: *!conversa on* (ADM)';
   let r = '💬✅ Modo conversa *ligado*! Agora eu converso e respondo dúvidas — ' +
     'mas só quando me chamam no fim da mensagem com *fênix?.* (com ou sem acento), pra não responder tudo. ' +
     'Ex.: "como consigo o item asas de scarafolhas vermelho fênix?."';
@@ -172,12 +172,12 @@ async function tratarConversa(texto, ctx) {
   const t = (texto || '').trim();
   if (!t) return null;
   // Comando de ativação.
-  if (t.startsWith('/')) {
+  if (t.startsWith('!')) {
     const partes = t.slice(1).split(/\s+/);
     if (norm(partes[0]) === 'conversa') return comandoConversa(partes.slice(1).join(' '), ctx);
     return null; // outros comandos não entram no modo conversa
   }
-  if (t.startsWith('/')) return null;
+  if (t.startsWith('!')) return null;
   // Conversa: só com o modo ligado E mensagem terminando chamando ele:
   // "fênix?." / "fenix?." / "Fênix?" / "fênix." (nome no FIM da mensagem).
   if (!conversaLigada(ctx.chatId)) return null;
