@@ -55,8 +55,13 @@ async function checar(sock) {
     `🎁 Oferenda: *${a.oferenda}*\n✨ Bônus: ${a.bonus}\n` +
     `📍 Entregar no Bibliotemplo [-4,-24]\n` +
     `_Aviso automático da Fênix (9h, 13h e 19h). Desliga com !avisoalmanax off._`;
+  const capa = path.join(__dirname, '..', 'assets', 'capa-almanax.jpg');
+  const temCapa = fs.existsSync(capa);
   for (const id of destinos) {
-    try { await sock.sendMessage(id, { text: texto }); } catch (e) { /* grupo saiu, etc. */ }
+    try {
+      if (temCapa) await sock.sendMessage(id, { image: fs.readFileSync(capa), caption: texto });
+      else await sock.sendMessage(id, { text: texto });
+    } catch (e) { /* grupo saiu, etc. */ }
   }
 }
 
