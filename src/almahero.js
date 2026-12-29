@@ -28,7 +28,7 @@ function tabela() {
 function lerEstado() { return lerJSON(ESTADO_PATH, { saldos: {}, registros: [], seq: 0 }); }
 function salvarEstado(e) { try { fs.writeFileSync(ESTADO_PATH, JSON.stringify(e, null, 1)); } catch (err) { /* ok */ } }
 
-// Critério de líder centralizado em cargos.js (líder supremo incluso).
+// Critério de líder centralizado em cargos.js (Mônica incluso).
 const SEM_LIDER = '🔒 Ainda não tem líder configurado, então não posso aprovar ajuda.\n' +
   'Dono do bot: preenche teu número em *data/config.json* (campo "dono", "liderDesafios" ou "admins" — todos são o cargo de líder 👑) e reinicia o bot.';
 

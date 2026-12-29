@@ -271,7 +271,7 @@ async function comandoJogos(resto, ctx) {
   const ligar = ['on', 'ligar', 'ativa', 'ativar'].includes(sub);
   // Em grupo: só ADM do grupo ou líder do bot. No privado: a própria pessoa.
   if (ehGrupo && !ehLiderBot(ctx) && !(await ehAdmDoGrupo(ctx))) {
-    return '🔒 Só *ADM do grupo* (ou o líder 👑/líder supremo do bot) pode ligar/desligar os jogos aqui.';
+    return '🔒 Só *ADM do grupo* (ou o Mônica 👑 do bot) pode ligar/desligar os jogos aqui.';
   }
   definirJogos(ctx.chatId, ligar);
   return ligar

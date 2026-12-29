@@ -371,7 +371,7 @@ async function perfil(ctx) {
   const alma = saldoAlmaHero(ctx);
   const desafio = desafioDoDia(ctx);
   const principalFicha = fichaPrincipal(p);
-  const cargo = ehLiderSupremo(ctx) ? '👑 *LÍDER SUPREMO*\n'
+  const cargo = ehLiderSupremo(ctx) ? '👑 *MÔNICA*\n'
     : ehLider(ctx) ? '👑 *Líder* do Fênix Bot\n' : '';
   let r = `👤 Perfil de *${principalFicha.nome}*\n` + cargo +
     `👥 Personagens (${p.personagens.length}/${MAX_FICHAS}):\n${fmtFichas(p)}\n` +

@@ -54,7 +54,7 @@ function numerosLider(c) {
 function temLider() {
   return numerosLider(config()).length > 0;
 }
-// Líder 👑 inclui o líder supremo (ele pode tudo que o líder pode).
+// Líder 👑 inclui o Mônica (ele pode tudo que o líder pode).
 function ehLider(ctxOuId) {
   const c = config();
   return numerosLider(c).some((n) => ehNumero(ctxOuId, n));
