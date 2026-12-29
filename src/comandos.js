@@ -233,13 +233,13 @@ function fmtUpar(p, nivel) {
   const faixa = p.faixas.find((f) => n >= f.de && n < f.ate) || p.faixas[p.faixas.length - 1];
   let r = `🛠️ *Upar ${p.nome}: ${faixa.de} → ${faixa.ate}*\n`;
   if (n !== faixa.de) r += `_Tu tá no ${n}; este é o plano da faixa inteira ${faixa.de}→${faixa.ate}, então falta menos que o total._\n`;
-  r += `\n📦 Itens formados na faixa: *${faixa.itens}*`;
+  if (faixa.itens) r += `\n📦 Itens na faixa: *${faixa.itens}*`;
   if (faixa.xpPorItem) r += ` (${faixa.xpPorItem} XP cada)`;
-  r += `\n🍖 Carne: ${faixa.oQue}`;
+  r += `\n📦 Fazer/coletar: ${faixa.oQue}`;
   if (faixa.animal) r += `\n🐾 Animal: ${faixa.animal}`;
   r += `\n📍 Onde: ${faixa.onde}`;
   if (faixa.dica) r += `\n💡 ${faixa.dica}`;
-  r += `\n\nXP vem ao preparar/conservar, não ao coletar. Outra faixa: /upar ${norm(p.nome)} <nível>`;
+  r += `\n\nOutra faixa: /upar ${norm(p.nome)} <nível>`;
   return r;
 }
 

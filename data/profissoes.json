@@ -1,22 +1,440 @@
 {
- "acougueiro": {
+ "fazendeiro": {
   "aliases": [
-   "acougueiro",
-   "açougueiro"
+   "fazendeiro",
+   "agricultor",
+   "camponês",
+   "farmer",
+   "paysan"
   ],
-  "faixas": [],
-  "nome": "Açougueiro",
-  "resumo": "Prepara carnes em comida de cura; combina com Caçador (guarda o Focinho pra ele). Rota detalhada na Fase 2.",
-  "tipo": "fabricação"
+  "nome": "Fazendeiro",
+  "tipo": "coleta (com fabrico de farinhas/óleos)",
+  "resumo": "Ceifa cereais nos campos e moe a colheita em farinhas para vender a padeiros. Coleta simples e sem combate, boa profissão inicial.",
+  "comoPegar": [
+   "Fala com o NPC mestre de Fazendeiro em [7,-25] (Astrub) ou [5,6] (Amakna) — coordenadas do tutorial oficial do Dofus Touch; nome do NPC: confere no jogo.",
+   "Não precisas de ferramenta específica para coletar no Touch atual: toca no recurso e escolhe a ação de ceifar (tutorial oficial). Se o NPC te vender uma foice de profissão, guarda-a — confere no jogo se é exigida.",
+   "Cada personagem pode ter até 3 profissões (tutorial oficial).",
+   "Para moer farinha, usa a oficina de Fazendeiro e as receitas da aba Profissões."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Trigo (nv.1); fabrico: Farinha de Trigo",
+    "onde": "Campos de Astrub, Campos de Cania, Campo dos Ingalsses, Planície dos Scarafolhas",
+    "xpPorItem": 10,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Guarda trigo/cevada para farinhas de faixa maior em vez de vender tudo."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 413,
+    "oQue": "Cevada (nv.10)",
+    "onde": "Campos de Cania, Campos de Astrub, Campo dos Ingalsses, Planície dos Scarafolhas",
+    "xpPorItem": 15,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 558,
+    "oQue": "Aveia (nv.20) e Arroz (nv.20 na enciclopédia oficial atual); fabrico: Farinha Mista (nv.20)",
+    "onde": "Aveia: Campos de Cania/Astrub e Campo dos Ingalsses. Arroz: Akwadala (Pandala)",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Atenção: guias antigos põem o Arroz no nv.50; a enciclopédia oficial atual põe nv.20 — confere no jogo."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 696,
+    "oQue": "Lúpulo (nv.30); fabrico: Farinha de Camponês (nv.30)",
+    "onde": "Campos de Cania, Campo dos Ingalsses, Planície dos Scarafolhas, Floresta dos Abraknídeos",
+    "xpPorItem": 25,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 862,
+    "oQue": "Linho (nv.40); fabrico: Farinha Integral (nv.40)",
+    "onde": "Campos de Cania, Campos de Astrub, Planície dos Scarafolhas, Campo dos Ingalsses",
+    "xpPorItem": 30,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. No mesmo linho, Alquimista colhe a flor e Fazendeiro ceifa o cereal: escolhe a ação certa."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 1084,
+    "oQue": "Centeio (nv.50)",
+    "onde": "Campos de Cania, Campo dos Ingalsses, Planície dos Scarafolhas",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 1402,
+    "oQue": "Malte (nv.60)",
+    "onde": "Campos de Cania, Campo dos Ingalsses, Planície dos Scarafolhas",
+    "xpPorItem": 40,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 1878,
+    "oQue": "Cânhamo (nv.70)",
+    "onde": "Campos de Cania, Campo dos Ingalsses, Planície dos Scarafolhas, Território dos Bandidos",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 2910,
+    "oQue": "Cânhamo (nv.70) — sem cereal novo nesta faixa",
+    "onde": "Campos de Cania e Campo dos Ingalsses",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. A partir daqui o XP por coleta já não sobe até ao 100; farinhas de vários ingredientes podem acelerar (receita de 5 slots=100 XP, 6=250, 7=500)."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 4663,
+    "oQue": "Cânhamo (nv.70) até ao 100; no 100 abre o Frosteez",
+    "onde": "Campos de Cania e Campo dos Ingalsses; local do Frosteez: confere no jogo",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   }
+  ]
+ },
+ "lenhador": {
+  "aliases": [
+   "lenhador",
+   "madeireiro",
+   "lumberjack",
+   "bûcheron",
+   "bucheron"
+  ],
+  "nome": "Lenhador",
+  "tipo": "coleta (com fabrico de tábuas)",
+  "resumo": "Corta árvores pelo Mundo dos Doze e transforma madeira em tábuas para artesãos. Recursos espalhados e muito disputados nas árvores boas.",
+  "comoPegar": [
+   "Fala com o NPC mestre de Lenhador em [4,8] (Canto dos Papatudos/Amakna) ou [5,-17] (Astrub) — coordenadas do tutorial oficial do Dofus Touch; nome do NPC: confere no jogo.",
+   "Não precisas de ferramenta específica para coletar no Touch atual: toca na árvore e escolhe cortar (tutorial oficial). Se o NPC te vender um machado de profissão, guarda-o — confere no jogo se é exigido.",
+   "Cada personagem pode ter até 3 profissões (tutorial oficial).",
+   "Para fazer tábuas, usa a oficina de Lenhador e as receitas da aba Profissões."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Madeira de Freixo (nv.1); fabrico: Tábua de Freixo",
+    "onde": "Floresta de Astrub, Floresta de Amakna, Planície dos Scarafolhas, Canto dos Papatudos",
+    "xpPorItem": 10,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 413,
+    "oQue": "Madeira de Castanheiro (nv.10); fabrico: Tábua de Castanheiro",
+    "onde": "Floresta de Astrub, Floresta de Cania, Floresta de Amakna, Planície dos Scarafolhas",
+    "xpPorItem": 15,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 558,
+    "oQue": "Madeira de Nogueira (nv.20); fabrico: Tábua de Nogueira",
+    "onde": "Floresta de Cania, Castelo de Amakna, Floresta de Amakna, Planície dos Scarafolhas",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 696,
+    "oQue": "Madeira de Carvalho (nv.30); fabrico: Tábua de Carvalho",
+    "onde": "Floresta de Cania, Floresta de Amakna, Planície dos Scarafolhas, Estrada Rochosa",
+    "xpPorItem": 25,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 862,
+    "oQue": "Madeira de Bordo (nv.40); fabrico: Tábua de Bordo",
+    "onde": "Rio Kawaii, Floresta de Amakna, Floresta dos Abraknídeos, Floresta de Astrub",
+    "xpPorItem": 30,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 1084,
+    "oQue": "Madeira de Teixo, Bombu, Olivioleta e Bambu (todos nv.50 na enciclopédia oficial atual)",
+    "onde": "Teixo: Floresta de Amakna e arredores. Bambu: Terrdala/Akwadala/Aldeia de Pandala. Bombu: Baía de Cania e Maciço de Cania",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Guias antigos põem Bombu/Olivioleta no nv.35; a enciclopédia oficial atual põe nv.50 — confere no jogo."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 1402,
+    "oQue": "Madeira de Cerejeira e Bambu Sombrio (nv.60)",
+    "onde": "Cerejeira: Floresta de Amakna, Campo dos Ingalsses, Lagos Encantados. Bambu Sombrio: Feudala e Plantala (Pandala)",
+    "xpPorItem": 40,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 1878,
+    "oQue": "Madeira de Ébano (nv.70); aos 75 abre o Kaliptus (47 XP/coleta)",
+    "onde": "Ébano: Floresta Maléfica, Floresta dos Abraknídeos, Território dos Porcos. Local do Kaliptus: confere no jogo",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 2619,
+    "oQue": "Madeira de Carpino (nv.80)",
+    "onde": "Floresta dos Abraknídeos, Floresta de Amakna, Canto dos Papatudos, Território dos Porcos",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 3815,
+    "oQue": "Madeira de Olmo (nv.90); no 100 abrem Bambu Sagrado e Álamo",
+    "onde": "Olmo: Orla da Floresta dos Abraknídeos, Floresta de Amakna, Aldeia dos Dopeuls. Locais do nv.100: confere no jogo",
+    "xpPorItem": 55,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   }
+  ]
+ },
+ "mineiro": {
+  "aliases": [
+   "mineiro",
+   "minerador",
+   "miner",
+   "mineur"
+  ],
+  "nome": "Mineiro",
+  "tipo": "coleta (com fabrico de ligas e polimento de pedras)",
+  "resumo": "Extrai minérios nas minas e funde ligas para ferreiros, além de polir pedras preciosas. Poucos pontos de coleta e muita concorrência nas minas boas.",
+  "comoPegar": [
+   "Fala com o NPC mestre de Mineiro em [9,-18] ou [23,-22] (tutorial oficial do Dofus Touch). O guia de Mineiro do Papycha indica Chipo Atufe em [9,-23] — coordenadas divergem entre fontes, confere no jogo.",
+   "Compra e guarda a Picareta do Mineiro que o NPC vende (guia Papycha): ela é exigida pelo menos para entrar na Mina de Krtek. Para coletar em geral, o tutorial oficial diz que não é preciso ferramenta específica — confere no jogo.",
+   "Cada personagem pode ter até 3 profissões (tutorial oficial).",
+   "Mina de Krtek [-20,-34]: exige Mineiro nv.20+, 6.666 kamas na posse e Picareta do Mineiro (não consumidos), mini-masmorra de 3 salas e limite de 2h/dia (guia Papycha)."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Ferro (nv.1)",
+    "onde": "Mina Hérale [5,19], Mina do Templo Enutrof [0,-3], Mina Auderie [-2,4] (guia Papycha)",
+    "xpPorItem": 10,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Papycha: Hérale tem 29 veios de Ferro (290 XP por volta completa)."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 413,
+    "oQue": "Cobre (nv.10); fabrico: Aluminite (nv.10)",
+    "onde": "Mina do Templo Sadida [-3,9], Mina Hérale [5,19] (guia Papycha)",
+    "xpPorItem": 15,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Papycha: Templo Sadida tem 21 Ferro + 31 Cobre (675 XP/volta)."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 558,
+    "oQue": "Bronze (nv.20); fabrico: Ebonite (nv.20)",
+    "onde": "Mina do Templo Sadida [-3,9], Mina de Sidimote [-25,24] (guia Papycha)",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Aos 20 já podes entrar na Mina de Krtek [-20,-34] (ver comoPegar)."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 696,
+    "oQue": "Cobalto (nv.30); fabrico: Magnesite (nv.30)",
+    "onde": "Mina do Templo Sadida [-3,9], Mina de Sidimote [-25,24], Mina Hérale [5,19] (guia Papycha)",
+    "xpPorItem": 25,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 862,
+    "oQue": "Manganês (nv.40); fabrico: Bakelite (nv.40) e polimento de pedras",
+    "onde": "Mina Hérale [5,19], Mina do Templo Sadida [-3,9], Esgotos de Brakmar [-22,32] (guia Papycha)",
+    "xpPorItem": 30,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 1084,
+    "oQue": "Estanho (nv.50); fabrico: pedras polidas (diamante, esmeralda, safira, rubi, cristal, madrepérola)",
+    "onde": "Mina de Sidimote [-25,24], Mina do Templo Sadida [-3,9], Mina Auderie [-2,4] (guia Papycha)",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 1402,
+    "oQue": "Prata (nv.60); fabrico: Quartzo/Kouartz (nv.60)",
+    "onde": "Mina de Sidimote [-25,24], Bellus Sel [10,11] (13 veios de Prata, guia Papycha)",
+    "xpPorItem": 40,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 1878,
+    "oQue": "Bauxita e Silicato (nv.70 na enciclopédia oficial atual)",
+    "onde": "Bauxita: Mina de Sidimote [-25,24], Gruta Hative [-25,45]. Silicato: Terrdala (Pandala) e Floresta Maléfica",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Guias antigos põem Silicato no nv.50; a enciclopédia oficial atual põe nv.70 — confere no jogo."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 2619,
+    "oQue": "Ouro e Dolomita (nv.80 na enciclopédia oficial atual); fabrico: Kriptonita (nv.80)",
+    "onde": "Ouro: Mina de Sidimote [-25,24], Esgotos de Brakmar [-22,32], Masmorra dos Ferreiros [13,21]. Dolomita: Mina Ded Aléïcar [-2,17] e minas de Frigost (guia Papycha)",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Guias antigos põem Dolomita no nv.100; a enciclopédia oficial atual põe nv.80 — confere no jogo."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 4197,
+    "oQue": "Ouro/Dolomita (nv.80) até ao 100; no 100 abre a Obsidiana",
+    "onde": "Minas de Sidimote e Brakmar; Obsidiana: Berço de Alma [-56,-76] em Frigost (guia Papycha)",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Prepara stock de minérios para as ligas de nv.100 (Piruta, Kobalita, Rutilo, Ardonita)."
+   }
+  ]
  },
  "alquimista": {
   "aliases": [
-   "alquimista"
+   "alquimista",
+   "alchemist",
+   "alchimiste"
   ],
-  "faixas": [],
   "nome": "Alquimista",
-  "resumo": "Coleta plantas e faz poções; coleta pode virar lucro (confere demanda no HdV do teu servidor). Rota detalhada na Fase 2.",
-  "tipo": "coleta + fabricação"
+  "tipo": "coleta + fabrico de poções",
+  "resumo": "Colhe flores e plantas e prepara poções de cura, teletransporte e esquecimento de profissão. É a profissão de coleta cujos produtos os jogadores usam diretamente.",
+  "comoPegar": [
+   "Fala com o NPC mestre de Alquimista em [5,-18] (Astrub) ou [23,-28] (Pandala) — coordenadas do tutorial oficial do Dofus Touch; nome do NPC: confere no jogo.",
+   "Não precisas de ferramenta específica para coletar no Touch atual: toca na planta e escolhe colher (tutorial oficial). Se o NPC te vender luvas/foice de profissão, guarda-as — confere no jogo se são exigidas.",
+   "Cada personagem pode ter até 3 profissões (tutorial oficial).",
+   "Para fazer poções, usa a oficina de Alquimista e as receitas da aba Profissões."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Flor de Linho (nv.1); fabrico: Poção de Mini-Cura e Poção de Retorno (receitas nv.1)",
+    "onde": "Campos de Cania, Campos de Astrub, Campo dos Ingalsses, Planície dos Scarafolhas",
+    "xpPorItem": 10,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. No linho, escolhe colher a flor (Alquimista), não ceifar o cereal (Fazendeiro)."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 413,
+    "oQue": "Flor de Cânhamo (nv.10); fabrico: Poção de Mini-Cura Superior (nv.10)",
+    "onde": "Campos de Cania, Campo dos Ingalsses, Planície dos Scarafolhas, Território dos Bandidos",
+    "xpPorItem": 15,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 558,
+    "oQue": "Trevo de 5 Folhas (nv.20)",
+    "onde": "Local exato: confere no jogo (planta espalhada por zonas de Amakna/Astrub segundo a enciclopédia oficial)",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Ingrediente clássico da Poção de Retorno: guarda stock."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 696,
+    "oQue": "Folha de Hortelã Selvagem (nv.30)",
+    "onde": "Local exato: confere no jogo",
+    "xpPorItem": 25,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 862,
+    "oQue": "Orquídea Freyesque (nv.40)",
+    "onde": "Local exato: confere no jogo",
+    "xpPorItem": 30,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 1084,
+    "oQue": "Edelvais (nv.50)",
+    "onde": "Muitas zonas segundo a enciclopédia oficial (ex.: Maciço de Cania, Floresta dos Abraknídeos, Montanha dos Craqueleurs, Aldeia dos Bworks)",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Última planta nova até ao 100 na enciclopédia oficial atual (Semente de Pandouille e Perce-Neige só no 100)."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 1602,
+    "oQue": "Edelvais (nv.50) — sem planta nova; fabrico: Água de Fada e Sangue de Unikron (nv.60, 6 slots=250 XP)",
+    "onde": "Zonas do Edelvais acima; confere no jogo",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Daqui em diante, poções de vários ingredientes sobem muito mais rápido que só colher."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 2414,
+    "oQue": "Edelvais (nv.50) + poções de 6-7 slots (250-500 XP)",
+    "onde": "Zonas do Edelvais acima; confere no jogo",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 3741,
+    "oQue": "Edelvais (nv.50) + poções de 7 slots (500 XP, a partir do nv.80)",
+    "onde": "Zonas do Edelvais acima; confere no jogo",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 5995,
+    "oQue": "Edelvais (nv.50) + poções até ao 100; no 100 abrem Semente de Pandouille (Pandala) e Perce-Neige (Frigost/Nowel)",
+    "onde": "Pandouille: Aerdala, Aldeia de Pandala, Akwadala, Plantala, Terrdala. Perce-Neige: Campos de Gelo e Floresta dos Pinheiros Perdidos (Frigost)",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Guias antigos põem a Semente de Pandouille no nv.50; a enciclopédia oficial atual põe nv.100 — confere no jogo."
+   }
+  ]
  },
  "cacador": {
   "aliases": [
@@ -141,62 +559,1884 @@
   ],
   "tipo": "coleta + preparo"
  },
- "fabricante-de-chaves": {
-  "aliases": [
-   "chaves",
-   "bricoleur",
-   "chaveiro"
-  ],
-  "faixas": [],
-  "nome": "Fabricante de Chaves (Bricoleur)",
-  "resumo": "Fabrica chaves de masmorra com recursos dos chefes — evita comprar chave. Rota detalhada na Fase 2.",
-  "tipo": "fabricação"
- },
- "fazendeiro": {
-  "aliases": [
-   "fazendeiro",
-   "agricultor"
-  ],
-  "faixas": [],
-  "nome": "Fazendeiro",
-  "resumo": "Colhe cereais (trigo, centeio, arroz...). Base do Padeiro. Rota detalhada entra na Fase 2 — confere no jogo onde pegar.",
-  "tipo": "coleta"
- },
- "lenhador": {
-  "aliases": [
-   "lenhador"
-  ],
-  "faixas": [],
-  "nome": "Lenhador",
-  "resumo": "Corta madeira pra fabricação e chaves. Rota detalhada na Fase 2.",
-  "tipo": "coleta"
- },
- "mineiro": {
-  "aliases": [
-   "mineiro"
-  ],
-  "faixas": [],
-  "nome": "Mineiro",
-  "resumo": "Minera minérios pra ferreiro/joalheiro e chaves. Rota detalhada na Fase 2.",
-  "tipo": "coleta"
- },
- "padeiro": {
-  "aliases": [
-   "padeiro"
-  ],
-  "faixas": [],
-  "nome": "Padeiro",
-  "resumo": "Faz pães com farinha do Fazendeiro. Comida de cura barata. Rota detalhada na Fase 2.",
-  "tipo": "fabricação"
- },
  "peixeiro": {
   "aliases": [
    "peixeiro",
-   "pescador"
+   "fisherman",
+   "fishmonger",
+   "pêcheur",
+   "pecheur",
+   "poissonnier"
   ],
-  "faixas": [],
   "nome": "Peixeiro",
-  "resumo": "Pesca e prepara peixes. Rota detalhada na Fase 2.",
-  "tipo": "coleta + preparo"
+  "tipo": "coleta (Pescador, com esvisceramento) + preparo comestível (Peixeiro, profissão separada)",
+  "resumo": "No Touch são duas profissões: o Pescador pesca nos cardumes e esviscera o peixe; o Peixeiro (profissão de fabrico separada) cozinha o peixe esviscerado para virar comida. Subir só Pescador já rende peixe vendável.",
+  "comoPegar": [
+   "Pescador: fala com o NPC mestre em [9,0] ou [4,-17] (tutorial oficial do Dofus Touch); nome do NPC: confere no jogo.",
+   "Peixeiro (preparo): NPC mestre em [4,-17] ou [15,26] (tutorial oficial). Conta como outra das tuas 3 profissões — decide se vale o slot.",
+   "Para coletar em geral o tutorial oficial diz que não é preciso ferramenta específica, mas a pesca usa vara de pesca com alcance conforme o nível (wiki do Touch) — compra a vara no NPC/loja e confere no jogo qual equipar.",
+   "Cada personagem pode ter até 3 profissões (tutorial oficial). Esviscerar faz-se na oficina de Pescador; cozinhar, na de Peixeiro."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Cardumes pequenos de rio/mar (nv.1): Gobião, Truta, Peixe-Gatinho, Gramarão, Caranguejo Surimi, Peixe Empanado",
+    "onde": "Lago de Astrub [1,-17], Rio Kawaii [8,1] a [12,2], Porto de Madrestam (wiki do Touch)",
+    "xpPorItem": 10,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Pesca rende 1 peixe por coleta (wiki do Touch)."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 413,
+    "oQue": "Cardume de peixes de rio (nv.10): Truta, Peixe-Gatinho, Carpa de Iem, Lúcio",
+    "onde": "Rio Kawaii, Território dos Porcos, Lagos Encantados, Floresta de Amakna",
+    "xpPorItem": 15,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 558,
+    "oQue": "Cardume de peixes de mar (nv.20): Sardinha Brilhante, Kralamoure, Caranguejo Surimi, Peixe Empanado",
+    "onde": "Porto de Madrestam, Sufokia [10,22], Costa de Asse, Ilha da Cawotte",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 870,
+    "oQue": "Cardume de peixes de mar (nv.20) — sem cardume novo aos 30",
+    "onde": "Porto de Madrestam, Sufokia e costas acima",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 862,
+    "oQue": "Cardume grande de rio (nv.40): Peixe-Gatinho, Carpa de Iem, Lúcio, Robalo",
+    "onde": "Rios e lagos de Amakna; ponto exato: confere no jogo",
+    "xpPorItem": 30,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 1084,
+    "oQue": "Cardume grande de mar (nv.50): Peixe Empanado, Sardinha Brilhante, Kralamoure, Raia Azul",
+    "onde": "Costas e portos; ponto exato: confere no jogo",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 1602,
+    "oQue": "Cardume grande de mar (nv.50) — sem cardume novo aos 60 (o Piraniak da enciclopédia oficial é nv.60, Ilha da Ascensão)",
+    "onde": "Costas e portos; Piraniak: Templo da Ascensão/Praia de Orado segundo a enciclopédia oficial",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 1878,
+    "oQue": "Cardume gigante de rio (nv.70): Carpa de Iem, Lúcio, Robalo, Perca",
+    "onde": "Rios de nível alto; ponto exato: confere no jogo",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 2619,
+    "oQue": "Cardume gigante de mar (nv.80): Sardinha Brilhante, Kralamoure, Raia Azul, Tubarão Martelo-Foice",
+    "onde": "Mares de nível alto; ponto exato: confere no jogo",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 4197,
+    "oQue": "Cardume gigante de mar (nv.80) até ao 100; no 100 abre o cardume de Frigost (50 XP)",
+    "onde": "Mares acima; Frigost: confere no jogo",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. O cardume de Frigost rende os mesmos 50 XP do gigante de mar (wiki do Touch)."
+   }
+  ]
+ },
+ "padeiro": {
+  "aliases": [
+   "padeiro",
+   "boulanger",
+   "baker",
+   "padaria",
+   "pão",
+   "pao"
+  ],
+  "nome": "Padeiro",
+  "tipo": "Fabricação (comida/consumível)",
+  "resumo": "Transforma as farinhas do Fazendeiro em pães que recuperam PV entre lutas. Combina muito bem com Fazendeiro no mesmo personagem ou em outro da conta.",
+  "comoPegar": [
+   "Fala com o NPC mestre de Padeiro numa das posições do tutorial oficial do Touch: [4,-20], [3,0] ou [4,13].",
+   "A wiki Touch antiga cita Sam Croa em Astrub, Kelog Hornflex em [3,0] e Harry Cobbe em [4,13], mas com coordenada de Astrub diferente da oficial — confere no jogo qual NPC está em [4,-20].",
+   "Pega a ferramenta da profissão, o Amassador (The Kneader / Le Pétrisseur) — confere no jogo como obtê-la hoje.",
+   "Fabrica nos fornos da padaria/oficina de padeiro, seguindo a receita na aba Profissões.",
+   "Limite geral do Touch (tutorial oficial): até 3 profissões por personagem, além de 3 especializações de forjamagia."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Pão de Amakna (Pain d'Amakna) — receita de 2 slots: 1 Água + 1 Farinha de Trigo.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 10,
+    "dica": "Guia Touch da wiki: ~192 pães até o 10. Ter Fazendeiro antes facilita muito."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 248,
+    "oQue": "Pão de Flocos de Aveia (Pain aux Flocons d'Avoine) — 3 slots: 1 Água Potável + 1 Fermento de Padeiro + 1 Farinha de Aveia.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 25,
+    "dica": "No 10 desbloqueiam as receitas de 3 slots (25 XP)."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 223,
+    "oQue": "Pão Integral de Trigo (Pain au Blé Complet) — 4 slots: 1 Água Potável + 1 Fermento de Padeiro + 1 Farinha de Trigo + 1 Trigo.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 50,
+    "dica": "É a receita apontada como mais eficiente nessa faixa no guia Touch."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 348,
+    "oQue": "Continua o Pão Integral de Trigo — 4 slots: Água Potável + Fermento + Farinha de Trigo + Trigo.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 50,
+    "dica": "Alternativa citada: Pão de Centeio (farinha e grão de centeio), se tiveres Fazendeiro alto."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 259,
+    "oQue": "Pão dos Campos (Pain des Champs) — 5 slots: Água Potável + Fermento + Farinha de Trigo + Farinha de Linho + Farinha de Malte.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 100,
+    "dica": "No 40 desbloqueiam as receitas de 5 slots (100 XP)."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 380,
+    "oQue": "Continua o Pão dos Campos — 5 slots: Água Potável + Fermento + Farinhas de Trigo, Linho e Malte.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 100,
+    "dica": "Guarda farinha de centeio/cevada/aveia para a faixa dos 60."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 225,
+    "oQue": "Pão de Cereais (Pain aux Céréales) — 6 slots: Água Potável + Fermento + Farinhas de Trigo, Cevada, Aveia e Centeio.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 250,
+    "dica": "No 60 desbloqueiam as receitas de 6 slots (250 XP). Sem Fazendeiro, o custo das 4 farinhas pesa — compara com continuar o Pão dos Campos."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 338,
+    "oQue": "Continua o Pão de Cereais — 6 slots: Água Potável + Fermento + 4 farinhas (Trigo, Cevada, Aveia, Centeio).",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 250,
+    "dica": "Receitas de 2 slots já não dão XP a partir do 60."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 524,
+    "oQue": "Continua o Pão de Cereais — 6 slots (250 XP, continua dando XP até o 99).",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 250,
+    "dica": "No 80 desbloqueiam receitas de 7 slots (500 XP), mas não achei receita de padeiro de 7 slots verificada em fonte Touch — confere no jogo na lista de receitas; se houver uma barata, ela corta a quantidade quase pela metade."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 840,
+    "oQue": "Continua o Pão de Cereais — 6 slots (250 XP) até o 100.",
+    "onde": "Farinhas vêm do Fazendeiro (moer cereais) ou do mercado/HdV; água e fermento de padeiro compram-se/farmam-se — confere preço no jogo. Oficina: padaria/forno.",
+    "xpPorItem": 250,
+    "dica": "Quantidade estimada pela tabela de XP da wiki Touch; se achares receita de 7 slots no jogo, confere e recalcula (500 XP/item)."
+   }
+  ]
+ },
+ "acougueiro": {
+  "aliases": [
+   "açougueiro",
+   "acougueiro",
+   "boucher",
+   "butcher",
+   "carne",
+   "açougue"
+  ],
+  "nome": "Açougueiro",
+  "tipo": "Fabricação (comida/consumível)",
+  "resumo": "Transforma a carne conservada do Caçador em carne comestível que recupera PV. Combina com Caçador: um caça e conserva, o outro tempera e assa.",
+  "comoPegar": [
+   "Fala com o NPC mestre de Açougueiro numa das posições do tutorial oficial do Touch: [5,-20] ou [-29,32] (Brakmar).",
+   "A wiki Touch antiga cita Saketsu em Astrub [0,-15], Ala Raine em Bonta e Boud Chair em Brakmar [-29,32] — a coordenada de Astrub difere da oficial, confere no jogo.",
+   "Pega a ferramenta da profissão, o Cutelo de Açougueiro (Butcher Cleaver / Hachoir de Boucher) — confere no jogo como obtê-lo hoje.",
+   "Fabrica na oficina/açougue, seguindo a receita na aba Profissões. A carne conservada vem do Caçador ou do mercado.",
+   "Limite geral do Touch (tutorial oficial): até 3 profissões por personagem, além de 3 especializações de forjamagia."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Nuggets ou Larva Salgada — 2 slots: 1 Óleo de Fritura + 1 Carne de Ave Conservada, ou 1 Medida de Sal + 1 Carne de Larva Conservada.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 10,
+    "dica": "Carne de nível 1: larvas, tofus e moskitos. ~192 itens até o 10."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 248,
+    "oQue": "Perna de Papatudo Assada (Cuisse de Bouftou rôtie) — 3 slots: 1 Óleo de Fritura + 1 Dose de Suco Saboroso + 1 Perna de Papatudo Conservada.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 25,
+    "dica": "No 10 desbloqueiam as receitas de 3 slots (25 XP). Carne conservada de papatudo/papatonho."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 223,
+    "oQue": "Wabbit Grelhado (Wabbit gwillé) — 4 slots: Óleo de Fritura + Medidas de Pimenta + Especiarias + Perna de Wabbit Conservada.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 50,
+    "dica": "No 20 desbloqueiam as receitas de 4 slots (50 XP)."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 348,
+    "oQue": "Continua o Wabbit Grelhado — 4 slots; ou Presunto Cozido (3 slots: Salada + Pimenta + Lombo de Porco Conservado) se a carne de porco estiver mais barata.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 50,
+    "dica": "Guarda focinhos conservados: eles entram na receita de 5 slots dos 40."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 259,
+    "oQue": "Salada de Focinho (Salade de Museau) — 5 slots: Medidas de Sal + Medidas de Pimenta + Avelã + Água + Focinho Conservado.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 100,
+    "dica": "No 40 desbloqueiam as receitas de 5 slots (100 XP)."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 380,
+    "oQue": "Salada de Focinho ** — 5 slots, com focinho conservado ** (nível 50).",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 100,
+    "dica": "Versões com ** pedem carne conservada de nível maior (Caçador mais alto) e curam mais."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 225,
+    "oQue": "Bife de Kanigrou (Entrecôte de Kanigrou) — 6 slots: Sal + Pimenta + Salada + Água + Óleo de Fritura + Carne de Kanigrou Conservada.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 250,
+    "dica": "No 60 desbloqueiam as receitas de 6 slots (250 XP). Carne de kanigrou pede Caçador alto — confere o nível exigido no jogo."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 338,
+    "oQue": "Continua o Bife de Kanigrou — 6 slots (250 XP).",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 250,
+    "dica": "Receitas de 2 slots já não dão XP a partir do 60; as de 3 slots param no 80."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 262,
+    "oQue": "Bife de Crocodaille (Entrecôte de Crocodaille) — 7 slots: Sal + Pimenta + Salada + Água + Suco Saboroso + Óleo de Fritura + Carne de Crocodaille Conservada.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 500,
+    "dica": "No 80 desbloqueiam as receitas de 7 slots (500 XP). Confere no jogo o nível de Caçador da carne conservada."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 420,
+    "oQue": "Continua o Bife de Crocodaille — 7 slots (500 XP) até o 100.",
+    "onde": "Carne conservada vem do Caçador (preparar a carne caçada) ou do mercado; sal/pimenta/óleo/salada são temperos compráveis — confere no jogo onde estão mais baratos. Oficina: açougue.",
+    "xpPorItem": 500,
+    "dica": "Alternativa de 7 slots citada na wiki Touch: Patê Imperial (4 carnes conservadas nível 100 + salada, óleo e cebola) — só vale se tiveres as carnes."
+   }
+  ]
+ },
+ "fabricante-de-chaves": {
+  "aliases": [
+   "fabricante de chaves",
+   "bricoleur",
+   "manitas",
+   "handyman",
+   "marceneiro",
+   "faz-tudo",
+   "chaves",
+   "criação de montarias"
+  ],
+  "nome": "Fabricante de Chaves",
+  "tipo": "Fabricação (chaves de calabouço e itens de criação de montarias)",
+  "resumo": "Fabrica chaves de calabouços e itens de cercado/criação de montarias (comedouro, bebedouro, acariciador etc.) a partir de recursos variados. É das profissões mais caras e lentas de subir. Nome PT: nome PT confere no jogo — em FR é Bricoleur, em ES é Manitas; não achei o nome português confirmado em fonte oficial Touch",
+  "comoPegar": [
+   "Fala com o NPC mestre numa das posições do tutorial oficial do Touch: [4,-16], [-26,-60] (Bonta) ou [-30,35] (Brakmar).",
+   "Wiki Touch: Liroye Merline em Bonta [-26,-60] e Fidji Merline em Brakmar [-30,35]; para aprender, leva 20 Tábuas de Freixo e 15 Tábuas de Bordo (as tábuas são consumidas).",
+   "Pega a ferramenta da profissão, o Martelo do Fabricante de Chaves (Handyman Hammer / Marteau du Bricoleur) — confere no jogo como obtê-lo hoje.",
+   "Fabrica no ateliê da profissão (Bonta [-26,-60], Brakmar [-30,35] segundo a wiki Touch).",
+   "Limite geral do Touch (tutorial oficial): até 3 profissões por personagem, além de 3 especializações de forjamagia."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Acariciador de Pena de Piou — 2 slots: 1 Tábua de Freixo + 1 Pena de Piou (qualquer cor). Alternativa: Bebedouro de Freixo (tábua + água).",
+    "onde": "Tábua de Freixo vem do Lenhador (20 Madeira de Freixo + 10 Resina Vegetal por tábua, enciclopédia oficial) ou do mercado; penas de piou são drops de pious. Oficina: ateliê em Bonta/Brakmar.",
+    "xpPorItem": 10,
+    "dica": "~192 itens até o 10. Escolhe a cor de pena mais barata no mercado."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 619,
+    "oQue": "Continua o Acariciador de Pena de Piou / Bebedouro — 2 slots (10 XP).",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 10,
+    "dica": "Parcial: não achei receita de 3 slots barata verificada em fonte Touch para esta faixa — confere no jogo a lista de receitas; se houver uma de 3 slots (25 XP) viável, a quantidade cai para ~248."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 223,
+    "oQue": "Chave do Calabouço dos Bworks — receita de profissão nível 20, 4 slots: 5 Pelos de Barba de Bwork Mago + 5 Pontas de Flecha de Bwork Arqueiro + 5 Couros Roxos de Bwork + 5 Cervejas de Bwork (enciclopédia oficial Touch).",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 50,
+    "dica": "No 20 desbloqueiam as receitas de 4 slots (50 XP). Atenção: o nível do item (50) é diferente do nível de profissão da receita (20)."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 348,
+    "oQue": "Continua a Chave dos Bworks — 4 slots (50 XP). A enciclopédia oficial também lista chaves de nível 30 (Papatudos, Ferreiros, Campos), mas não verifiquei os slots delas — confere no jogo.",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 50,
+    "dica": "Se uma chave dos 30 tiver 4+ slots e ingredientes mais baratos, troca."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 259,
+    "oQue": "Chave do Calabouço dos Blops — receita de profissão nível 40, 5 slots: 2 Flores de Blop de cada cor (Coco, Reinette, Griotte, Índigo) + 4 Pétalas de Blop (enciclopédia oficial Touch). Alternativa: Chave dos Escarafolhas, também 5 slots (asas das 4 cores + vísceras).",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 100,
+    "dica": "No 40 desbloqueiam as receitas de 5 slots (100 XP)."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 380,
+    "oQue": "Continua a Chave dos Blops (ou Escarafolhas) — 5 slots (100 XP).",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 100,
+    "dica": "Compara o preço das flores/asas no mercado antes de comprar em massa."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 561,
+    "oQue": "Continua a Chave dos Blops — 5 slots (100 XP).",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 100,
+    "dica": "Parcial: no 60 desbloqueiam receitas de 6 slots (250 XP), mas não verifiquei uma receita de 6 slots barata em fonte Touch — confere no jogo; se achares, a quantidade da faixa cai de ~561 para ~225."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 845,
+    "oQue": "Continua a Chave dos Blops — 5 slots (100 XP), ou a chave de 6/7 slots que confirmares no jogo.",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 100,
+    "dica": "Receitas de 2 slots já não dão XP a partir do 60."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 1310,
+    "oQue": "Continua a Chave dos Blops — 5 slots (100 XP, continua dando XP). A enciclopédia oficial lista a Chave da Toca do Wa Wabbit (nível 80), mas não verifiquei receita/slots dela no Touch — confere no jogo.",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 100,
+    "dica": "Parcial: sem receita de 7 slots verificada, a quantidade é a da rota segura de 5 slots; com 7 slots (500 XP) seriam ~262."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 2099,
+    "oQue": "Continua a Chave dos Blops — 5 slots (100 XP) até o 100. Chaves de nível 90-100 existem na enciclopédia oficial (Abraknídeos, Koulosse, Canídeos, Dragão Porco), mas receita/slots não verificados — confere no jogo.",
+    "onde": "Ingredientes são drops dos monstros do calabouço/área da chave ou do mercado/HdV. Oficina: ateliê do fabricante de chaves (Bonta/Brakmar).",
+    "xpPorItem": 100,
+    "dica": "Parcial: com uma receita verificada de 7 slots (500 XP) a faixa cairia para ~420 itens. Confere antes de gastar."
+   }
+  ]
+ },
+ "joalheiro": {
+  "aliases": [
+   "joalheiro",
+   "anéis",
+   "amuletos"
+  ],
+  "nome": "Joalheiro",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica anéis e amuletos. Combina com Mineiro. No nível 65 pode virar Joiamago.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Joalheiros: Amakna [0,2] ou Astrub [5,-19] (oficial Touch; o Papycha traz coordenadas diferentes, [5,-18] e [23,-28] — vale o oficial, confere no jogo). Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Joalheiros; ingredientes em geral minérios (Mineiro) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "sapateiro": {
+  "aliases": [
+   "sapateiro",
+   "botas",
+   "cintos"
+  ],
+  "nome": "Sapateiro",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica botas e cintos. No nível 65 pode virar Sapatomago.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Sapateiros: Astrub [5,-19] ou Amakna [5,1] (oficial Touch). Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bottes du Boufton' (botas do Boufton; confere o nome em português no jogo)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bottes du Boufton' (botas do Boufton; confere o nome em português no jogo)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bottes du Boufton' (botas do Boufton; confere o nome em português no jogo)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bottes du Boufton' (botas do Boufton; confere o nome em português no jogo)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bottes du Boufton' (botas do Boufton; confere o nome em português no jogo)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bottes du Boufton' (botas do Boufton; confere o nome em português no jogo)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Sapateiros; ingredientes em geral couros/drops de monstros (confere a receita no jogo)",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "alfaiate": {
+  "aliases": [
+   "alfaiate",
+   "capas",
+   "chapéus"
+  ],
+  "nome": "Alfaiate",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica capas, chapéus e mochilas. No nível 65 pode virar Costumago. Atenção: guia antigo do Papycha dizia que só aprendia pelo Manual do Alfaiate do Calabouço dos Ferreiros, mas o site oficial atual e o Papycha atualizado indicam NPC em Astrub/Amakna — confere no jogo.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Alfaiates: Astrub [5,-19] ou Amakna [2,2] (oficial Touch). Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita de 2 ingredientes mais barata (Papycha: sem receita específica, muitas opções — confere no jogo)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Alfaiates; ingredientes em geral de drops de monstros e recursos de outras profissões (confere a receita no jogo)",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "fabricante-de-escudos": {
+  "aliases": [
+   "fabricante de escudos",
+   "artesão de escudos",
+   "ferreiro de escudos",
+   "fabricante de troféus",
+   "escudos",
+   "troféus",
+   "faconneur",
+   "artificer"
+  ],
+  "nome": "Fabricante de Escudos e Troféus",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica escudos e troféus (Façonneur/Artificer nas fontes Touch). É a profissão dos troféus menor/normal/maior. Não tem especialização de forjamagia (troféu/escudo não se mageia, segundo o Papycha). Nome PT: nome exato em português: confere no jogo",
+  "comoPegar": [
+   "Aprender em [23,-27] (oficial Touch, única coordenada listada). Nome do NPC e nome exato da profissão em português: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Sphère à Metarias' (esfera de metaria; confere o nome em português no jogo)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Sphère à Metarias' (esfera de metaria; confere o nome em português no jogo)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Sphère à Metarias' (esfera de metaria; confere o nome em português no jogo)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Sphère à Metarias' (esfera de metaria; confere o nome em português no jogo)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Sphère à Metarias' (esfera de metaria; confere o nome em português no jogo)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Sphère à Metarias' (esfera de metaria; confere o nome em português no jogo)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina da profissão em [23,-27] (confere no jogo); ingredientes variados, confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "ferreiro-de-espadas": {
+  "aliases": [
+   "ferreiro de espadas",
+   "ferreiro de espada",
+   "espadas"
+  ],
+  "nome": "Ferreiro de Espadas",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só espadas. No Touch cada tipo de arma é uma profissão separada (não é o Ferreiro unificado do PC). No nível 65 pode virar Forjamago de Espadas.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Ferreiros: Astrub [5,-17] ou Amakna [-1,2] (site oficial do Touch) e escolher Ferreiro de Espadas. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita de espada de 2 ingredientes mais barata (Papycha não lista receita base para espadas — confere no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita de espada de 2 ingredientes mais barata (Papycha não lista receita base para espadas — confere no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita de espada de 2 ingredientes mais barata (Papycha não lista receita base para espadas — confere no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita de espada de 2 ingredientes mais barata (Papycha não lista receita base para espadas — confere no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita de espada de 2 ingredientes mais barata (Papycha não lista receita base para espadas — confere no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita de espada de 2 ingredientes mais barata (Papycha não lista receita base para espadas — confere no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "ferreiro-de-adagas": {
+  "aliases": [
+   "ferreiro de adagas",
+   "ferreiro de adaga",
+   "adagas"
+  ],
+  "nome": "Ferreiro de Adagas",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só adagas. Profissão separada no Touch. No nível 65 pode virar Forjamago de Adagas.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Ferreiros: Astrub [5,-17] ou Amakna [-1,2] (oficial Touch) e escolher Ferreiro de Adagas. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base indicada pelo Papycha: 'Epée de Boisaille' (nome em francês na fonte; confere o nome em português e a receita no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base indicada pelo Papycha: 'Epée de Boisaille' (nome em francês na fonte; confere o nome em português e a receita no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base indicada pelo Papycha: 'Epée de Boisaille' (nome em francês na fonte; confere o nome em português e a receita no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base indicada pelo Papycha: 'Epée de Boisaille' (nome em francês na fonte; confere o nome em português e a receita no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base indicada pelo Papycha: 'Epée de Boisaille' (nome em francês na fonte; confere o nome em português e a receita no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base indicada pelo Papycha: 'Epée de Boisaille' (nome em francês na fonte; confere o nome em português e a receita no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "ferreiro-de-machados": {
+  "aliases": [
+   "ferreiro de machados",
+   "ferreiro de machado",
+   "machados"
+  ],
+  "nome": "Ferreiro de Machados",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só machados. Profissão separada no Touch. No nível 65 pode virar Forjamago de Machados.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Ferreiros: Astrub [5,-17] ou Amakna [-1,2] (oficial Touch) e escolher Ferreiro de Machados. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Hachette de Bûcheron' (machadinha de lenhador; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Hachette de Bûcheron' (machadinha de lenhador; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Hachette de Bûcheron' (machadinha de lenhador; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Hachette de Bûcheron' (machadinha de lenhador; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Hachette de Bûcheron' (machadinha de lenhador; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Hachette de Bûcheron' (machadinha de lenhador; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "ferreiro-de-martelos": {
+  "aliases": [
+   "ferreiro de martelos",
+   "ferreiro de martelo",
+   "martelos"
+  ],
+  "nome": "Ferreiro de Martelos",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só martelos. Profissão separada no Touch. No nível 65 pode virar Forjamago de Martelos.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Ferreiros: Astrub [5,-17] ou Amakna [-1,2] (oficial Touch) e escolher Ferreiro de Martelos. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Marteau de Boisaille' (martelo de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Marteau de Boisaille' (martelo de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Marteau de Boisaille' (martelo de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Marteau de Boisaille' (martelo de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Marteau de Boisaille' (martelo de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Marteau de Boisaille' (martelo de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "ferreiro-de-pas": {
+  "aliases": [
+   "ferreiro de pás",
+   "ferreiro de pas",
+   "ferreiro de pá",
+   "pás"
+  ],
+  "nome": "Ferreiro de Pás",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só pás. Profissão separada no Touch. No nível 65 pode virar Forjamago de Pás.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Ferreiros: Astrub [5,-17] ou Amakna [-1,2] (oficial Touch) e escolher Ferreiro de Pás. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Pelle de Boisaille' (pá de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Pelle de Boisaille' (pá de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Pelle de Boisaille' (pá de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Pelle de Boisaille' (pá de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Pelle de Boisaille' (pá de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Pelle de Boisaille' (pá de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Ferreiros (aprender em Astrub [5,-17] ou Amakna [-1,2], oficial Touch); ingredientes: minérios (Mineiro) e madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "escultor-de-arcos": {
+  "aliases": [
+   "escultor de arcos",
+   "escultor de arco",
+   "arcos"
+  ],
+  "nome": "Escultor de Arcos",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só arcos, com madeira. Profissão separada no Touch. No nível 65 pode virar Escultomago de Arcos.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Escultores: Astrub [5,-16] ou Amakna [3,12] (oficial Touch) e escolher Escultor de Arcos. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Cordão de Linho ('Ficelle en Lin' no Papycha) até o nível 20, depois 'Arc de Boisaille' (arco de madeira; confere os nomes em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Papycha: faça só cordões de linho até o 20 — você usa ou revende todos. Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Cordão de Linho ('Ficelle en Lin' no Papycha) até o nível 20, depois 'Arc de Boisaille' (arco de madeira; confere os nomes em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Cordão de Linho ('Ficelle en Lin' no Papycha) até o nível 20, depois 'Arc de Boisaille' (arco de madeira; confere os nomes em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Cordão de Linho ('Ficelle en Lin' no Papycha) até o nível 20, depois 'Arc de Boisaille' (arco de madeira; confere os nomes em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Cordão de Linho ('Ficelle en Lin' no Papycha) até o nível 20, depois 'Arc de Boisaille' (arco de madeira; confere os nomes em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Cordão de Linho ('Ficelle en Lin' no Papycha) até o nível 20, depois 'Arc de Boisaille' (arco de madeira; confere os nomes em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "escultor-de-bastoes": {
+  "aliases": [
+   "escultor de bastões",
+   "escultor de bastoes",
+   "escultor de cajados",
+   "cajados",
+   "bastões"
+  ],
+  "nome": "Escultor de Bastões",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só bastões/cajados, com madeira. Profissão separada no Touch. No nível 65 pode virar Escultomago de Bastões.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Escultores: Astrub [5,-16] ou Amakna [3,12] (oficial Touch) e escolher Escultor de Bastões. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bâton de Boisaille' (bastão de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bâton de Boisaille' (bastão de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bâton de Boisaille' (bastão de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bâton de Boisaille' (bastão de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bâton de Boisaille' (bastão de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Bâton de Boisaille' (bastão de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "escultor-de-varinhas": {
+  "aliases": [
+   "escultor de varinhas",
+   "escultor de varinha",
+   "varinhas"
+  ],
+  "nome": "Escultor de Varinhas",
+  "tipo": "fabricação de equipamentos",
+  "resumo": "Fabrica só varinhas, com madeira. Profissão separada no Touch. No nível 65 pode virar Escultomago de Varinhas.",
+  "comoPegar": [
+   "Falar com o NPC da oficina de Escultores: Astrub [5,-16] ou Amakna [3,12] (oficial Touch) e escolher Escultor de Varinhas. Nome do NPC: confere no jogo."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Baguette de Boisaille' (varinha de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 11,
+    "ate": 20,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Baguette de Boisaille' (varinha de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 10 abre receita de 3 ingredientes (25 XP): só vale se o custo por XP for menor."
+   },
+   {
+    "de": 21,
+    "ate": 30,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Baguette de Boisaille' (varinha de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 20 abre receita de 4 ingredientes (50 XP)."
+   },
+   {
+    "de": 31,
+    "ate": 40,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Baguette de Boisaille' (varinha de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 41,
+    "ate": 50,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Baguette de Boisaille' (varinha de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa. No nível 40 abre receita de 5 ingredientes (100 XP)."
+   },
+   {
+    "de": 51,
+    "ate": 60,
+    "itens": null,
+    "oQue": "Receita base do Papycha: 'Baguette de Boisaille' (varinha de madeira; confere o nome em português no jogo)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 10,
+    "dica": "Receita de 2 ingredientes: barata e dá XP até o nível 60 (Papycha). Compare o preço de revenda no Mercado antes de fabricar em massa."
+   },
+   {
+    "de": 61,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Receita de 3 a 6 ingredientes mais barata da profissão (confere no jogo: Papycha não lista rota por faixa; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 25,
+    "dica": "A partir do 60 a receita de 2 ingredientes não dá mais XP. 3 ingredientes=25 XP, 4=50, 5=100, 6=250 (6 abre no 60). Escolha pelo custo por XP, não pelo tamanho."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Receita de 4 a 7 ingredientes mais barata da profissão (confere no jogo: sem rota por faixa em fonte Touch; avalie custo x revenda)",
+    "onde": "Oficina de Escultores (aprender em Astrub [5,-16] ou Amakna [3,12], oficial Touch); ingredientes: madeiras (Lenhador) — confere a receita no jogo",
+    "xpPorItem": 50,
+    "dica": "No nível 80 abre receita de 7 ingredientes (500 XP); 4=50, 5=100, 6=250. Receita de 3 ou menos não dá XP nesta faixa (confere no jogo)."
+   }
+  ]
+ },
+ "forjamagia": {
+  "aliases": [
+   "forjamagia",
+   "forjamago",
+   "mago de runas",
+   "runas",
+   "escultomago",
+   "joiamago",
+   "sapatomago",
+   "costumago"
+  ],
+  "nome": "Forjamagia",
+  "tipo": "especialização de fabricação",
+  "resumo": "No Touch a forjamagia NÃO é profissão própria nem 'Forjador de Runas': é especialização que se aprende no nível 65 da profissão de equipamento correspondente (Ferreiro de X vira Forjamago de X, Escultor de X vira Escultomago de X, Joalheiro vira Joiamago, Sapateiro vira Sapatomago, Alfaiate vira Costumago). Serve para modificar os bônus de um item com runas e, nas armas, trocar o elemento do dano com poção. Troféus, escudos, Dofus e mascotes não se mageiam (Papycha). Nome PT: especialização, não é profissão separada",
+  "comoPegar": [
+   "Ter nível 65 na profissão de equipamento correspondente e falar com Hel Munster na oficina de forjamagia da Floresta dos Abraknydes (Papycha; coordenada exata: confere no jogo)."
+  ],
+  "faixas": [
+   {
+    "de": 65,
+    "ate": 70,
+    "itens": null,
+    "oQue": "Passar runas pequenas em item de nível baixo da sua especialidade (confere no jogo; Papycha não lista item exato por faixa)",
+    "onde": "Oficina de forjamagia (Floresta dos Abraknydes; também Bonta/Brakmar segundo fontes antigas — confere no jogo)",
+    "xpPorItem": null,
+    "dica": "XP de forjamagia vem de passar runas, não dos slots de receita. O nível do item afeta sucesso e XP (Papycha)."
+   },
+   {
+    "de": 71,
+    "ate": 80,
+    "itens": null,
+    "oQue": "Continuar passando runas, subindo o nível do item conforme seu nível de mago (confere no jogo)",
+    "onde": "Oficina de forjamagia (confere no jogo)",
+    "xpPorItem": null,
+    "dica": "Sem rota item-a-item verificada em fonte Touch atual — confere no jogo antes de gastar runas caras."
+   },
+   {
+    "de": 81,
+    "ate": 90,
+    "itens": null,
+    "oQue": "Passar runas em itens de nível mais alto da sua especialidade (confere no jogo)",
+    "onde": "Oficina de forjamagia (confere no jogo)",
+    "xpPorItem": null,
+    "dica": "Forjamagia pode piorar o item; treine em item barato (Papycha)."
+   },
+   {
+    "de": 91,
+    "ate": 100,
+    "itens": null,
+    "oQue": "Passar runas até o 100; no 100 você mageia com eficiência máxima da especialidade (confere no jogo)",
+    "onde": "Oficina de forjamagia (confere no jogo)",
+    "xpPorItem": null,
+    "dica": "Runas vêm de quebrar equipamentos no concassor; a taxa de quebra mudou na atualização 1.65 e varia com a economia do servidor (Papycha)."
+   }
+  ]
+ },
+ "pescador": {
+  "aliases": [
+   "pescador",
+   "pesca"
+  ],
+  "nome": "Pescador",
+  "tipo": "coleta (Pescador, com esvisceramento) + preparo comestível (Peixeiro, profissão separada)",
+  "resumo": "No Touch são duas profissões: o Pescador pesca nos cardumes e esviscera o peixe; o Peixeiro (profissão de fabrico separada) cozinha o peixe esviscerado para virar comida. Subir só Pescador já rende peixe vendável.",
+  "comoPegar": [
+   "Pescador: fala com o NPC mestre em [9,0] ou [4,-17] (tutorial oficial do Dofus Touch); nome do NPC: confere no jogo.",
+   "Peixeiro (preparo): NPC mestre em [4,-17] ou [15,26] (tutorial oficial). Conta como outra das tuas 3 profissões — decide se vale o slot.",
+   "Para coletar em geral o tutorial oficial diz que não é preciso ferramenta específica, mas a pesca usa vara de pesca com alcance conforme o nível (wiki do Touch) — compra a vara no NPC/loja e confere no jogo qual equipar.",
+   "Cada personagem pode ter até 3 profissões (tutorial oficial). Esviscerar faz-se na oficina de Pescador; cozinhar, na de Peixeiro."
+  ],
+  "faixas": [
+   {
+    "de": 1,
+    "ate": 10,
+    "itens": 192,
+    "oQue": "Cardumes pequenos de rio/mar (nv.1): Gobião, Truta, Peixe-Gatinho, Gramarão, Caranguejo Surimi, Peixe Empanado",
+    "onde": "Lago de Astrub [1,-17], Rio Kawaii [8,1] a [12,2], Porto de Madrestam (wiki do Touch)",
+    "xpPorItem": 10,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. Pesca rende 1 peixe por coleta (wiki do Touch)."
+   },
+   {
+    "de": 10,
+    "ate": 20,
+    "itens": 413,
+    "oQue": "Cardume de peixes de rio (nv.10): Truta, Peixe-Gatinho, Carpa de Iem, Lúcio",
+    "onde": "Rio Kawaii, Território dos Porcos, Lagos Encantados, Floresta de Amakna",
+    "xpPorItem": 15,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 20,
+    "ate": 30,
+    "itens": 558,
+    "oQue": "Cardume de peixes de mar (nv.20): Sardinha Brilhante, Kralamoure, Caranguejo Surimi, Peixe Empanado",
+    "onde": "Porto de Madrestam, Sufokia [10,22], Costa de Asse, Ilha da Cawotte",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 30,
+    "ate": 40,
+    "itens": 870,
+    "oQue": "Cardume de peixes de mar (nv.20) — sem cardume novo aos 30",
+    "onde": "Porto de Madrestam, Sufokia e costas acima",
+    "xpPorItem": 20,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 40,
+    "ate": 50,
+    "itens": 862,
+    "oQue": "Cardume grande de rio (nv.40): Peixe-Gatinho, Carpa de Iem, Lúcio, Robalo",
+    "onde": "Rios e lagos de Amakna; ponto exato: confere no jogo",
+    "xpPorItem": 30,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 50,
+    "ate": 60,
+    "itens": 1084,
+    "oQue": "Cardume grande de mar (nv.50): Peixe Empanado, Sardinha Brilhante, Kralamoure, Raia Azul",
+    "onde": "Costas e portos; ponto exato: confere no jogo",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 60,
+    "ate": 70,
+    "itens": 1602,
+    "oQue": "Cardume grande de mar (nv.50) — sem cardume novo aos 60 (o Piraniak da enciclopédia oficial é nv.60, Ilha da Ascensão)",
+    "onde": "Costas e portos; Piraniak: Templo da Ascensão/Praia de Orado segundo a enciclopédia oficial",
+    "xpPorItem": 35,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 70,
+    "ate": 80,
+    "itens": 1878,
+    "oQue": "Cardume gigante de rio (nv.70): Carpa de Iem, Lúcio, Robalo, Perca",
+    "onde": "Rios de nível alto; ponto exato: confere no jogo",
+    "xpPorItem": 45,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 80,
+    "ate": 90,
+    "itens": 2619,
+    "oQue": "Cardume gigante de mar (nv.80): Sardinha Brilhante, Kralamoure, Raia Azul, Tubarão Martelo-Foice",
+    "onde": "Mares de nível alto; ponto exato: confere no jogo",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade."
+   },
+   {
+    "de": 90,
+    "ate": 100,
+    "itens": 4197,
+    "oQue": "Cardume gigante de mar (nv.80) até ao 100; no 100 abre o cardume de Frigost (50 XP)",
+    "onde": "Mares acima; Frigost: confere no jogo",
+    "xpPorItem": 50,
+    "dica": "Conta estimada só coletando o recurso principal da faixa; misturar recurso de nível menor aumenta a quantidade. O cardume de Frigost rende os mesmos 50 XP do gigante de mar (wiki do Touch)."
+   }
+  ]
  }
 }
