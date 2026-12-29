@@ -64,5 +64,1004 @@
   ],
   "nivel": 100,
   "nivelNota": "Frigost; estimativa, confere no jogo"
+ },
+ "comecar-bem": {
+  "aliases": [
+   "bien debuter",
+   "bien débuter"
+  ],
+  "nome": "Começar bem (Bien débuter)",
+  "nivel": 1,
+  "nivelNota": "tutorial de criação; Albuera é faixa 1-15 (guia Papycha)",
+  "passos": [
+   "Cria o personagem com Jin Spyr: deslocamento, falar com NPC, trocar de mapa e atacar.",
+   "Primeiro combate, sobe de nível, gasta ponto de magia, equipa o martelo do Jin e luta contra o chef Mercemer.",
+   "Pega o barco pra vila e segue o livro de missões."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-bien-debuter/"
+ },
+ "a-caminho-de-albuera": {
+  "aliases": [
+   "en route pour albuera",
+   "en route pour albuera"
+  ],
+  "nome": "A caminho de Albuera (En route pour Albuera)",
+  "nivel": 5,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Vai à casa do Grand jarl Ordyn em [7,-59] (Albuera).",
+   "Ordyn conta que a bruxa Belladone quer destruir a vila; tu ainda é fraco pra ela.",
+   "Sai e fala com Jin Spyr: abrem duas missões (indesejáveis + treino)."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-en-route-pour-albuera/"
+ },
+ "os-indesejaveis-de-albuera": {
+  "aliases": [
+   "les indesirables d albuera",
+   "les indésirables d'albuera"
+  ],
+  "nome": "Os indesejáveis de Albuera (Les indésirables d'Albuera)",
+  "nivel": 8,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Jin Spyr [7,-59] e com o Contremaître Aquage [6,-62].",
+   "Na floresta derrota 1 Balours, 1 Rakette e 1 Buzarre; luta contra o Raton Laveur Agressif que roubou os planos.",
+   "Recupera as páginas do plano até Roki aceitar desviar água pros animais.",
+   "Reporta ao Grand jarl Ordyn [7,-59] e recebe o equipamento honorífico de Albuera (escolhe o elemento)."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-les-indesirables-dalbuera/"
+ },
+ "na-lama-ou-de-pe-ficar-melhor-em-albuera": {
+  "aliases": [
+   "dans la boue ou debout",
+   "dans la boue ou debout"
+  ],
+  "nome": "Na lama ou de pé: ficar melhor em Albuera (Dans la boue ou debout)",
+  "nivel": 8,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Aceita com Jin Spyr [7,-59] e vai ao campo de treinamento [8,-60], fala com Jek Spyr.",
+   "Luta em sequência contra Tran, Britneg e Jek Spyr, falando com Jek entre os combates.",
+   "Anuncia a vitória a Jin Spyr."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-dans-la-boue-ou-debout-devenir-meilleur-a-albuera/"
+ },
+ "a-caca-as-bruxas": {
+  "aliases": [
+   "la chasse aux sorcieres",
+   "la chasse aux sorcières"
+  ],
+  "nome": "A caça às bruxas (La chasse aux sorcières)",
+  "nivel": 12,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Com o equipamento honorífico, mostra a carta do jarl à Timonière [8,-59] pra ir à ilha de Belladone.",
+   "Fala com Jin Spyr [9,-57] e recebe o trousseau de clefs (cada masmorra 1x/semana sem chave).",
+   "Entra no Donjon de Belladone; opcional equipar o Charme d'Appel à l'aide pra Jin ajudar.",
+   "Vence Belladone, reporta a Ordyn e se despede de Jin na taverna [6,-59]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-chasse-aux-sorcieres/"
+ },
+ "limpeza-expressa": {
+  "aliases": [
+   "nettoyage express",
+   "nettoyage express"
+  ],
+  "nome": "Limpeza expressa (Nettoyage express)",
+  "nivel": 12,
+  "nivelNota": "repetível; nível não verificado",
+  "passos": [
+   "Sem chave do donjon de Belladone, fala com o Gardien [9,-57].",
+   "Derrota na ilha 1 Dolomain, 1 Ragnaroche, 1 Caillatak e 1 Marbmure.",
+   "Volta ao Gardien e recebe a Clef du donjon de Belladone. Repetível."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-nettoyage-express/"
+ },
+ "proxima-parada-astrub": {
+  "aliases": [
+   "prochain arret astrub",
+   "prochain arrêt : astrub !"
+  ],
+  "nome": "Próxima parada: Astrub (Prochain arrêt : Astrub !)",
+  "nivel": 15,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Após Belladone, fala com Jin Spyr [6,-59] e pega o barco [8,-59] até a ilha do Kanojedo; apresenta-te ao Maître Jedo.",
+   "Em [11,-61] aprende os zaaps e usa o zaap pra ilha de Belladone e volta.",
+   "Em [10,-62] fala com Maître Jedeux pra viajar a Astrub; apresenta-te à Envoyée des Douze no templo."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-prochain-arret-astrub/"
+ },
+ "o-kanojedo": {
+  "aliases": [
+   "le kanojedo",
+   "le kanojedo"
+  ],
+  "nome": "O Kanojedo (Le Kanojedo)",
+  "nivel": 15,
+  "nivelNota": "visita do tutorial; troca de classe até nível 40 (fonte)",
+  "passos": [
+   "Fala com Maître Jedo [10,-61] e visita os andares falando com ele em cada um.",
+   "Térreo: testa as classes falando com o NPC de cada classe.",
+   "1º andar: luta contra Poutch Ingball; o Sorcier changeur troca tua classe até o nível 40 (desloga/reloga)."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-kanojedo/"
+ },
+ "a-descoberta-de-um-destino": {
+  "aliases": [
+   "la decouverte d un destin",
+   "la découverte d'un destin"
+  ],
+  "nome": "A descoberta de um destino (La découverte d'un destin)",
+  "nivel": 15,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "No templo de Astrub, desce à sala do ritual e olha no Oeil de Xélor: aparece teu Écho du futur.",
+   "Luta contra o Écho e sai do templo entregando o pergaminho à conseillère Archie.",
+   "Ela pede a certificação A139E do templo da tua classe; lança a devoção."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-decouverte-dun-destin/"
+ },
+ "devocao-aos-deuses": {
+  "aliases": [
+   "devotion aux dieux",
+   "dévotion aux dieux"
+  ],
+  "nome": "Devoção aos deuses (Dévotion aux dieux)",
+  "nivel": 15,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "A Envoyée des Douze [2,-20] te manda ao templo da tua classe.",
+   "Fala com o mestre, anuncia devoção e treina contra um Dopeul com o NPC Peule.",
+   "Consulta o registro da filosofia, volta ao mestre e recebe o formulaire A139E pra Archie."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-devotion-aux-dieux/"
+ },
+ "a-lenda-do-cavaleiro-do-outono": {
+  "aliases": [
+   "la legende du chevalier de l automne",
+   "la légende du chevalier de l'automne"
+  ],
+  "nome": "A lenda do Cavaleiro do Outono (La légende du Chevalier de l'Automne)",
+  "nivel": 15,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Biblioteca [1,-16] com Archie e a gérante Dussedehi: o livro sumiu.",
+   "Desce aos esgotos [4,-19], luta contra o Garde Rat Vou e fala com Rat Lai En Bas, que devolve o livro.",
+   "Devolve à biblioteca, lê a lenda e volta à Archie, que entrega a lista de tarefas."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-legende-du-chevalier-de-lautomne/"
+ },
+ "nos-passos-do-cavaleiro-do-outono": {
+  "aliases": [
+   "dans les pas du chevalier de l automne",
+   "dans les pas du chevalier de l'automne"
+  ],
+  "nome": "Nos passos do Cavaleiro do Outono (Dans les pas du Chevalier de l'Automne)",
+  "nivel": 15,
+  "nivelNota": "missão guarda-chuva; travas de nível mínimo 20/25/30/35/45/50 nas etapas (Papycha)",
+  "passos": [
+   "Aceita a lista da conseillère Archie em Astrub (fonte cita [1,-16] e [1,-20] — confere no jogo).",
+   "Ordem: Dider Bancontre [5,-18] → Madi Plomate na taverna → Alfred Hitchpoule [6,-20] (sucesso dos Pious); depois exige nível 20.",
+   "Segue a lista: campos (25), férias (30), Tofu Frit (35), cemitério (40), fera/Homme Ours (45), Tainéla (50)."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-dans-les-pas-du-chevalier-de-lautomne/"
+ },
+ "encontro-do-tipo-ratesimo": {
+  "aliases": [
+   "rencontre du ratieme type",
+   "rencontre du ratième type"
+  ],
+  "nome": "Encontro do tipo ratésimo (Rencontre du ratième type)",
+  "nivel": 15,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Dider Bancontre [5,-18] e Ellie; desce aos esgotos [4,-19] e pega o cogumelo luminescente.",
+   "Mata 2 Rat d'Égoutant malade, 2 Apprenti Ratmane, 2 Tofu Malade e 2 Arakne Malade pra atrair Rat Lai en Bas e pegar a amostra.",
+   "Denuncia a Archie, manda analisar com Mage Ax [5,-18], despeja o antídoto nos banheiros da milícia [1,-17] e repele o rato mutante."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-rencontre-du-ratieme-type/"
+ },
+ "a-astrub-de-baixo": {
+  "aliases": [
+   "l astrub d en bas",
+   "l'astrub d'en bas"
+  ],
+  "nome": "A Astrub de baixo (L'Astrub d'en bas)",
+  "nivel": 15,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Pergunta por Madi Plomate a Tek Abir [3,-17] e desce ao subsolo da taverna.",
+   "Escolhe lado: atacar o comboio bontariano com Jay Unplan ou defender avisando Badufron na milícia [1,-17].",
+   "Emboscada em [1,-16]; volta a Madi (declara Bonta/Brâkmar/neutro) e relata a Archie."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-lastrub-den-bas/"
+ },
+ "origem-inpiounhecida": {
+  "aliases": [
+   "origine inpiounnue",
+   "origine inpiounnue"
+  ],
+  "nome": "Origem Inpiounhecida (Origine Inpiounnue)",
+  "nivel": 18,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Alfred Hitchpoule [6,-20]; dropa 5 petites graines de sésame (100% nos Pious dos Faubourgs).",
+   "Na tanière Piou [7,-20], fala com Janine Caune e vence o Piou Sombre.",
+   "Põe as sementes perto das pedras ao lado de Alfred pra atrair a Pioute Céleste."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-origine-inpiounnue/"
+ },
+ "a-viagem-para-incarnam": {
+  "aliases": [
+   "le voyage vers incarnam",
+   "le voyage vers incarnam"
+  ],
+  "nome": "A viagem para Incarnam (Le voyage vers Incarnam)",
+  "nivel": 18,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Olha no telescópio com Alfred [4,-19] e pede viagem a Maître Jedeux [3,-20].",
+   "Ele pede 4 cuisses de Bouftou rôties: pega com Saketsu [5,-20] pagando 100 kamas ou ajudando a abater.",
+   "Entrega a Jedeux e embarca no dirigível pra Incarnam."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-voyage-vers-incarnam/"
+ },
+ "a-ilha-celeste": {
+  "aliases": [
+   "l ile celeste",
+   "l'île céleste"
+  ],
+  "nome": "A ilha Celeste (L'île Céleste)",
+  "nivel": 18,
+  "nivelNota": "após o sucesso dos Pious, a cadeia principal exige nível 20",
+  "passos": [
+   "Chegando a Incarnam, segue Maître Yakasi de olhos vendados até o ninho.",
+   "Coleta amostras de casca dos ovos e vence a Pioute Céleste (invoca até 2 Pious).",
+   "Entrega a pena a Alfred, volta de dirigível e relata a Archie [1,-20]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-lile-celeste/"
+ },
+ "a-revolta-botanica": {
+  "aliases": [
+   "la revolte botanique",
+   "la révolte botanique"
+  ],
+  "nome": "A revolta botânica (La révolte botanique)",
+  "nivel": 20,
+  "nivelNota": "bloco da lista da Archie; nível 25 pra seguir depois do sucesso",
+  "passos": [
+   "Fala com Raymond Santho [4,-20] e questiona Amy Gui-Eaumin no donjon des champs [7,-25].",
+   "Coleta nos silos [6,-23], [7,-23] e [8,-24] e entrega os cereais a Amy.",
+   "Propõe o herbicida; lança a próxima."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-revolte-botanique/"
+ },
+ "a-capina-de-amy-gui-eaumin": {
+  "aliases": [
+   "le desherbage d amy gui eaumin",
+   "le désherbage d'amy gui-eaumin"
+  ],
+  "nome": "A capina de Amy Gui-Eaumin (Le désherbage d'Amy Gui-Eaumin)",
+  "nivel": 20,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Junta 5 Petite graine de pavot (100% nos monstros dos campos) + 10 Fruits de palme e entrega a Amy [7,-25].",
+   "Usa o herbicida na reserva de água [5,-22]; José Mauvais rouba o produto.",
+   "Vence 3 monstros dos campos e volta a Amy."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-desherbage-damy-gui-eaumin/"
+ },
+ "ouse-mauvais": {
+  "aliases": [
+   "osez mauvais",
+   "osez mauvais !"
+  ],
+  "nome": "Ouse Mauvais (Osez Mauvais !)",
+  "nivel": 22,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Mawy Ingalsse [7,-25] e faz o Donjon des Champs até a saída, onde está José Mauvais.",
+   "Leva José (seguidor) a Raymond Santho [4,-20].",
+   "Decide com Badufron e relata a Archie [1,-20]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-osez-mauvais/"
+ },
+ "o-filho-dado-como-desaparecido": {
+  "aliases": [
+   "le fils porte disparu",
+   "le fils porté disparu"
+  ],
+  "nome": "O filho dado como desaparecido (Le fils porté disparu)",
+  "nivel": 25,
+  "nivelNota": "bloco da lista da Archie; nível 30 pra seguir depois do sucesso",
+  "passos": [
+   "Fala com Poula Yai [4,-18], lê a nota e investiga com Raymond Santho [4,-20] e Emia Elliesol [7,-25].",
+   "Em [8,-27] Tira foge; pega o objeto brilhante.",
+   "Patte Oger [8,-28] só fala após vencer o Ploup Azuré na tanière; indica o donjon Ensablé."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-fils-porte-disparu/"
+ },
+ "cuidado-com-as-queimaduras-de-sol": {
+  "aliases": [
+   "attention aux coups de soleil",
+   "attention aux coups de soleil !"
+  ],
+  "nome": "Cuidado com as queimaduras de sol (Attention aux coups de soleil !)",
+  "nivel": 25,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Pergunta por Tira ao Capitaine Igloute [13,-28].",
+   "Vence 3 Pichon de cada cor (Bleu, Orange, Blanc, Vert) e dropa uma serviette de plage.",
+   "Entrega a toalha: Tira está numa casa de férias no donjon ensablé."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-attention-aux-coups-de-soleil/"
+ },
+ "um-momento-de-pausa": {
+  "aliases": [
+   "un moment de coupure",
+   "un moment de coupure"
+  ],
+  "nome": "Um momento de pausa (Un moment de coupure)",
+  "nivel": 28,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Faz o donjon Ensablé até a saída, segue Igloute e confronta Tira; pega a carta dele.",
+   "Opcional: Mob l'éponge dá o familiar de aparência Chachaskargo.",
+   "Entrega a carta a Poula Yai [4,-18] e relata a Archie."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-un-moment-de-coupure/"
+ },
+ "a-sabotagem-do-astrub-tofu-frit": {
+  "aliases": [
+   "le sabotage d astrub tofu frit",
+   "le sabotage d'astrub tofu frit"
+  ],
+  "nome": "A sabotagem do Astrub Tofu Frit (Le sabotage d'Astrub Tofu Frit)",
+  "nivel": 30,
+  "nivelNota": "bloco da lista da Archie; nível 35 pra seguir depois do sucesso",
+  "passos": [
+   "Fala com Hervé Caflip [8,-17], entra no restaurante e atende o cliente hesitante.",
+   "Pega 10 nuggets na mesa e põe na fritadeira; verifica a reserva esvaziada.",
+   "Mostra a pena negra a Hervé, que culpa o Tofu Sombre."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-sabotage-dastrub-tofu-frit/"
+ },
+ "a-besta-negra-de-herve-caflip": {
+  "aliases": [
+   "la bete noire d herve caflip",
+   "la bête noire d'hervé caflip"
+  ],
+  "nome": "A besta negra de Hervé Caflip (La bête noire d'Hervé Caflip)",
+  "nivel": 32,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Na tanière [11,-19] vence o Tofu Sombre e encontra Hervé diante do donjon des Tofus [9,-13].",
+   "Junta 10 Œufs de Tofu frais + 3 escalope de cada monstro da zona + 3 Huile à frire e entrega.",
+   "Persegue o Tofu Noir, faz o donjon des Tofus vencendo o Batofu e relata a Hervé e Archie."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-bete-noire-dherve-caflip/"
+ },
+ "comida-alternativa": {
+  "aliases": [
+   "nourriture alternative",
+   "nourriture alternative"
+  ],
+  "nome": "Comida alternativa (Nourriture Alternative)",
+  "nivel": 32,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Hervé Caflip [8,-17].",
+   "Mage Ax [5,-18] pede 10 Graine de Sésame + 10 Poudre de perlimpinpin e dá a receita do Tofu végétal.",
+   "Entrega a Hervé."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-nourriture-alternative/"
+ },
+ "a-mao-oculta": {
+  "aliases": [
+   "la main occulte",
+   "la main occulte"
+  ],
+  "nome": "A mão oculta (La main occulte)",
+  "nivel": 35,
+  "nivelNota": "bloco da lista da Archie; nível 40 pra seguir depois do sucesso",
+  "passos": [
+   "Fala com o Milicien Kâpon [-1,-12] e inspeciona túmulos em [4,-11], [2,-10] e [1,-10]; pega o couteau sacrificiel.",
+   "Relata a Kâpon, fala com Croyant Charpetto e entrega 5 Bois de Frêne, 2 Mesure de Sel e 1 Eau.",
+   "Ritual em [3,-10]: vence 3 monstros da zona; a cultista Vilana te aborda."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-main-occulte/"
+ },
+ "a-sombra-do-fanatismo": {
+  "aliases": [
+   "l ombre du fanatisme",
+   "l'ombre du fanatisme"
+  ],
+  "nome": "A sombra do fanatismo (L'Ombre du fanatisme)",
+  "nivel": 37,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Segue Vilana [3,-10] até [2,-9]; dropa 5 Page traduite (100% nos monstros da zona).",
+   "Em [-2,-10] nocautia o guarda, veste roupa de cultista e entra na cripta.",
+   "Vence a invocation horrifique + 3 cultistas (terror nível 10 = morte) e fecha na biblioteca [1,-16]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-lombre-du-fanatisme/"
+ },
+ "a-fera-a-espreita-na-sombra": {
+  "aliases": [
+   "la bete tapie dans l ombre",
+   "la bête tapie dans l'ombre"
+  ],
+  "nome": "A fera à espreita na sombra (La bête tapie dans l'ombre)",
+  "nivel": 40,
+  "nivelNota": "bloco da lista da Archie; nível 45 pra seguir depois do sucesso",
+  "passos": [
+   "Fala com Badufron [1,-17], pega o avis de recherche do Homme Ours e mostra a ele.",
+   "Fala com o mercenaire d'Astrub [1,-20].",
+   "No camp des bandits manchots [3,-26] vence a Cheffe e pergunta de novo."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-bete-tapie-dans-lombre/"
+ },
+ "a-caca-ao-homem-urso": {
+  "aliases": [
+   "la chasse a l homme ours",
+   "la chasse à l'homme (ours)"
+  ],
+  "nome": "A caça ao Homem Urso (La Chasse à l'Homme (Ours))",
+  "nivel": 42,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Na forêt d'Astrub vence 4 Moskito, 4 Souris Grise, 4 Arakne e 4 Écureuil d'Astrub.",
+   "Volta à Cheffe [3,-26] e enfrenta Homme Ours + 3 monstros da zona.",
+   "Leva Homme Ours e Anna à milícia [1,-17] e entrega a Badufron."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-chasse-a-lhomme-ours/"
+ },
+ "uma-brecha-em-astrub": {
+  "aliases": [
+   "une breche dans astrub",
+   "une brèche dans astrub"
+  ],
+  "nome": "Uma brecha em Astrub (Une brèche dans Astrub)",
+  "nivel": 44,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Anna Archibald [1,-19], empurra as caixas no banco e desce ao subterrâneo com Badufron.",
+   "Vence o Roublard Bapapa (bomba invulnerável explode em 8 turnos e mata).",
+   "Coloca explosivos no pilar, detona a galeria, decide o destino do Homme Ours e relata a Archie."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-une-breche-dans-astrub/"
+ },
+ "um-prato-exotico": {
+  "aliases": [
+   "un mets exotique",
+   "un mets exotique"
+  ],
+  "nome": "Um prato exótico (Un mets exotique)",
+  "nivel": 30,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Pega a lista com Six-Grilles l'Inapte [11,-24] nas Calanques (leva 3 Dose de jus goûtu, 3 Mesure de sel, 10 Graine de Sésame).",
+   "Na Tanière Ploup [8,-28] vence Ploup Azuré e Ploup Sanguin pelas graisses.",
+   "Dropa 6 Écaille brillante nos Pichons e entrega tudo a Six-Grilles."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-un-mets-exotique/"
+ },
+ "na-agua-ate-o-pescoco": {
+  "aliases": [
+   "dans la mer jusqu au cou",
+   "dans la mer jusqu'au cou"
+  ],
+  "nome": "Na água até o pescoço (Dans la mer jusqu'au cou)",
+  "nivel": 35,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Fils à Maman [11,-26]; entrega 2 Crème à bronzer + 5 Coquillage coloré dos Pichons.",
+   "Faz o Donjon Ensablé [13,-28] pelo Sable doré e entrega 1 Bocal.",
+   "Compra etiqueta + embalagem com Jean Balle na Foire du Trool [-12,-40], pega buquê com Seria [5,-18] e entrega tudo."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-dans-la-mer-jusquau-cou/"
+ },
+ "as-sombras-do-passado": {
+  "aliases": [
+   "les ombres du passe",
+   "les ombres du passé"
+  ],
+  "nome": "As sombras do passado (Les ombres du passé)",
+  "nivel": 45,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Zaenn [3,-19] no zaap de Astrub e com Papy Kulteur [6,-32].",
+   "Kaenn [7,-33] pede 9 Etoffe étrange (100% nos monstros da zona).",
+   "No portal [8,-35] vence a Gardienne du Temple de Bakara, entra e vence os guardas de Zabelle."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-les-ombres-du-passe/ — NPC aparece Zaenn/Kaenn na fonte"
+ },
+ "o-templo-de-bakara": {
+  "aliases": [
+   "le temple de bakara",
+   "le temple de bakara"
+  ],
+  "nome": "O Templo de Bakara (Le Temple de Bakara)",
+  "nivel": 48,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Avança 3 mapas à direita e vence a Créature étrange com Kaenn.",
+   "Segue Kaenn, lê os livros ao lado da cama e pega a chave em forma de espada de luz.",
+   "Opcional libertar a criatura (vira aliada depois); usa a chave e sai."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-temple-de-bakara/"
+ },
+ "o-fim-de-um-reinado": {
+  "aliases": [
+   "la fin d un regne",
+   "la fin d'un règne"
+  ],
+  "nome": "O fim de um reinado (La fin d'un règne)",
+  "nivel": 50,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Coleta 3 coquilles du Dofus Ivoire perto da Source [27,44] e entrega a Kaenn pra triturar.",
+   "Faz o donjon Temple de Bakara e vence Zabelle.",
+   "Sem sair do calabouço, fala com Zaenn e Zabelle, vence Carnama e fecha com Kaenn."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-fin-dun-regne/"
+ },
+ "o-trabalho-esta-no-pasto": {
+  "aliases": [
+   "le labeur est dans le pre",
+   "le labeur est dans le pré"
+  ],
+  "nome": "O trabalho está no pasto (Le labeur est dans le pré)",
+  "nivel": 45,
+  "nivelNota": "bloco final da lista da Archie; nível 50 pra seguir depois do sucesso",
+  "passos": [
+   "Fala com Harry Kulteur [5,-30] em Tainéla; no estábulo [4,-32] Odette pede arrumar 3 quartos.",
+   "Recupera os 5 bouftons: Cornu [2,-32], Fripon [0,-32], Suzette [0,-31], Salade [-1,-30], Pomélo [-2,-32].",
+   "Reencontra Anna Kulteur [3,-33] com todos no cercado."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-labeur-est-dans-le-pre/"
+ },
+ "bem-vindo-a-familia-kulteur": {
+  "aliases": [
+   "bienvenue chez la famille kulteur",
+   "bienvenue chez la famille kulteur"
+  ],
+  "nome": "Bem-vindo à família Kulteur (Bienvenue chez la famille Kulteur)",
+  "nivel": 47,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Anna Kulteur [1,-33], conhece a família e Orphie no quarto do meio.",
+   "Fripon fugiu do cercado [3,-33]; acha ele no estábulo [0,-32].",
+   "Dropa 15 Fleur printanière, vence o Bouftou Sombre [2,-31] e leva o troféu a Fripon."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-bienvenue-chez-la-famille-kulteur/"
+ },
+ "o-segredo-de-orphelia-kulteur": {
+  "aliases": [
+   "le pot au rose d orphelia kulteur",
+   "le pot-au-rose d'orphélia kulteur"
+  ],
+  "nome": "O segredo de Orphélia Kulteur (Le pot-au-rose d'Orphélia Kulteur)",
+  "nivel": 50,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Orphélia te acorda; os leitores do Instakama esperam Fripon enfrentar o Bouftou Royal.",
+   "Aceita em segredo lutar no lugar dele.",
+   "Entra no donjon des Bouftous [2,-34], completa e sai pra multidão."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-pot-au-rose-dorphelia-kulteur/"
+ },
+ "proteger-e-punir": {
+  "aliases": [
+   "proteger et sevir",
+   "protéger et sévir"
+  ],
+  "nome": "Proteger e Punir (Protéger et Sévir)",
+  "nivel": 30,
+  "nivelNota": "diária; adversários escalam com teu nível; nível mínimo não verificado",
+  "passos": [
+   "Pega a diária com o Captain Amakna [0,0].",
+   "Derrota Méchant Garçon [3,1], 2 Petites Frappes [3,3] e Vile Gredine [-1,0].",
+   "Volta ao Captain."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-proteger-et-sevir/"
+ },
+ "fantasmas-contra-fantasmas": {
+  "aliases": [
+   "fantomes contre fantomes",
+   "fantômes contre fantômes"
+  ],
+  "nome": "Fantasmas contra Fantasmas (Fantômes contre Fantômes)",
+  "nivel": 50,
+  "nivelNota": "calabouço Maison Fantôme nv. 50 (Papycha)",
+  "passos": [
+   "Pega com Hanniboul Smisse [-1,2] ANTES de fazer o calabouço.",
+   "Vai ao Gentil Organisateur Chafer [-13,-41] e termina a Maison Fantôme (boss Boostache).",
+   "Fala de novo com o organizador; ganha a atitude Chorar."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/?p=4262"
+ },
+ "a-ascensao": {
+  "aliases": [
+   "l ascension",
+   "l'ascension"
+  ],
+  "nome": "A Ascensão (L'Ascension)",
+  "nivel": 50,
+  "nivelNota": "calabouço Nid du Kwakwa nv. 50 (Papycha)",
+  "passos": [
+   "Pega com Hanniboul Smisse [-1,2] antes do calabouço.",
+   "Faz o Nid du Kwakwa via Gentil Organisateur Kwakerbak.",
+   "Fala com ele no fim; ganha a atitude Recusar."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-lascension/"
+ },
+ "o-guia-do-ladino": {
+  "aliases": [
+   "le guide du roublard",
+   "le guide du roublard"
+  ],
+  "nome": "O guia do Ladino (Le guide du Roublard)",
+  "nivel": 20,
+  "nivelNota": "nível mínimo 20 (Papycha); 1ª de 9 do sucesso do castelo",
+  "passos": [
+   "Fala com Yse Vewibad [4,-6] no Castelo de Amakna.",
+   "Confere informações na entrada do templo Roublard [10,16].",
+   "Encontra Seth Zérauséro [10,16] e inicia o diálogo."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-guide-du-roublard/"
+ },
+ "a-maldicao-da-orla-encantada": {
+  "aliases": [
+   "la malediction de l oree enchantee",
+   "la malédiction de l'orée enchantée"
+  ],
+  "nome": "A maldição da Orla Encantada (La malédiction de l'Orée Enchantée)",
+  "nivel": 40,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Pol Hisson [0,15] e defende-te do Polter maltérisé (combate especial).",
+   "Reúne 10 Pétale de Polter, 2 Planche en Frêne, 5 Fil d'Arakmutée e 13 Edelweiss pra Pol Ygala [0,16].",
+   "Entra no labirinto de névoa [0,21]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-malediction-de-loree-enchantee/"
+ },
+ "a-seita-secreta-de-hell-mina": {
+  "aliases": [
+   "la secte secrete d hell mina",
+   "la secte secrète d'hell mina"
+  ],
+  "nome": "A seita secreta de Hell Mina (La secte secrète d'Hell Mina)",
+  "nivel": 42,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Após a maldição, investiga os Polters e a bruxa Vinanna com Pol Hisson [0,15].",
+   "Passa pelo templo Sadida [-1,9] e Grand Arbre Noir [-2,20], seguindo pistas em [-2,16], [-2,17], [-1,18].",
+   "Entra no antro da Reine Nyée [0,19] e luta contra ela."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-secte-secrete-dhell-mina/"
+ },
+ "a-guardia-dos-polters": {
+  "aliases": [
+   "la gardienne des polters",
+   "la gardienne des polters"
+  ],
+  "nome": "A guardiã dos Polters (La gardienne des Polters)",
+  "nivel": 45,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Mériana [0,19] na entrada do antro.",
+   "Vai à reunião na chaumière des sorcières [0,22] e encontra Mériana no Tertre du Long Sommeil [-1,19].",
+   "Segue ela ao calabouço e luta contra Hell Mina."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-la-gardienne-des-polters/"
+ },
+ "como-colocar-um-tubarao-na-cerveja": {
+  "aliases": [
+   "comment mettre un requin en biere",
+   "comment mettre un requin en bière"
+  ],
+  "nome": "Como colocar um tubarão na cerveja (Comment mettre un requin en bière)",
+  "nivel": 30,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Guedin Loursgro [9,-1] no Porto de Madrestam.",
+   "Traz: 3 Bière d'Amakna, 1 Bière du Feubuk, 1 Chabrûlé, 1 Alakarte, 1 Bworkball, 1 Bière d'Astrub e 10 Eau Potable."
+  ],
+  "nota": "Fonte Touch: índice Papycha + nokazu.fr/encyclopedie/dofus_touch/quetes_hors_succes"
+ },
+ "intrusao-entre-os-wabbits": {
+  "aliases": [
+   "intrusion chez les wabbits",
+   "intrusion chez les wabbits"
+  ],
+  "nome": "Intrusão entre os Wabbits (Intrusion chez les Wabbits)",
+  "nivel": 30,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Pede o remédio contra a myxomawose ao Assistant d'Otomaï [-2,-4] no vilarejo de Amakna.",
+   "Traz 1 Aile de Scarafeuille de cada cor (Bleu, Blanc, Vert, Rouge) + 5 Viscère de Scarafeuille + 5 Chaire d'Insecte.",
+   "Recebe o remédio e libera o acesso à Ilha dos Wabbits."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-intrusion-chez-les-wabbits/"
+ },
+ "salvar-a-especie": {
+  "aliases": [
+   "sauvegarder l espece",
+   "sauvegarder l'espèce"
+  ],
+  "nome": "Salvar a espécie (Sauvegarder l'espèce)",
+  "nivel": 35,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Lilou la Lenalde [24,-3] na Île de la Cawotte.",
+   "Coleta tocando nos objetos pela ilha: tapis, bois de chauffage, lombric, baies sucrées.",
+   "Volta a Lilou e entrega."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-sauvegarder-lespece/"
+ },
+ "facam-amor-nao-guerra": {
+  "aliases": [
+   "faites l amour pas la guerre",
+   "faites l'amour, pas la guerre"
+  ],
+  "nome": "Façam amor, não guerra (Faites l'amour, pas la guerre)",
+  "nivel": 37,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Recebe a Seringue pour Xiap com Lilou [24,-3].",
+   "Junta Oeuf de Wabbit, Cawotte mature, Jus de Cawotte râpée e 1 Black Wabbit écrasé.",
+   "Coleta sangue de Xiap [24,-4] e entrega tudo a Lilou."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-faites-lamour-pas-la-guerre/"
+ },
+ "cheiro-de-cenowa": {
+  "aliases": [
+   "ca sent la cawotte",
+   "ça sent la cawotte"
+  ],
+  "nome": "Cheiro de Cenowa (Ça sent la Cawotte)",
+  "nivel": 40,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Pega com Lilou la Lenalde [24,-3].",
+   "Percorre a ilha pegando as Cawottes indicadas.",
+   "Volta a Lilou; continuar o diálogo abre a próxima da rota do Cenowa."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/tag/ca-sent-la-cawotte/feed/ (guia antigo — confere no jogo)"
+ },
+ "nunca-dois-sem-tres": {
+  "aliases": [
+   "jamais deux sans trois",
+   "jamais deux sans trois"
+  ],
+  "nome": "Nunca dois sem três (Jamais deux sans trois)",
+  "nivel": 30,
+  "nivelNota": "nível mínimo 30 (Papycha)",
+  "passos": [
+   "Fala com Wanald le Sage Lenald [23,-4].",
+   "Encontra os 3 Wabbits guardiões de chave seguindo o caminho subterrâneo.",
+   "Descobre a entrada do Château Wabbit voltando a [23,-9] e fala com Powte Clef."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-jamais-deux-sans-trois/"
+ },
+ "isso-deixa-amavel": {
+  "aliases": [
+   "ca rend aimable",
+   "ça rend aimable"
+  ],
+  "nome": "Isso deixa amável (Ça rend aimable)",
+  "nivel": 35,
+  "nivelNota": "repetível; nível não verificado",
+  "passos": [
+   "Pega com Lilou la Lenalde [24,-3].",
+   "Colhe 10 Cawottes fraîches nos mapas ao ar livre da ilha.",
+   "Entrega a Lilou; fazer 10x dá o sucesso Cwoque ma Cawotte."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-ca-rend-aimable/"
+ },
+ "um-novo-dofus": {
+  "aliases": [
+   "un nouveau dofus",
+   "un nouveau dofus ?"
+  ],
+  "nome": "Um novo Dofus (Un nouveau Dofus ?)",
+  "nivel": 45,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Leva 2 Oeuf de Tofu a Nowa [4,-18] nos esgotos de Astrub.",
+   "Mage Ax [5,-18], depois Badufron na milícia [1,-17]; volta a Nowa e luta contra o Pandawa.",
+   "Termina diante da ponte de Pandala [12,-21]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-votre-premier-dofus/"
+ },
+ "pandavignon": {
+  "aliases": [
+   "pandavignon",
+   "pandavignon"
+  ],
+  "nome": "Pandavignon (Pandavignon)",
+  "nivel": 50,
+  "nivelNota": "nível mínimo 50 (Papycha)",
+  "passos": [
+   "Ajuda Moktwa [12,-21] a reparar a ponte: 5 Planche en Chêne, 10 Oeuf de Tofu, 9 Bière d'Astrub.",
+   "Atravessa oferecendo Bière d'Astrub aos operários (prever 4 nessa etapa)."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-pandavignon-2/"
+ },
+ "bem-vindo-a-pandala": {
+  "aliases": [
+   "bienvenue a pandala",
+   "bienvenue à pandala"
+  ],
+  "nome": "Bem-vindo a Pandala (Bienvenue à Pandala)",
+  "nivel": 50,
+  "nivelNota": "contexto nível 50; mínimo não verificado",
+  "passos": [
+   "Fala com o Garde Chopynju [19,-28] no Village de Pandala.",
+   "Coleta carimbos pelos mapas (taverna [19,-29], biblioteca [22,-29]).",
+   "No Palais du Bambou [20,-27] fala com Pandassisse Tan e com o Grandapan."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-bienvenue-a-pandala/"
+ },
+ "desencadeamento-de-espiritualidade": {
+  "aliases": [
+   "dechainement de spiritualite",
+   "déchaînement de spiritualité"
+  ],
+  "nome": "Desencadeamento de espiritualidade (Déchaînement de spiritualité)",
+  "nivel": 50,
+  "nivelNota": "nível mínimo 50 (Papycha)",
+  "passos": [
+   "Pega com Pandassisse Tan [20,-27] e avança as 3 submissões (Cerisier, demoiselle du pont, Pandawa Courtisé).",
+   "Reúne 1 Bois de Bambou sacré, 5 Silicate, 5 Graine de Pandouille e pega a pierre infusée [19,-31].",
+   "Termina as submissões e volta a Pandassisse Tan e ao Grandapan."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/dechainement-de-spiritualite/"
+ },
+ "o-despertar-de-pandala": {
+  "aliases": [
+   "l eveil de pandala",
+   "l'éveil de pandala"
+  ],
+  "nome": "O despertar de Pandala (L'éveil de Pandala)",
+  "nivel": 50,
+  "nivelNota": "introdução nível 50; mínimo não verificado",
+  "passos": [
+   "Fala com Surivitna le chaman [21,-26]; sem Capture d'âme, pega nos arquivos [22,-29].",
+   "Segue ele ao subsolo, equipa a pierre d'âme e luta com PwaPwaPwa usando Capture d'âme corpo a corpo.",
+   "Clica no portal, fala com Crash Maquehouine e Surivitna até o fim."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-leveil-de-pandala/"
+ },
+ "detonar-calaboucos-pela-gloria": {
+  "aliases": [
+   "pourfendre des donjons pour la gloire",
+   "pourfendre des donjons, pour la gloire !"
+  ],
+  "nome": "Detonar calabouços, pela glória (Pourfendre des donjons, pour la gloire !)",
+  "nivel": 25,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Fala com Jin Spyr [9,-57] em Albuera e passa pelo Château de Belladone.",
+   "Procura Metag Robill [3,-17] em Astrub pra abrir a série Héros de pacotille."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-pourfendre-des-donjons-pour-la-gloire/"
+ },
+ "a-estrela-do-gerbe": {
+  "aliases": [
+   "l etoile du gerbe",
+   "l'étoile du gerbé"
+  ],
+  "nome": "A estrela do gerbé (L'Étoile du gerbé)",
+  "nivel": 30,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Metag Robill [3,-17] te manda a Emma Tompouce [2,-16].",
+   "Derrota 1 Pichon Blanc, 1 Pichon Bleu e 1 Pichon Vert e volta a Emma; recebe a Clef du Donjon Ensablé."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/succes-premiere-edition-de-donjons/"
+ },
+ "calabouco-de-espuma": {
+  "aliases": [
+   "donjon en mousse",
+   "donjon en mousse"
+  ],
+  "nome": "Calabouço de espuma (Donjon en mousse)",
+  "nivel": 40,
+  "nivelNota": "calabouço Ensablé nv. 40 (guia Papycha)",
+  "passos": [
+   "Faz o Donjon Ensablé via Capitaine Igloute [13,-28] nas Calanques.",
+   "Volta a Emma [2,-16]; recebe a Clef de la Maison Fantôme."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/succes-premiere-edition-de-donjons/"
+ },
+ "calabouco-em-farrapos": {
+  "aliases": [
+   "donjon en lambeaux",
+   "donjon en lambeaux"
+  ],
+  "nome": "Calabouço em farrapos (Donjon en lambeaux)",
+  "nivel": 50,
+  "nivelNota": "calabouço Maison Fantôme nv. 50",
+  "passos": [
+   "Faz a Maison Fantôme via Gentil Organisateur Chafer [-13,-41] na Foire du Trool.",
+   "Volta a Emma; recebe a Clef du Nid du Kwakwa."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/succes-premiere-edition-de-donjons/"
+ },
+ "calabouco-aconchegante": {
+  "aliases": [
+   "donjon douillet",
+   "donjon douillet"
+  ],
+  "nome": "Calabouço aconchegante (Donjon douillet)",
+  "nivel": 50,
+  "nivelNota": "calabouço Nid du Kwakwa nv. 50",
+  "passos": [
+   "Faz o Nid du Kwakwa via Gentil Organisateur Kwakerbak [-4,-7].",
+   "Volta a Emma; recebe a Clef de la Grotte Hesque."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/succes-premiere-edition-de-donjons/"
+ },
+ "calabouco-magistral": {
+  "aliases": [
+   "donjon magistral",
+   "donjon magistral"
+  ],
+  "nome": "Calabouço magistral (Donjon magistral)",
+  "nivel": 50,
+  "nivelNota": "calabouço Grotte Hesque nv. 50",
+  "passos": [
+   "Faz a Grotte Hesque via Tina Montini [-59,-15] na Plage de Corail (Otomaï).",
+   "Volta a Emma, que te manda a Alain Deix na Taverne d'Amakna [2,-1]; fecha o sucesso."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/succes-premiere-edition-de-donjons/"
+ },
+ "o-mestre-das-chaves": {
+  "aliases": [
+   "le maitre des clefs",
+   "le maître des clefs"
+  ],
+  "nome": "O mestre das chaves (Le maître des clefs)",
+  "nivel": 30,
+  "nivelNota": "nível não informado na fonte Touch; faixa estimada pela cadeia — confere no jogo",
+  "passos": [
+   "Começa com Mawy Inglasse [7,-25] nos Champs d'Astrub; volta ao maître des clefs [-7,-38] entre cada calabouço pela chave seguinte.",
+   "Ordem: Donjon des Champs → Tofus (Kourk Ingalsse [9,-13]) → Bouftous (Rotabla [2,-34]) → Squelettes (Klik Klak [10,15]).",
+   "Termina com Pat Akess [0,-16], que dá a Clef du Donjon des Scarafeuilles."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-le-maitre-des-clefs/"
+ },
+ "os-capangas-do-mestre": {
+  "aliases": [
+   "les sbires du maitre",
+   "les sbires du maître"
+  ],
+  "nome": "Os capangas do mestre (Les sbires du maître)",
+  "nivel": 40,
+  "nivelNota": "calabouços 40-50 no guia, mas inclui Craqueleurs (nível não verificado)",
+  "passos": [
+   "Começa com El Scarador [1,26]; volta a Pat Akess [0,-16] entre cada calabouço.",
+   "Ordem: Scarafeuilles → Forgerons (Pavu Papry [13,21]) → Bworks (Bowork [-5,10]) → Larves [-2,-5] → Kwakwa [-4,-7] → Craqueleurs (Krakotte [-3,-7]).",
+   "Termina com Chris de Naire [-29,-47]."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-les-sbires-du-maitre/"
+ },
+ "endurecer-para-conseguir": {
+  "aliases": [
+   "s endurcir pour reussir",
+   "s'endurcir pour réussir"
+  ],
+  "nome": "Endurecer para conseguir (S'endurcir pour réussir)",
+  "nivel": 25,
+  "nivelNota": "nível mínimo 25 (Papycha); tanières Piou 25, Ploup 35, Tofu 45, Bouftou 55",
+  "passos": [
+   "Fala com o mercenaire d'Astrub (fonte cita [1,-20] e [-1,-20] — confere no jogo) e pega a boîte à badges.",
+   "Faz as tanières na ordem de nível: Piou, Ploup, Tofu, Bouftou, pegando badge de cada.",
+   "Desbloqueia teleporte entre tanières e os sets celestes."
+  ],
+  "nota": "Fonte Touch (Papycha): papycha.fr/quete-sendurcir-pour-reussir/"
  }
 }

@@ -1,1 +1,983 @@
-{"casa-assombrada":{"aliases":["casa assombrada","casa fantasma","casa"],"entrada":"[-13,-41], Feira do Trool, pelo Gentil Organisateur Chafer","mecanica":["Chave nível 40 abrindo masmorra recomendada 50 é normal.","Detalhe de mecânica entra na Fase 2 — confere no jogo."],"nivel":50,"nome":"Casa Assombrada (Casa Fantasma)","nota":"Coordenada verificada em fonte Touch (dez/2026).","sucessos":["Terminar a masmorra","Sucessos de desafio do chefe (confere no jogo)"]},"castelo-wei-wabbit":{"aliases":["wei","wei wabbit","castelo wabbit"],"entrada":"[24,-13], Ilha dos Wabbit (confere no mapa)","mecanica":["3 salas, chefe sem imunidade forçada (pesquisa Touch dez/2026).","Bom pra Caçador 40: Perna de Wabbit **.","Set do Wei Wabbit (coroa/cajado/capa) é exigido na missão final do Cenowa."],"nivel":"confere no jogo","nome":"Castelo do Wei Wabbit","sucessos":["Terminar a masmorra","Sucessos de desafio do chefe (confere no jogo)"]},"gruta-de-otomai":{"aliases":["gruta","otomai","hesca"],"entrada":"Ilha de Otomai (confere no mapa)","mecanica":["Usada pra farm de chaves/loot junto com Papatudo.","Detalhe de mecânica entra na Fase 2 — confere no jogo."],"nivel":"confere no jogo","nome":"Gruta de Otomai (Gruta Hesca)","sucessos":["Terminar a masmorra","Sucessos de desafio do chefe (confere no jogo)"]},"koulosse":{"aliases":["koulosse","kouloss"],"entrada":"Montanha dos Koalaks [-17,8] (confere no mapa)","mecanica":["Chefe puxa em linha e invoca Gobball das Cavernas.","O sopro transforma em Gobkool, remove 100 PA por 1 turno e mata invocação na hora.","Fica a mais de 4 células e fora de linha; invocação perto dele é descartável."],"nivel":100,"nome":"Caverna do Koulosse","nota":"Boa masmorra pra testar farm fácil. Mecânica: confere no jogo.","sucessos":["Terminar a masmorra","Não perder nenhum aliado","Sucessos de desafio do chefe (confere no jogo)"]},"moon":{"aliases":["moon","arvore de moon"],"entrada":"[29,6], Ilha de Moon (confere no mapa), com a chave da Árvore de Moon","mecanica":["Moon começa com resistência altíssima em tudo. Darkli Moon invoca totems coloridos: 🔴Fogo 🔵Água 🟡Terra 🟢Ar, com glifos da mesma cor.","Totem não empurra/puxa: só anda ao ser atingido EM LINHA por feitiço do elemento dele, deslizando até quem bateu (para no 1º obstáculo).","Totem sobre o glifo da cor dele zera a resistência do Moon naquele elemento. Basta abrir UM elemento.","NÃO bate no Darkli Moon: troca de lugar contigo e fortalece o Moon.","Não termina colado no Moon (Choque Sísmico teleporta). Martelo de Moon tira PA/PM/alcance."],"nivel":100,"nome":"Árvore de Moon","nota":"PV/% de resistência e reset de totems a cada ~5 turnos: confere no jogo.","sucessos":["Terminar a masmorra","Não perder nenhum aliado","Sucessos de desafio do chefe (confere no jogo)"]},"ninho-do-kwakwa":{"aliases":["kwakwa","kwak","ninho"],"entrada":"[-4,-7] (confere no mapa)","mecanica":["3 salas, chefe sem imunidade forçada (pesquisa Touch dez/2026).","Bom pra Caçador 40: Carne de Ave ** dos Kwaks."],"nivel":"confere no jogo","nome":"Ninho do Kwakwa","sucessos":["Terminar a masmorra","Sucessos de desafio do chefe (confere no jogo)"]},"papatudo":{"aliases":["papatudo"],"entrada":"confere no mapa","mecanica":["Masmorra fácil e rápida pra farm de chaves/loot (run de ~8 min relatada).","Detalhe de mecânica entra na Fase 2 — confere no jogo."],"nivel":"confere no jogo","nome":"Papatudo","sucessos":["Terminar a masmorra","Sucessos de desafio do chefe (confere no jogo)"]},"skeunk":{"aliases":["skeunk","kaliptus"],"entrada":"[-20,10], Vale da Morh'Kitu — fala com Kakolak com a chave (confere a coordenada no mapa)","mecanica":["Boneca Faminta é prioridade absoluta: cura os aliados, ganha PA devorando invocações e explode aos 8 PA. Alimentar ela com invocações tuas é o jeito de matar.","Nunca termina o turno colado em Rubise/Diamantine.","Esmeralda transpoe; Saphira fica invisível e tira PA.","Ordem na sala final: Boneca Faminta > Esmeralda/Diamantine > Rubise/Saphira > Skeunk."],"nivel":120,"nome":"Esconderijo do Skeunk","nota":"Mecânica verificada em guia Touch (dez/2026).","recompensa":"Dofus Kaliptus (+40 Prospecção): coleta os 4 broches das Sadidettes, vence o Skeunk e fala com ele entregando os broches ANTES de sair.","salas":3,"sucessos":["Terminar a masmorra","Não perder nenhum aliado","Sucessos de desafio do chefe (confere os nomes/condições exatos no jogo)"]}}
+{
+ "castelo-belladone": {
+  "aliases": [
+   "Château de Belladone"
+  ],
+  "nome": "Castelo da Belladone",
+  "nivel": 12,
+  "entrada": "[9,-57], ilha da Belladone (Albuera), falar com Jin Spyr",
+  "mecanica": [
+   "Chefe: Belladone",
+   "Glifo ao redor dela: não termine o turno dentro; rouba vida até 5 de alcance",
+   "Mate Marbmure (escudo), depois Dolomain, Belladone por último e de longe"
+  ],
+  "sucessos": [
+   "Sem pressa — terminar cada turno com pelo menos 1 PM sobrando",
+   "Último — Belladone morta por último",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "Primeiro calabouço atual do Touch."
+ },
+ "toca-piu": {
+  "aliases": [
+   "Tanière Piou"
+  ],
+  "nome": "Toca do Piu",
+  "nivel": 25,
+  "entrada": "Arredores de Astrub (coordenada não verificada)",
+  "mecanica": [
+   "Mini-calabouço 1x1; sucessos na versão difícil (Piu Celeste)"
+  ],
+  "sucessos": [
+   "Veloz — versão difícil em menos de 10 turnos",
+   "Expedito — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": "Dá peças do conjunto do Piu Celeste."
+ },
+ "campos": {
+  "aliases": [
+   "Donjon des Champs",
+   "Campo dos Ingalsses"
+  ],
+  "nome": "Calabouço dos Campos",
+  "nivel": 30,
+  "entrada": "[7,-25], Campos de Astrub, falar com Mawy Ingalsse",
+  "mecanica": [
+   "Chefe: Girassol Faminto",
+   "Só corpo a corpo, cura aliados em área, invoca monstros dos Campos; bata de longe"
+  ],
+  "sucessos": [
+   "Grudento — terminar o turno colado num aliado",
+   "Primeiro — Girassol Faminto morto primeiro",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": ""
+ },
+ "arenoso": {
+  "aliases": [
+   "Donjon Ensablé"
+  ],
+  "nome": "Calabouço Arenoso",
+  "nivel": 35,
+  "entrada": "[13,-28], Enseadas de Astrub, falar com o Capitão Igloute",
+  "mecanica": [
+   "Chefe: Mob Esponja",
+   "Mate primeiro o Pichon Azul, que bate de longe"
+  ],
+  "sucessos": [
+   "Anacoreta — nunca terminar o turno colado num aliado",
+   "Versátil — não repetir a mesma ação no mesmo turno",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": ""
+ },
+ "toca-ploup": {
+  "aliases": [
+   "Tanière Ploup"
+  ],
+  "nome": "Toca do Ploup",
+  "nivel": 35,
+  "entrada": "Enseadas de Astrub (coordenada não verificada)",
+  "mecanica": [
+   "Mini-calabouço 1x1; versão difícil: Ploup Sanguíneo"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expedito — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "bworks": {
+  "aliases": [
+   "Donjon des Bworks"
+  ],
+  "nome": "Calabouço dos Bworks",
+  "nivel": 40,
+  "entrada": "[-5,10], Acampamento dos Bworks, falar com Bowork",
+  "mecanica": [
+   "Chefe: Bworkette",
+   "Corpo a corpo, cura aliados e pode curar por completo (Incurável 3 turnos depois)"
+  ],
+  "sucessos": [
+   "Anacoreta — nunca terminar o turno colado num aliado",
+   "Primeiro — Bworkette morta primeiro",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": ""
+ },
+ "escarafolhas": {
+  "aliases": [
+   "Donjon des Scarafeuilles"
+  ],
+  "nome": "Calabouço das Escarafolhas",
+  "nivel": 40,
+  "entrada": "[1,26], Planície das Escarafolhas, falar com El Scarador",
+  "mecanica": [
+   "Chefe: Escarabosse Dourado",
+   "100% resistência no próprio elemento, -50% no oposto; Preta invisibiliza aliados e tira PM — mate primeiro"
+  ],
+  "sucessos": [
+   "Mãos limpas — finalizar sem dano direto (invocações, armadilhas, glifos, venenos, empurrão valem)",
+   "Zumbi — usar exatamente 1 PM por turno",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": ""
+ },
+ "tofus": {
+  "aliases": [
+   "Donjon des Tofus"
+  ],
+  "nome": "Calabouço dos Tofus",
+  "nivel": 40,
+  "entrada": "[9,-13], falar com Kourk Ingalsse",
+  "mecanica": [
+   "Chefe: Batofu (10 PM, foge, invoca Tofus, empurra no corpo a corpo)",
+   "Mate Tofukaz e Tofoune primeiro; Batofu de longe"
+  ],
+  "sucessos": [
+   "Estátua — terminar cada turno na casa onde começou",
+   "Versátil — não repetir a mesma ação no mesmo turno",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "Entrada do Touch [9,-13], diferente do PC."
+ },
+ "toca-tofu": {
+  "aliases": [
+   "Tanière Tofu"
+  ],
+  "nome": "Toca do Tofu",
+  "nivel": 45,
+  "entrada": "[11,-19], Canto dos Tofus, falar com Janine Caune",
+  "mecanica": [
+   "Mini-calabouço 1x1; versão difícil: Tofu Celeste nv.45"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expedito — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "larvas": {
+  "aliases": [
+   "Donjon des Larves"
+  ],
+  "nome": "Calabouço das Larvas",
+  "nivel": 50,
+  "entrada": "[-2,-5], Montanha dos Craqueleurs; entrada com Ovo de Larva Dourada",
+  "mecanica": [
+   "Chefe: Shin Larva (corpo a corpo, empurra, tira PA, invoca larva/turno)",
+   "Mate a Larva Safira (cura) primeiro"
+  ],
+  "sucessos": [
+   "Pusilânime — nunca terminar o turno colado num inimigo",
+   "Versátil — não repetir a mesma ação no mesmo turno",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "Salas intermediárias exigem separar em dois grupos (confirmar no Touch)."
+ },
+ "esqueletos": {
+  "aliases": [
+   "Donjon des Squelettes"
+  ],
+  "nome": "Calabouço dos Esqueletos",
+  "nivel": 50,
+  "entrada": "[10,15], Cemitério de Amakna, pisar na laje; falar com Klik Klak",
+  "mecanica": [
+   "Chefe: Chafer Rōnin, multiplica-se em 5 cópias; dano em área ajuda",
+   "No fim aprende Invocação de Chaferfu"
+  ],
+  "sucessos": [
+   "Nômade — usar todos os PM a cada turno",
+   "Primeiro — Chafer Rōnin morto primeiro",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": ""
+ },
+ "casa-assombrada": {
+  "aliases": [
+   "Maison Fantôme"
+  ],
+  "nome": "Casa Assombrada",
+  "nivel": 50,
+  "entrada": "[-13,-41], Feira do Trool, falar com o Gentil Organizador Chafer",
+  "mecanica": [
+   "Chefe: Boostache, revive/invoca mortos e Ashi-Magari (tira 100 PM no corpo a corpo); Pesado/Enraizado",
+   "Run normal: mate o chefe primeiro"
+  ],
+  "sucessos": [
+   "Anacoreta — nunca terminar o turno colado num aliado",
+   "Último — Boostache morto por último",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "Nível 50 no Touch (PC é 40)."
+ },
+ "ferreiros": {
+  "aliases": [
+   "Donjon des Forgerons"
+  ],
+  "nome": "Calabouço dos Ferreiros",
+  "nivel": 50,
+  "entrada": "[13,21], Território dos Bandidos, falar com Pavu Papry",
+  "mecanica": [
+   "Chefe: Baú dos Ferreiros; ao perder vida bate de longe em área conforme a vida que falta",
+   "Mate o baú num turno só no fim"
+  ],
+  "sucessos": [
+   "Nômade — usar todos os PM a cada turno",
+   "Primeiro — Baú morto primeiro",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": ""
+ },
+ "gruta-hesque": {
+  "aliases": [
+   "Grotte Hesque",
+   "Gruta de Otomai",
+   "gruta",
+   "otomai",
+   "hesca"
+  ],
+  "nome": "Gruta Hesque",
+  "nivel": 50,
+  "entrada": "[-59,-15], Praia de Coral, Ilha de Otomai, falar com Tina Montini",
+  "mecanica": [
+   "Chefe: Coraleiro Magistral; buff tira os 3 PM dele mas +12 PA e muita Potência — nunca cole nele buffado",
+   "Bata só de longe"
+  ],
+  "sucessos": [
+   "Ousado — terminar cada turno colado num inimigo (cole nos acompanhantes)",
+   "Blitzkrieg — inimigo atacado morre antes do próximo turno dele",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "É a 'Gruta' de Otomai nv.50; não confundir com Porão da Arca (70)."
+ },
+ "ninho-kwakwa": {
+  "aliases": [
+   "Nid du Kwakwa",
+   "kwakwa",
+   "kwak",
+   "ninho"
+  ],
+  "nome": "Ninho do Kwakwa",
+  "nivel": 50,
+  "entrada": "[-4,-7], Montanha dos Craqueleurs, falar com o Gentil Organizador Kwakerbak",
+  "mecanica": [
+   "Chefe: Kwakwa, 50% resistência base em tudo, 7 PM, foge e empurra 4 casas",
+   "Leve dano de vários elementos, de longe"
+  ],
+  "sucessos": [
+   "Zumbi — usar exatamente 1 PM por turno",
+   "Mãos limpas — finalizar sem dano direto",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "No fim, feitiço Captura de Alma."
+ },
+ "kankreblath": {
+  "aliases": [
+   "Cache de Kankreblath"
+  ],
+  "nome": "Esconderijo de Kankreblath",
+  "nivel": 50,
+  "entrada": "Astrub (coordenada não verificada)",
+  "mecanica": [
+   "Chefe: Kankreblath; foque o Pyrasite que buffa aliados"
+  ],
+  "sucessos": [],
+  "nota": "No Touch NÃO é calabouço clássico: só missão, SEM sucessos."
+ },
+ "nowel": {
+  "aliases": [
+   "Donjon de Nowel"
+  ],
+  "nome": "Calabouço de Nowel",
+  "nivel": 50,
+  "entrada": "Ilha de Nowel, evento sazonal",
+  "mecanica": [
+   "Chefe: Sapik"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Sazonal fim de ano."
+ },
+ "papatudo": {
+  "aliases": [
+   "Donjon des Bouftous",
+   "Gobballs",
+   "Papatudo"
+  ],
+  "nome": "Calabouço dos Papatudos (Gobballs)",
+  "nivel": 55,
+  "entrada": "[2,-34], Tainéla, falar com Rotabla, o pastor",
+  "mecanica": [
+   "Chefe: Papatudo/Gobball Real; cura aliados, só corpo a corpo",
+   "Mate acompanhantes um a um de longe, chefe por último"
+  ],
+  "sucessos": [
+   "Pusilânime — nunca terminar o turno adjacente a um adversário",
+   "Blitzkrieg — inimigo atacado morre antes do turno dele (antes da cura do Real)",
+   "Duo — no máximo 2 personagens e menos de 20 turnos"
+  ],
+  "nota": "Papycha lista nv.55; Ankama põe na faixa 1-50 do TemporiX."
+ },
+ "cova-papatudo": {
+  "aliases": [
+   "Tanière Bouftou"
+  ],
+  "nome": "Cova do Papatudo",
+  "nivel": 55,
+  "entrada": "Tainela (coordenada não verificada)",
+  "mecanica": [
+   "Mini-calabouço 1x1; versão forte: Papatudo Celeste"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expeditivo — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "blops": {
+  "aliases": [
+   "Donjon des Blops"
+  ],
+  "nome": "Calabouço dos Blops",
+  "nivel": 60,
+  "entrada": "[-25,-17], falar com Bibiblop",
+  "mecanica": [
+   "Chefes: 4 Blops Reais (Coco, Cereja, Índigo, Maçã), cor escolhida na sala 3; Glutoblop engole no corpo a corpo"
+  ],
+  "sucessos": [
+   "Blops Reais — vencer os 4 Blops Reais",
+   "demais sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "castelo-wei-wabbit": {
+  "aliases": [
+   "Château du Wa Wabbit"
+  ],
+  "nome": "Castelo do Wei Wabbit",
+  "nivel": 60,
+  "entrada": "[24,-13], Ilha dos Wabbits, falar com Powte-clef",
+  "mecanica": [
+   "Chefe: Wei Wabbit"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "enseada-rochedo-ostico": {
+  "aliases": [
+   "Crique du Roc Ostique"
+  ],
+  "nome": "Enseada do Rochedo Óstico",
+  "nivel": 60,
+  "entrada": "[20,7], falar com Os Pithal; só com Ilha Rífica acessível",
+  "mecanica": [
+   "Chefe: Os Andeuk'Hou; sala única, máx. 3 personagens"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Evento."
+ },
+ "dimensao-gelatinosa": {
+  "aliases": [
+   "Gelaxième Dimension"
+  ],
+  "nome": "Dimensão Gelatinosa",
+  "nivel": 60,
+  "entrada": "[8,31], Península das Gelatinas, Angel Lax; chave Multygely",
+  "mecanica": [
+   "Chefes: 4 Gelatinas Reais, fracas só no próprio elemento, 50% nos demais"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "kanibola": {
+  "aliases": [
+   "Donjon Kanniboul"
+  ],
+  "nome": "Calabouço Kanibola",
+  "nivel": 60,
+  "entrada": "[34,4]/[34,5], floresta de Moon",
+  "mecanica": [
+   "Chefe: Kanibola Ebil; invoca boneca que absorve o dano dele — mate a boneca primeiro"
+  ],
+  "sucessos": [
+   "Primeiro — matar o chefe primeiro (dano indireto por causa da boneca)",
+   "demais sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "templo-bakara": {
+  "aliases": [
+   "Temple de Bakara"
+  ],
+  "nome": "Templo de Bakara",
+  "nivel": 60,
+  "entrada": "Ilha dos Sates, nordeste de Tainela (coordenada não verificada)",
+  "mecanica": [
+   "Chefe: Zabelle; aura 2 casas dano Fogo e -25% PV atuais de quem entra; invoca Embriões de Asalar"
+  ],
+  "sucessos": [
+   "Pusilânime — nunca terminar o turno adjacente a um adversário",
+   "Estático — condição exata não verificada (Papycha: não empurrar/repelir Zabelle)",
+   "Duo — no máximo 2 personagens e menos de 20 turnos"
+  ],
+  "nota": "Novo na 1.75."
+ },
+ "cova-javali": {
+  "aliases": [
+   "Tanière Sanglier"
+  ],
+  "nome": "Cova do Javali",
+  "nivel": 65,
+  "entrada": "Floresta de Cania (coordenada não verificada)",
+  "mecanica": [
+   "1x1; versão forte: Javali Celeste"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expeditivo — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "porao-arca-otomai": {
+  "aliases": [
+   "Cale de l'Arche d'Otomaï",
+   "Arca de Otomai"
+  ],
+  "nome": "Porão da Arca de Otomai",
+  "nivel": 70,
+  "entrada": "[-55,-4], falar com Capitão Flams",
+  "mecanica": [
+   "Chefe: Gourlo, o Terrível; 200% resistência em tudo",
+   "Barril invocado colado nele tira resistência do elemento do barril"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Não confundir com Gruta Hesque (50)."
+ },
+ "craqueadores": {
+  "aliases": [
+   "Donjon des Craqueleurs"
+  ],
+  "nome": "Calabouço dos Craqueadores",
+  "nivel": 70,
+  "entrada": "Montanha dos Craqueadores (coordenada não verificada)",
+  "mecanica": [
+   "Chefe: Craqueador Lendário; invoca monstro turno 1 e a cada 5, máx. 2"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "brumen-tinctorias": {
+  "aliases": [
+   "Laboratoire de Brumen Tinctorias"
+  ],
+  "nome": "Laboratório de Brumen Tinctorias",
+  "nivel": 70,
+  "entrada": "[-27,17], Landes de Sidimote, falar com Tassa",
+  "mecanica": [
+   "Chefe: Nelween; desmagia, efeito que devolve dano recebido"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "cova-aranha": {
+  "aliases": [
+   "Tanière Arakne"
+  ],
+  "nome": "Cova da Aranha",
+  "nivel": 75,
+  "entrada": "Floresta dos Abraknídios Sombrios (coordenada não verificada)",
+  "mecanica": [
+   "1x1; versão forte: Aranha Celeste"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expeditivo — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "toca-wei-wabbit": {
+  "aliases": [
+   "Terrier du Wa Wabbit"
+  ],
+  "nome": "Toca do Wei Wabbit",
+  "nivel": 80,
+  "entrada": "[28,-12]",
+  "mecanica": [
+   "Chefe: Wei Wobot; atrai em linha, invoca Wobot Tamponador onde o personagem estava"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "cova-troolls-litneg": {
+  "aliases": [
+   "Tanière des Troolls de Litneg"
+  ],
+  "nome": "Cova dos Troolls de Litneg",
+  "nivel": 85,
+  "entrada": "Bosque de Litneg (coordenada não verificada)",
+  "mecanica": [
+   "1x1; versão forte: Troollolens"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expeditivo — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "abraknidios": {
+  "aliases": [
+   "Donjon des Abraknydes"
+  ],
+  "nome": "Calabouço dos Abraknídios",
+  "nivel": 90,
+  "entrada": "[-9,14], falar com Tronkny Baussope",
+  "mecanica": [
+   "Chefe: Abraknídio Ancestral; invoca até 3 Aranhas Maiores, tira PA/Agilidade, recupera PV"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "represa-cabeca-dura": {
+  "aliases": [
+   "Barrage Dure-Tête"
+  ],
+  "nome": "Represa Cabeça-Dura",
+  "nivel": 90,
+  "entrada": "[-26,-22], Monte Neselite, falar com Ninzralon",
+  "mecanica": [
+   "Chefe: Colonimb Selim Quartz; Pesado; abaixo de 70% PV buffa Potência dos aliados +75/turno acumulável — mate rápido"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "chouque": {
+  "aliases": [
+   "Le Chouque"
+  ],
+  "nome": "Chouque",
+  "nivel": 94,
+  "entrada": "[30,11], Ilha de Moon",
+  "mecanica": [
+   "Chefe: Chouque; invoca Tofus Maléficos, tira PA; sem salas/chave"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Papycha: não é propriamente calabouço."
+ },
+ "cova-troolls-capela": {
+  "aliases": [
+   "Tanière des Troolls de la Chapelle"
+  ],
+  "nome": "Cova dos Troolls da Capela",
+  "nivel": 95,
+  "entrada": "Bosque de Litneg (coordenada não verificada)",
+  "mecanica": [
+   "1x1; versão forte: Troollibrius"
+  ],
+  "sucessos": [
+   "Veloz — menos de 10 turnos",
+   "Expeditivo — menos de 7 turnos",
+   "Fulgurante — menos de 5 turnos"
+  ],
+  "nota": ""
+ },
+ "antro-infortunado": {
+  "aliases": [
+   "Antre de l'infortuné"
+  ],
+  "nome": "Antro do Infortunado",
+  "nivel": 100,
+  "entrada": "NPC Norach (coordenada não verificada)",
+  "mecanica": [
+   "Chefe: Jorbak; minicalabouço, marca impede refazer por 24h"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "dragao-porco": {
+  "aliases": [
+   "Antre du Dragon Cochon"
+  ],
+  "nome": "Antro do Dragão Porco",
+  "nivel": 100,
+  "entrada": "[-1,33], falar com Fwoued",
+  "mecanica": [
+   "Chefe: Dragão Porco; Tontura Mortal turno 1 mata quem usar PA (1 turno, desmagiável, recarrega a cada 5)"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Drop Dofus Turquesa segundo Papycha."
+ },
+ "canideos": {
+  "aliases": [
+   "Donjon des Canidés"
+  ],
+  "nome": "Calabouço dos Canídeos",
+  "nivel": 100,
+  "entrada": "Estrada de Brakmar, NPC Halda Moccione (coordenada não verificada)",
+  "mecanica": [
+   "Chefe: Meulou; invoca Milimulous, +10 dano por golpe recebido — evite golpes pequenos"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "koulosse": {
+  "aliases": [
+   "Caverne du Koulosse"
+  ],
+  "nome": "Caverna do Koulosse",
+  "nivel": 100,
+  "entrada": "[-17,8], Canyon Selvagem, Montanha dos Koalaks (Oshar Marif)",
+  "mecanica": [
+   "Chefe: Koulosse; atrai em linha; a até 4 de alcance sem linha de visão transforma em Boufcoul -100 PA 1 turno",
+   "Invoca Papatudos das Cavernas"
+  ],
+  "sucessos": [
+   "Caverna do Koulosse — vencer o chefe",
+   "Zumbi — usar só 1 PM por turno",
+   "Mãos limpas — eliminar sem dano direto",
+   "Duo — no máximo 2 personagens e menos de 20 turnos"
+  ],
+  "nota": "Sucessos do Atlas Touch. Fim: 50 folhas + 50 flores de Kaliptus ensinam Domesticação de Montaria."
+ },
+ "moon": {
+  "aliases": [
+   "Donjon de Moon"
+  ],
+  "nome": "Calabouço do Moon (Árvore do Moon)",
+  "nivel": 100,
+  "entrada": "[32,12], Selva Profunda de Moon; exige carapaças de tartaruga e Máscara Kanibola (entrada diverge entre fontes, confirmar)",
+  "mecanica": [
+   "Chefe: Moon; resistência elemental aleatória 0%, demais 50%; invoca Darkli Moon",
+   "Dano de empurrão em jogador mata — cuidado com Liberação"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Mecânica totem/glyph do PC NÃO vale. Recompensa: Martelo do Moon."
+ },
+ "horta-halouine": {
+  "aliases": [
+   "Potager d'Halouine"
+  ],
+  "nome": "Horta de Halouine",
+  "nivel": 100,
+  "entrada": "Planície das Escarafolhas, só evento Halouine",
+  "mecanica": [
+   "Chefe: Halouine; atrai, Pesantez, reinvoca mortos invulneráveis"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Evento sazonal."
+ },
+ "rasboul": {
+  "aliases": [
+   "Goulet du Rasboul"
+  ],
+  "nome": "Garganta do Rasboul",
+  "nivel": 110,
+  "entrada": "[-51,9], Planícies Herbosas, Otomai (Razbitume)",
+  "mecanica": [
+   "Chefe: Silf, o Rasboul Maior; 200% resistência em tudo; a 14 PA lança Hololole 2 turnos",
+   "No Hololole bater sempre no mesmo elemento: cada golpe -50% resistência dele"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "mestre-corbac": {
+  "aliases": [
+   "Bibliothèque du Maître Corbac"
+  ],
+  "nome": "Biblioteca do Mestre Corbac",
+  "nivel": 110,
+  "entrada": "[-20,-62], Domínio do Corbac (Virgil)",
+  "mecanica": [
+   "Chefe: Mestre Corbac; turno 1 efeito 3 turnos: perde PA/PM, reflete dano, rouba vida por veneno; depois bate forte corpo a corpo"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "ratos-bonta": {
+  "aliases": [
+   "Donjon des Rats de Bonta"
+  ],
+  "nome": "Calabouço dos Ratos de Bonta",
+  "nivel": 110,
+  "entrada": "Esgotos de Bonta: descer [-34,-59], calabouço [-35,-59]",
+  "mecanica": [
+   "Chefe: Rato Branco; elemento usado contra ele dá +50% resistência nele 3 turnos — concentre elementos"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Dá parte da chave dos Ratos do Castelo de Amakna."
+ },
+ "ratos-brakmar": {
+  "aliases": [
+   "Donjon des Rats de Brâkmar"
+  ],
+  "nome": "Calabouço dos Ratos de Brakmar",
+  "nivel": 110,
+  "entrada": "Esgotos de Brakmar: descer [-29,31], calabouço [-26,31]",
+  "mecanica": [
+   "Chefe: Rato Preto; Peste Negra/Kackitu punem cura/contato"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Dá parte da chave dos Ratos do Castelo de Amakna."
+ },
+ "blop-multicolor": {
+  "aliases": [
+   "Antre du Blop Multicolore Royal"
+  ],
+  "nome": "Antro do Blop Multicolor Real",
+  "nivel": 120,
+  "entrada": "[-7,-43], Lago de Cania, da sala de saída do Calabouço dos Blops (Bibiblop)",
+  "mecanica": [
+   "Chefe: Blop Multicolor Real + 4 Blops Reais; sala única"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "minotoror": {
+  "aliases": [
+   "Centre du Labyrinthe du Minotoror"
+  ],
+  "nome": "Centro do Labirinto do Minotoror",
+  "nivel": 120,
+  "entrada": "[-42,-17], Ilha do Minotoror (Lorkos); centro sala 13",
+  "mecanica": [
+   "Chefe: Minotoror; labirinto 25 salas, relíquias do Mominotor e Déminoboule ao Lorkos"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Outra sala do centro é Minotot nv.160."
+ },
+ "royalmouth": {
+  "aliases": [
+   "Serre du Royalmouth"
+  ],
+  "nome": "Estufa do Royalmouth",
+  "nivel": 120,
+  "entrada": "[-84,-49], Campos de Gelo, Frigost (Truffo); chefe [-82,-48]",
+  "mecanica": [
+   "Chefe: Royalmouth; Frigost 1, abre Berço de Alma com Mansot Real"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "tofu-real": {
+  "aliases": [
+   "Tofulailler Royal"
+  ],
+  "nome": "Galinheiro Real (Tofu Real)",
+  "nivel": 120,
+  "entrada": "[5,6], Campo dos Ingalsses (Kazy Ingalsse)",
+  "mecanica": [
+   "Chefe: Tofu Real, 30 PM; prender em canto/bloquear"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "dragoeufs": {
+  "aliases": [
+   "Donjon des Dragoeufs"
+  ],
+  "nome": "Calabouço dos Dragoeufs (Crocabulia)",
+  "nivel": 120,
+  "entrada": "Santuário [-2,25]; descer pelo Kanojedo, Ziho [-4,24] (coordenada diverge, confirmar)",
+  "mecanica": [
+   "Chefe: Crocabulia; monstros invocam cascas"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "skeunk": {
+  "aliases": [
+   "Repaire de Skeunk"
+  ],
+  "nome": "Esconderijo do Skeunk",
+  "nivel": 120,
+  "entrada": "[-20,10], Vale da Morh'Kitu, Montanha dos Koalaks (Kakolak)",
+  "mecanica": [
+   "Chefe: Skeunk + 4 Sadidettes + Boneca Faminta",
+   "Prioridade Boneca Faminta (cura aliados); Rubise totem -100 PA/PM; Diamantine boneca mortal corpo a corpo",
+   "4 broches trocam pelo Dofus Kaliptus na saída"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Sucesso especial ordem das bonecas é PC, não confirmado Touch."
+ },
+ "mineroc": {
+  "aliases": [
+   "Sanctuaire Minéroc"
+  ],
+  "nome": "Santuário Mineroc",
+  "nivel": 130,
+  "entrada": "[-19,-44], Planícies dos Minerocs, Cania (Kal Kère)",
+  "mecanica": [
+   "Chefe: Guardião Crakillian; 600 escudo turno 1, deslocamento +200 Potência acumulável",
+   "Invulnerável corpo a corpo; dano de empurrão -5% resistência/turno — empurre e bata de longe"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "carvalho-mole": {
+  "aliases": [
+   "Donjon du Chêne Mou"
+  ],
+  "nome": "Calabouço do Carvalho Mole",
+  "nivel": 140,
+  "entrada": "[-9,-14], Floresta dos Arvraknídeos Sombrios (Josette Taplane)",
+  "mecanica": [
+   "Chefe: Carvalho Mole + Ramo Curandeiro e Invocador; bate Terra de longe tirando PA; buff a cada 4 turnos"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Chave nv.130, chefe 140."
+ },
+ "tynril": {
+  "aliases": [
+   "Laboratoire du Tynril"
+  ],
+  "nome": "Laboratório do Tynril",
+  "nivel": 140,
+  "entrada": "[-53,20], Selva Obscura, Otomai (Mulèze)",
+  "mecanica": [
+   "Chefes: 4 Tynrils, um por elemento, resistentes exceto no fraco — leve 4 elementos"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Saída dá chave da Copa do Kimbo (160)."
+ },
+ "mansot-real": {
+  "aliases": [
+   "Excavation du Mansot Royal"
+  ],
+  "nome": "Escavação do Mansot Real",
+  "nivel": 140,
+  "entrada": "[-64,-55], Lago Gelado, Frigost (Waldos)",
+  "mecanica": [
+   "Chefe: Mansot Real, começa invulnerável; detalhe da janela de dano não verificado Touch"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Com Royalmouth abre Berço de Alma."
+ },
+ "kanigroula": {
+  "aliases": [
+   "Repaire de Kanigroula"
+  ],
+  "nome": "Esconderijo da Kanigroula",
+  "nivel": 140,
+  "entrada": "[-21,-50], Território dos Kanigs (Kanish) — Touch; NÃO [-5,-54] (PC)",
+  "mecanica": [
+   "Chefe: Kanigroula invulnerável enquanto invocações vivas; classes com invocações ajudam"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Nv.140 Touch (PC 160)."
+ },
+ "longo-sono": {
+  "aliases": [
+   "Tertre du Long Sommeil"
+  ],
+  "nome": "Túmulo do Longo Sono (Hell Mina)",
+  "nivel": 140,
+  "entrada": "[-3,19], Dédalo do Dark Vlad (exige missão do pêndulo)",
+  "mecanica": [
+   "Chefe: Hell Mina invulnerável/Pesada até contador de fúria VI; bater no elemento atribuído sobe contador"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Nível exibido 140 vs 150 confirmar."
+ },
+ "ben": {
+  "aliases": [
+   "Epave du Grolandais Violent",
+   "Ben le Ripate"
+  ],
+  "nome": "Naufrágio do Grolandais Violento (Ben)",
+  "nivel": 150,
+  "entrada": "[-60,-84], Berço de Alma, Frigost; exige Royalmouth + Mansot Real",
+  "mecanica": [
+   "Chefe: Ben le Ripate invulnerável/Pesado; invoca Hamrack a cada 2 turnos; Hamrack colado usando habilidade o deixa vulnerável 5 turnos — guarde burst"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": ""
+ },
+ "ratos-castelo-amakna": {
+  "aliases": [
+   "Donjon des Rats du Château d'Amakna"
+  ],
+  "nome": "Calabouço dos Ratos do Castelo de Amakna",
+  "nivel": 150,
+  "entrada": "[5,-8], subterrâneos do Castelo, via zaap Porto de Madrestam [7,-4]",
+  "mecanica": [
+   "Chefe: Sphincter Cell + Rato Branco e Preto; 200% resistência",
+   "Tartaruga colorida colada nele e no atacante: -200% resistência do elemento dela adjacente 2 turnos; teleporta a cada 2 turnos"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Chaves parciais de Bonta/Brakmar."
+ }
+}
