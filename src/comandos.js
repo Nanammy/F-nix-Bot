@@ -365,6 +365,67 @@ function fmtMontarias() {
   return r;
 }
 
+const GUIA = `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🔥 *FÊNIX BOT — guia de Dofus Touch*
+
+*Intenções*
+Reunir no WhatsApp tudo o que um jogador de Dofus Touch precisa consultar no dia a dia, sem sair do jogo nem procurar em site. A expectativa final é ser um guia completo de Dofus Touch: missões, calabouços, profissões, monstros, sets, classes e montarias, tudo verificado na versão Touch atual e em português, do nível 1 ao 200.
+
+*📅 Todo dia*
+• */almanax* — oferenda e bônus de hoje (*/almanax amanha*)
+• */avisoalmanax on* — aviso automático no grupo às 9h, 13h e 19h
+• */evento* — eventos ativos
+
+*👤 Perfil*
+• */registrar nome_classe_lvl_sexo* — registra personagem (até 5)
+• */perfil* — personagens, kamas, kamenis, AlmaHero e foto da classe
+• */ping perfil* — escolhe a foto de classe do perfil
+• */png* — foto tua no perfil
+• */atualizar perfil* — atualiza nível, set, kamas e Almanax (+kamenis)
+
+*🗺️ Missões e rotas*
+• */missao* — lista por nível; */missao <nome>* mostra os passos
+• */rota <nível>* — farm de XP e kamas da tua faixa
+
+*🏰 Calabouços*
+• */menucalaboucos* — todos os 92 por nível
+• */calabouco <nome>* — entrada, mecânica e missões que pedem ele
+• */sucesso <nome>* — sucessos do calabouço
+
+*🛠️ Profissões*
+• */profissoes* — as 23 profissões do Touch
+• */profissao <nome>* — como pegar e resumo
+• */upar <profissão> <nível>* — rota de up da faixa
+
+*🏅 Desafios diários*
+• */desafio <nível>* — desafio solo-viável pagando kamenis
+• */entregar* — entrega com print pro líder aprovar
+• */premios* e */resgatar* — troca kamenis por prêmios
+
+*🤝 AlmaHero*
+• */ajudou @pessoa <tipo>* — registra ajuda a outro jogador
+• */almahero* — pontos, título e ranking
+
+*👹 Guia do jogo*
+• */monstro <nome>* — onde fica, resistências e drops
+• */sets <nível>* — conjuntos da faixa de nível
+• */classe <nome>* — caminhos de elemento e feitiços
+• */montarias* — Dragoperus, bônus e criação
+
+*💬 Conversa*
+• */conversa on* — a Fênix responde mensagens terminadas em "fênix?."
+
+*🎵 Mídia*
+• */musica <nome>* — baixa MP3
+• */video <link>* — baixa vídeo
+
+*👑 Líder*
+• */aprovacoes* — tudo que espera aprovação
+
+*🎮 Jogos*
+• */ppt* */forca* */quiz* */numero* */dado* */sorteio* */placar*
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`;
+
 function fmtRota(nivel) {
   const n = parseInt(nivel, 10);
   if (!n) return 'Uso: /rota <nível> — ex.: /rota 120';
@@ -431,6 +492,7 @@ async function responder(texto) {
       return c ? fmtClasse(c) : `Não achei essa classe. As 16 do Touch: ${Object.values(classes).map((x) => x.nome).join(', ')}`;
     }
     case 'montaria': case 'montarias': case 'dragoperu': return fmtMontarias();
+    case 'guia': case 'sobre': return GUIA;
     case 'evento': case 'eventos': return EVENTOS;
     case 'profissoes': return `🛠️ *Profissões*\n${lista(profissoes)}\n\nDetalhe: /profissao <nome>`;
     case 'profissao': {
