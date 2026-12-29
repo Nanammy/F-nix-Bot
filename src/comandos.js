@@ -357,12 +357,20 @@ async function responder(texto) {
       return m ? fmtMissao(m) : `Não achei essa missão ainda (Fase 2 amplia). Digita */missao* pra ver todas as que tenho.`;
     }
     case 'rota': return fmtRota(resto);
-    default: return `Não conheço *!${cmd}* ainda. Digita */menu* pra ver os comandos.`;
+    default: return `Não conheço */${cmd}* ainda. Digita */menu* pra ver os comandos.`;
   }
 }
 
 // Ponto de entrada do index.js: mídia (com estado) primeiro, resto é texto.
 async function tratarMensagem(texto, ctx) {
+  if (ctx && ctx.enviar && /^\/menu\s*$/i.test((texto || '').trim())) {
+    const fs = require('fs'); const path = require('path');
+    const img = path.join(__dirname, '..', 'assets', 'menu-principal.jpg');
+    if (fs.existsSync(img)) {
+      await ctx.enviar({ image: fs.readFileSync(img), caption: MENU });
+      return null;
+    }
+  }
   if (ctx && ctx.enviar && await tratarMidia(texto, ctx)) return null;
   if (ctx) { const des = await tratarDesafios(texto, ctx); if (des) return des; }
   if (ctx) { const alma = await tratarAlmaHero(texto, ctx); if (alma) return alma; }
