@@ -1129,5 +1129,937 @@
    "Desbloqueia teleporte entre tanières e os sets celestes."
   ],
   "nota": "Fonte Touch (Papycha): papycha.fr/quete-sendurcir-pour-reussir/"
+ },
+ "tem-um-osso-de-wabbit": {
+  "aliases": [
+   "Il y a un os, de Wabbit",
+   "tem um osso de wabbit"
+  ],
+  "nome": "Tem um osso de Wabbit",
+  "nivel": 50,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível; rota final do Cenowa, na borda da faixa",
+  "passos": [
+   "Pré-requisito: Cheiro de Cenowa. Começa com Lilou la Lenalde em [24,-3], Ilha da Cenowa.",
+   "Ir ao Ilhote dos Túmulos e falar com Lelievwe Pâle Pitane em [21,-12] sobre os Wabbits Esqueletos.",
+   "Voltar à Lilou [24,-3], depois falar com o Lenald dos Tempos Antigos em [25,-4] e com a Capitã Lily em [24,-2].",
+   "Descer aos subterrâneos e encontrar Wob, o Wabbit preso, em [22,-7]; falar com ele.",
+   "Voltar à Lilou [24,-3] para terminar; falar de novo abre Arte gastronômica."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-il-y-a-un-os-de-wabbit/"
+ },
+ "arte-gastronomica": {
+  "aliases": [
+   "Art gastronomique",
+   "arte gastronomica"
+  ],
+  "nome": "Arte gastronômica",
+  "nivel": 52,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Tem um osso de Wabbit. Levar 1 Cenowa e 1 Pata de Wabbit. Começa com Lilou [24,-3].",
+   "Falar com Lily [24,-2]; um Wabbit Kiafin aparece ao lado — falar com ele tendo uma Cenowa.",
+   "Falar com Caesal [24,-4]; ele pede 4 ingredientes.",
+   "Coletar os 3 primeiros ingredientes em [24,-6] (confere no jogo) e grelhar a Pata de Wabbit na churrasqueira.",
+   "Entregar ao Caesal e levar a salada ao Lelivwe Pâle Pitane; continuar abre Expedição culinária."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-art-gastronomique/ — coordenada dos ingredientes pode ter erro de sinal na fonte"
+ },
+ "expedicao-culinaria": {
+  "aliases": [
+   "Expédition culinaire",
+   "expedicao culinaria"
+  ],
+  "nome": "Expedição culinária",
+  "nivel": 54,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Arte gastronômica. Começa com Lelievwe Pâle Pitane [21,-12].",
+   "Cair num buraco e tocar na tumba indicada para achar os rastros.",
+   "Seguir os rastros até o Wabbit Esqueleto Agressivo: combate contra 4 Wabbits Esqueletos (pode em grupo).",
+   "Cai o Diário de viagem rasgado; folhear para terminar e abrir Viagem ao centro do Wabbit."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-expedition-culinaire/"
+ },
+ "viagem-ao-centro-do-wabbit": {
+  "aliases": [
+   "Voyage au centre du Wabbit",
+   "viagem ao centro do wabbit"
+  ],
+  "nome": "Viagem ao centro do Wabbit",
+  "nivel": 56,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Expedição culinária. Usar o Diário de viagem rasgado até o fim para ativar.",
+   "Ir ao acampamento em [22,-10].",
+   "Clicar na tumba ao lado da cenowa gigante e falar com Betamoche.",
+   "Tocar na cenowa gigante e falar rápido com o Gawdien Wabbit antes de a grade fechar.",
+   "Tocar na porta para abrir Príncipes não muito encantadores."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-voyage-au-centre-du-wabbit/ — fonte não detalha exigência da grade no Touch atual"
+ },
+ "principes-nao-muito-encantadores": {
+  "aliases": [
+   "Des pwinces pas très charmants",
+   "principes nao muito encantadores"
+  ],
+  "nome": "Príncipes não muito encantadores",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo (príncipes nv.60 na fonte)",
+  "passos": [
+   "Pré-requisito: Viagem ao centro do Wabbit, na sala secreta.",
+   "Falar com cada um dos 3 príncipes; no 3º diálogo começa o combate.",
+   "Vencer os 3: um invoca, outro envenena, terceiro reflete dano; cai o Necronobacon.",
+   "Falar com Tim Bweton e com o assistente Wabbit para sair.",
+   "Voltar à Lilou [24,-3]; libera a repetível Isso deixa amável."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-des-pwinces-pas-tres-charmants/"
+ },
+ "o-castelo-do-wa": {
+  "aliases": [
+   "Le château du Wa",
+   "o castelo do wa"
+  ],
+  "nome": "O castelo do Wa",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Nunca dois sem três. Começa com Powte-Clef [24,-13].",
+   "Entrar no calabouço Castelo do Wa Wabbit — missão ativa ao entrar.",
+   "Completar e falar com o Wa Wabbit no fim.",
+   "Voltar ao Wanald [23,-4] para terminar."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-chateau-du-wa/"
+ },
+ "o-ovo-ou-a-cenowa": {
+  "aliases": [
+   "L'œuf ou la Cawotte ?",
+   "o ovo ou a cenowa"
+  ],
+  "nome": "O ovo ou a Cenowa",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo; missão final do Dofus Cenowa",
+  "passos": [
+   "Pré-requisitos: O castelo do Wa e cadeia Astuta como uma Lenalde. Levar Coroa, Capa e Cajado do Wa Wabbit. Começa com Wanald [23,-4].",
+   "Na Toca do Wa, equipar o conjunto do Wa antes de falar com o Gawde Wabbit.",
+   "Fazer o calabouço Toca do Wa Wabbit.",
+   "No fim, equipar de novo o conjunto e falar com o Guardião do Dofus para receber o Dofus Cenowa.",
+   "Voltar ao Wanald [23,-4]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-loeuf-ou-la-cawotte/"
+ },
+ "timassacre-entre-wabbits": {
+  "aliases": [
+   "Timassacre entre Wabbits",
+   "timassacre entre wabbits"
+  ],
+  "nome": "Timassacre entre Wabbits",
+  "nivel": 50,
+  "nivelNota": "faixa estimada, confere no jogo; borda da faixa",
+  "passos": [
+   "Começa com Logel [24,-3].",
+   "Derrotar 5 Black Tiwabbits, 5 Tiwabbits e 5 Tiwabbits Kiafin.",
+   "Voltar ao Logel."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-timassacre-entre-wabbits/"
+ },
+ "como-sempre-wabbit": {
+  "aliases": [
+   "Comme d'wabbitude",
+   "como sempre wabbit"
+  ],
+  "nome": "Como sempre, Wabbit",
+  "nivel": 55,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Timassacre entre Wabbits. Logel [24,-3].",
+   "Derrotar 5 Wabbits e 5 Black Wabbits.",
+   "Voltar ao Logel."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-comme-dwabbitude/"
+ },
+ "vade-retro-wabbitas": {
+  "aliases": [
+   "Vade Retro Wabbitas",
+   "vade retro wabbitas"
+  ],
+  "nome": "Vade retro, Wabbitas",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Como sempre, Wabbit. Logel [24,-3].",
+   "Derrotar 5 Wabbits Esqueletos e 5 Black Wabbits Esqueletos.",
+   "Voltar ao Logel."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-vade-retro-wabbitas/"
+ },
+ "caca-aos-wabbits": {
+  "aliases": [
+   "Chasse aux Wabbits",
+   "caca aos wabbits"
+  ],
+  "nome": "Caça aos Wabbits",
+  "nivel": 65,
+  "nivelNota": "faixa estimada, confere no jogo; repetível",
+  "passos": [
+   "Pré-requisito: Vade retro, Wabbitas. Logel [24,-3]. Repetível.",
+   "Derrotar 5 Wo Wabbits e 5 Grand Pa Wabbits.",
+   "Voltar ao Logel."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-chasse-aux-wabbits/"
+ },
+ "os-principes-caidos": {
+  "aliases": [
+   "Les pwinces déchus",
+   "os principes caidos"
+  ],
+  "nome": "Os príncipes caídos",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo (príncipes nv.60); repetível",
+  "passos": [
+   "Em [22,-10], apertar a cenowa podre e falar com o Gawdien Wabbit. Repetível.",
+   "Combate contra os 3 príncipes (começar pelo Sanwiwe, que reanima aliados).",
+   "Entregar o Necronobacon ao Tim Bweton. 10x fecha conquista."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-les-pwinces-dechus/"
+ },
+ "um-pouco-de-wab": {
+  "aliases": [
+   "Un peu de Wab",
+   "um pouco de wab"
+  ],
+  "nome": "Um pouco de Wab",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo; repetível, lista só em imagem na fonte",
+  "passos": [
+   "Logel [24,-3]. Repetível.",
+   "Derrotar os monstros da lista da missão (confere no jogo).",
+   "Voltar ao Logel. 10x fecha conquista."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-un-peu-de-wab/"
+ },
+ "a-caca-da-lily": {
+  "aliases": [
+   "La chasse de Lily",
+   "a caca da lily"
+  ],
+  "nome": "A caça da Lily",
+  "nivel": 55,
+  "nivelNota": "faixa estimada, confere no jogo; diária",
+  "passos": [
+   "Lily [24,-2]. Diária.",
+   "Derrotar 15 Wabbits e 15 Tiwabbits.",
+   "Voltar à Lily."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-chasse-de-lily/"
+ },
+ "wogew-o-eremita": {
+  "aliases": [
+   "Wogew l'Hewmite",
+   "wogew o eremita"
+  ],
+  "nome": "Wogew, o Eremita",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo; diária, mascote Wabbit",
+  "passos": [
+   "Wogew [-20,-41], Floresta de Cania. Diária.",
+   "Vencer o Wabbit GM na Ilha dos Wabbits e pegar o Sangue dele.",
+   "Levar ao Assistente de Otomaï [-2,-4].",
+   "Voltar ao Wogew e receber o mascote Wabbit."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-wogew-lhewmite/"
+ },
+ "a-bela-eremita": {
+  "aliases": [
+   "La belle ermite",
+   "a bela eremita"
+  ],
+  "nome": "A bela eremita",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo; última de Lamber botas",
+  "passos": [
+   "Levar 6 Chachas, 1 certificado de Dragoperu Ruiva selvagem e 6 Óleos de Girassol selvagem. Monabella [11,2].",
+   "Falar com Gemfé Labelle [13,-7] e voltar à Monabella.",
+   "Descobrir o esconderijo em [-21,-5] e voltar.",
+   "Entregar certificado + óleos, depois 6 Chachas; título Lambe-botas."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-belle-ermite/"
+ },
+ "cair-sobre-um-bico": {
+  "aliases": [
+   "Tomber sur un bec",
+   "cair sobre um bico"
+  ],
+  "nome": "Cair sobre um bico",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo; ramo traidor",
+  "passos": [
+   "Pré-requisito: Usurpação de identidade (ramo traidor). Vil Smisse [7,-5].",
+   "Shika Ingalsse [5,6], revistar a carroça.",
+   "Vencer o Papai Tofu Obeso (nv.50), pegar o ovo, levar ao Vil Smisse.",
+   "Klako [-17,0] para a poção de Engorda; entregar ovo+poção ao Vil Smisse."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-tomber-sur-un-bec/"
+ },
+ "para-ladino-ladino-e-meio": {
+  "aliases": [
+   "À roublard, roublard et demi",
+   "para ladino ladino e meio"
+  ],
+  "nome": "Para ladino, ladino e meio",
+  "nivel": 70,
+  "nivelNota": "faixa estimada, confere no jogo; ramo traidor",
+  "passos": [
+   "Pré-requisito: Cair sobre um bico. Vil Smisse [7,-5].",
+   "Entregar um Blopisier envenenado (HdV ou padeiro).",
+   "Plano falha; dar 25.000 kamas ao Vil Smisse para assassinos.",
+   "Abre Estraga-festas."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-a-roublard-roublard-et-demi/ — passos de trecho da página (429 na abertura)"
+ },
+ "estraga-festas": {
+  "aliases": [
+   "Trouble-fête",
+   "estraga festas"
+  ],
+  "nome": "Estraga-festas",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo; ramo traidor",
+  "passos": [
+   "Pré-requisito: Para ladino, ladino e meio. Vil Smisse [7,-5].",
+   "Pandala Akwadala [22,-24], convencer Bob Lenald.",
+   "Infiltrar o casamento [4,-6] e enfrentar o Príncipe d'Wa com Bob.",
+   "Voltar ao Vil Smisse."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-trouble-fete/ — passos de trecho da página (429)"
+ },
+ "nas-barbas-do-rei": {
+  "aliases": [
+   "À la barbe du roi",
+   "nas barbas do rei"
+  ],
+  "nome": "Nas barbas do rei",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo; última do ramo traidor",
+  "passos": [
+   "Pré-requisito: Estraga-festas. Levar 200 kamas. Vil Smisse [7,-5].",
+   "Madrestam [13,0], Capitã Hébreuze, embarcar por 200 kamas.",
+   "Atacar o enviado do rei [25,-6] (nv.70) e pegar o documento.",
+   "Mostrar à Capitã [24,-4] e ao Sogro do Príncipe para a relíquia.",
+   "Entregar ao Vil Smisse; título Cabeça Coroada."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-a-la-barbe-du-roi/ — passos de trecho da página (429)"
+ },
+ "comitiva-real": {
+  "aliases": [
+   "Suite Woyale",
+   "comitiva real"
+  ],
+  "nome": "Comitiva real",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo; ramo leal",
+  "passos": [
+   "Pré-requisito: O Príncipe Monsenhor. Levar 25.000 kamas, 1 Tecido Invisível, 3 Fios de Seda. Príncipe d'Wa [-23,-1].",
+   "Recrutar 4 servos: Sbab [-26,36], Mestre do Pandawushu [20,-33], Valete Lelislanda [-28,-50], Valete Deauj [-29,-61].",
+   "Alfaiates de Bonta [-29,-56]: entregar tecido+fios à Paro Cabanne; voltar ao Deauj.",
+   "Voltar ao Príncipe e falar com o Intendente San Lavalss [4,-6]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-suite-woyal/"
+ },
+ "um-casamento-principesco": {
+  "aliases": [
+   "Un mawiage pwincier",
+   "um casamento principesco"
+  ],
+  "nome": "Um casamento principesco",
+  "nivel": 60,
+  "nivelNota": "nível mínimo 60 na fonte Touch; ramo leal",
+  "passos": [
+   "Pré-requisito: Comitiva real, nv.60. Levar 10 Cenowas e 5 Tecidos de Fantasma Hicida. Intendente San Lavalss [4,-6].",
+   "Dar as Cenowas ao Intendente.",
+   "Alfaiates de Bonta [-29,-56]: dar os tecidos à Paro Cabanne.",
+   "Voltar ao Intendente e falar com o Príncipe d'Wa."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-un-mawiage-pwincier/"
+ },
+ "quem-quer-a-pele-do-wabbit": {
+  "aliases": [
+   "Qui veut la peau du Wabbit ?",
+   "quem quer a pele do wabbit"
+  ],
+  "nome": "Quem quer a pele do Wabbit?",
+  "nivel": 70,
+  "nivelNota": "nível mínimo 70 na fonte Touch; ramo leal",
+  "passos": [
+   "Pré-requisito: Um casamento principesco, nv.70. Levar itens listados na fonte (patas/dentes de Wabbit etc.). Príncipe d'Wa [4,-6].",
+   "Combate contra assassino Sram; falar de novo com o Príncipe.",
+   "Uba Tessé [1,16] e Vid Cheber [11,16] para a fórmula; entregar ingredientes e virar Wabbit.",
+   "Castelo [4,-6]: combate contra 3 assassinos Sram.",
+   "Sala do trono: Bob Lenald, depois Intendente Lavalss."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-qui-veut-la-peau-du-wabbit/"
+ },
+ "por-um-fio": {
+  "aliases": [
+   "À un poil près",
+   "por um fio"
+  ],
+  "nome": "Por um fio",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo; última do ramo leal",
+  "passos": [
+   "Pré-requisito: Quem quer a pele do Wabbit?. Intendente San Lavalss [4,-6].",
+   "Encontrar o Sogro d'Wa [24,-6].",
+   "Madrestam [13,0]: combate contra a Dama de preto e pegar a relíquia.",
+   "Voltar ao Intendente; título Cabeça Coroada."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-a-un-poil-pres/ — passos de trecho da página (429)"
+ },
+ "scaeroplano-altissima-velocidade": {
+  "aliases": [
+   "Scaéroplane à très grande vitesse",
+   "scaeroplano em altissima velocidade"
+  ],
+  "nome": "Scaeroplano em Altíssima Velocidade",
+  "nivel": 65,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: acesso a Otomai. Spitte Fayeur [-54,19], Selva Obscura.",
+   "Entregar 1 Asas de Madeira e 1 Capacete.",
+   "Libera o scaeroplano da Árvore Hakam."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-scaeroplane-a-tres-grande-vitesse/"
+ },
+ "guardiao-ponte-da-morte": {
+  "aliases": [
+   "Le Gardien du Pont de la Mort",
+   "o guardiao da ponte da morte"
+  ],
+  "nome": "O Guardião da Ponte da Morte",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: acesso a Otomai. Guardião [-56,0].",
+   "Responder com a verdade: cor favorita, sexo do personagem, atitude 'Cruzar os braços'.",
+   "Matemática: (pods máx − pods usados + 500) / 10, arredondar para baixo e responder a faixa.",
+   "Errar inicia luta quase mortal. Acertar libera a Turfeira Sem Fundo."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-gardien-du-pont-de-la-mort/"
+ },
+ "vinganca-do-kito": {
+  "aliases": [
+   "La vengeance du Kito",
+   "a vinganca do kito"
+  ],
+  "nome": "A Vingança do Kito",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: acesso a Otomai. Kito [-49,14].",
+   "Derrotar Barbroussa, Flib e Sparo na Arca de Otomai [-55,-4] (precisa da Ponte da Morte).",
+   "Flib no corpo a corpo faz passar o turno. Termina ao matar o terceiro; libera scaeroplano do Kito."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-vengeance-du-kito/"
+ },
+ "filho-escondido": {
+  "aliases": [
+   "Le fils caché",
+   "o filho escondido"
+  ],
+  "nome": "O Filho Escondido",
+  "nivel": 90,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: acesso a Otomai. Doutor Nauh [-55,4].",
+   "Atravessar mini-calabouço de 4 salas.",
+   "Falar com Jean Nauh no fim.",
+   "Voltar ao Doutor Nauh."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-fils-cache/"
+ },
+ "vinganca-de-peggy": {
+  "aliases": [
+   "La vengeance de Peggy la Porkass",
+   "a vinganca de peggy"
+  ],
+  "nome": "A Vingança de Peggy, a Porkass",
+  "nivel": 100,
+  "nivelNota": "faixa estimada, confere no jogo (ajuda se <2000 vitalidade)",
+  "passos": [
+   "Pré-requisitos: acesso a Otomai e Ponte da Morte. Peggy [-57,4].",
+   "Derrotar o Cavaleiro Preto e Rosa (bate forte).",
+   "Termina ao vencer; libera scaeroplano da Peggy. Pegar junto O Cavaleiro Preto e Rosa."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-vengeance-de-peggy-la-porkass/"
+ },
+ "cavaleiro-preto-e-rosa": {
+  "aliases": [
+   "Le chevalier Noir et Rose",
+   "o cavaleiro preto e rosa"
+  ],
+  "nome": "O Cavaleiro Preto e Rosa",
+  "nivel": 100,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisitos: acesso a Otomai e Ponte da Morte. Cavaleiro [-58,-5].",
+   "Derrotar o Cavaleiro.",
+   "Termina ao fim da luta; valida junto A Vingança de Peggy."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-chavalier-noir-et-rose/"
+ },
+ "indigesto-entre-indigenas": {
+  "aliases": [
+   "Un indigeste chez les indigènes",
+   "um indigesto entre os indigenas",
+   "dokoko"
+  ],
+  "nome": "Um Indigesto entre os Indígenas",
+  "nivel": 60,
+  "nivelNota": "NÃO verificado no Touch (nível/passos de fonte PC) — confere no jogo",
+  "passos": [
+   "⚠️ Não verificado no Touch — confere no jogo.",
+   "Pré-requisito: Cheiro de Férias. Gropançon Crassoé [33,12] (fonte PC).",
+   "Organizador Kanniboul [29,9]; fazer Aldeia Kanniboul, falar com Kanniboul Ebil e oferecer a Folha de Velho Grokoko.",
+   "Vovó Vodu [31,9] para encerrar."
+  ],
+  "nota": "NÃO verificado no Touch: fonte PC dofuserie.com; cadeia Dokoko confirmada só pelo item em dofustouch.fandom.com/wiki/Dokoko"
+ },
+ "combate-dos-chefes": {
+  "aliases": [
+   "Le combat des chefs",
+   "o combate dos chefes"
+  ],
+  "nome": "O Combate dos Chefes",
+  "nivel": 60,
+  "nivelNota": "NÃO verificado no Touch — confere no jogo",
+  "passos": [
+   "⚠️ Não verificado no Touch — confere no jogo.",
+   "Fred Hex [32,12] (fonte PC).",
+   "Derrotar Kanniboul Himik [29,10] e pegar a encomenda.",
+   "Kanniboul Gour [30,9]: trazer 8 Bananagrumas e 4 Ovos de Dodoune."
+  ],
+  "nota": "NÃO verificado no Touch (nem existência): fonte PC dofuserie.com"
+ },
+ "abaixo-as-mascaras": {
+  "aliases": [
+   "Bas les masques",
+   "abaixo as mascaras"
+  ],
+  "nome": "Abaixo as Máscaras",
+  "nivel": 60,
+  "nivelNota": "NÃO verificado no Touch — confere no jogo",
+  "passos": [
+   "⚠️ Não verificado no Touch — confere no jogo.",
+   "Kara Hibe [35,5] (fonte PC).",
+   "Coletar 20 máscaras de Kannibouls e entregar."
+  ],
+  "nota": "NÃO verificado no Touch (nem existência): fonte PC dofuserie.com"
+ },
+ "esqueletos-e-amuletos": {
+  "aliases": [
+   "Squelettes et amulette",
+   "esqueletos e amuletos",
+   "dokoko"
+  ],
+  "nome": "Esqueletos e Amuletos",
+  "nivel": 90,
+  "nivelNota": "NÃO verificado no Touch — confere no jogo",
+  "passos": [
+   "⚠️ Não verificado no Touch — confere no jogo.",
+   "Pré-requisito: Um Indigesto entre os Indígenas. Vovó Vodu [31,9] (fonte PC).",
+   "Calabouço Navio do Tchuke; exigir o amuleto ao Tchuke.",
+   "Interrogar a tripulação, derrotar o Degolador, voltar à Vovó Vodu."
+  ],
+  "nota": "NÃO verificado no Touch: fonte PC; Dokoko confirmado só pelo item no fandom Touch"
+ },
+ "aperto-de-maos": {
+  "aliases": [
+   "Serrons-nous la main",
+   "aperto de maos"
+  ],
+  "nome": "Aperto de Mãos",
+  "nivel": 90,
+  "nivelNota": "NÃO verificado no Touch — confere no jogo",
+  "passos": [
+   "⚠️ Não verificado no Touch — confere no jogo.",
+   "Começa com o Tchuke ao fim do calabouço dele (fonte PC).",
+   "Derrotar o Aventureiro Amaldiçoado (~[30,5], fonte PC).",
+   "Voltar ao Tchuke."
+  ],
+  "nota": "NÃO verificado no Touch (nem existência): fonte PC dofuserie.com"
+ },
+ "encontro-com-a-lua": {
+  "aliases": [
+   "Rendez-vous avec la lune",
+   "encontro com a lua",
+   "dokoko"
+  ],
+  "nome": "Encontro com a Lua",
+  "nivel": 100,
+  "nivelNota": "NÃO verificado no Touch — confere no jogo (calabouço Moon nv.100 no Papycha Touch)",
+  "passos": [
+   "⚠️ Não verificado no Touch — confere no jogo.",
+   "Pré-requisito: Esqueletos e Amuletos. Vovó Vodu [31,9] (fonte PC).",
+   "5 Adubos de Moon; enterrar o broto no totem [31,7] para a Raiz Lunar.",
+   "Calabouço Árvore de Moon (Máscara Kanniboul + carapaças, guia Touch); oferecer a raiz ao Moon pelo Dokoko."
+  ],
+  "nota": "NÃO verificado no Touch: fonte PC; confirmado no Touch só Dokoko/Koko Boy e exigências do calabouço Moon (papycha.fr/donjon-de-moon/)"
+ },
+ "a-terra-banquisa": {
+  "aliases": [
+   "La terre banquise",
+   "a terra banquisa"
+  ],
+  "nome": "A Terra Banquisa",
+  "nivel": 100,
+  "nivelNota": "nível mínimo 100 na ficha Papycha (Touch)",
+  "passos": [
+   "Pré-requisito: nível 100.",
+   "Capitão Ardier [-34,-16], Baía de Cania.",
+   "Embarcar para Frigost e seguir a chegada.",
+   "Segue com A Prefeita de Gelo."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-terre-banquise/"
+ },
+ "a-prefeita-de-gelo": {
+  "aliases": [
+   "La maire de glace",
+   "a prefeita de gelo"
+  ],
+  "nome": "A Prefeita de Gelo",
+  "nivel": 100,
+  "nivelNota": "faixa estimada, confere no jogo (cadeia nv.100)",
+  "passos": [
+   "Pré-requisito: A Terra Banquisa.",
+   "Mousse Haka [-81,-37], porto de Frigost.",
+   "Prefeitura [-77,-42], 1º andar, Prefeita Cantile.",
+   "Abrem Bem-vindo a Frigost e Contato Total."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-maire-de-glace/"
+ },
+ "contato-total": {
+  "aliases": [
+   "Full contact",
+   "contato total"
+  ],
+  "nome": "Contato Total",
+  "nivel": 100,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: A Prefeita de Gelo. Cantile [-77,-42].",
+   "Visitar moradores em qualquer ordem (taverna, milícia, farol [-85,-36], biblioteca [-79,-42] etc.).",
+   "Voltar à Cantile."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-full-contact/"
+ },
+ "bem-vindo-a-frigost": {
+  "aliases": [
+   "Bienvenue à Frigost",
+   "bem vindo a frigost"
+  ],
+  "nome": "Bem-vindo a Frigost",
+  "nivel": 100,
+  "nivelNota": "nível mínimo 100 na ficha Papycha (Touch)",
+  "passos": [
+   "Cantile [-77,-42].",
+   "Terminar 4 submissões: A Prefeita de Gelo, Contato Total, Os Monólogos da Vacina, As Espigas da Emi.",
+   "Voltar à Cantile."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-bienvenue-a-frigost/"
+ },
+ "os-monologos-da-vacina": {
+  "aliases": [
+   "Les monologues du vaccin",
+   "os monologos da vacina"
+  ],
+  "nome": "Os Monólogos da Vacina",
+  "nivel": 90,
+  "nivelNota": "nível mínimo 90 na ficha Papycha (Touch)",
+  "passos": [
+   "Albert Paisse [-80,-45].",
+   "Coletar 6 amostras de sangue de Boufmouth e entregar.",
+   "Capitão Gneux [-85,-36] e Eric Azaraille [-81,-44]; encontro na taverna [-77,-38].",
+   "Artemísia ao Capitão; água isotônica a Albert.",
+   "Porão: 4 nas lajes vermelhas + 1 na laranja contra a fera (+6000 PV, grupo); amostra a Albert."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-les-monologues-du-vaccin/"
+ },
+ "as-espigas-da-emi": {
+  "aliases": [
+   "Épis d'Emi",
+   "as espigas da emi"
+  ],
+  "nome": "As Espigas da Emi",
+  "nivel": 100,
+  "nivelNota": "nível mínimo 100 na ficha Papycha (Touch)",
+  "passos": [
+   "Albert Paisse [-80,-45].",
+   "Entregar vacina em ordem: Ken Tucky [-80,-46], Ernest Layes [-77,-45], Docker Enrubé [-77,-38], Barin Enrubé [-84,-42].",
+   "Circé Réal [-71,-43], Bambelle [-64,-51], Jarvi Jukkas [-60,-59].",
+   "Voltar a Albert."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-epis-demi/"
+ },
+ "os-lacaios-do-mestre": {
+  "aliases": [
+   "Les sbires du maître",
+   "os lacaios do mestre"
+  ],
+  "nome": "Os Lacaios do Mestre",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo (calabouços 40-70)",
+  "passos": [
+   "Pré-requisito: O Mestre das Chaves.",
+   "Scarafeuilles [1,26], reportar a Pat Akess [0,-16] (chave do próximo).",
+   "Repetir: Ferreiros [13,21], Bworks [-5,10], Larvas [-2,-5], Kwakwa [-4,-7].",
+   "Craqueleurs [-3,-7]; Pat Akess e Chris de Naire [-29,-47]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-les-sbires-du-maitre/"
+ },
+ "um-juiz-histerico": {
+  "aliases": [
+   "Un juge hystérique",
+   "um juiz histerico"
+  ],
+  "nome": "Um Juiz Histérico",
+  "nivel": 90,
+  "nivelNota": "faixa estimada, confere no jogo (Ratos finais acima de 100)",
+  "passos": [
+   "Pré-requisito: Os Lacaios do Mestre. Chris de Naire [-29,-47].",
+   "Abraknydes [-9,14], reportar a Chris.",
+   "Dragão Porco [-1,33], Koulosse [-17,8], Canídeos [-24,1].",
+   "Ratos de Bonta [-34,-59] e de Brâkmar [-23,31].",
+   "Kal Vissi [-19,30] para fechar."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-un-juge-hysterique/"
+ },
+ "voce-tem-o-blop-coco": {
+  "aliases": [
+   "T'as le blop coco",
+   "voce tem o blop coco"
+  ],
+  "nome": "Você Tem o Blop Coco",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Primeira Edição de Calabouços.",
+   "Alain Deix [2,-1] entrega chave dos Blops.",
+   "Blop Coco Real via Bibiblop [-25,-17].",
+   "Reportar a Alain."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-avances/"
+ },
+ "blop-indigo-vai-vai": {
+  "aliases": [
+   "Blop indigo, go, go",
+   "blop indigo vai vai"
+  ],
+  "nome": "Blop Índigo, Vai, Vai",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Você Tem o Blop Coco. Alain Deix [2,-1].",
+   "Blop Índigo Real via Bibiblop [-25,-17].",
+   "Reportar a Alain."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-avances/"
+ },
+ "o-blop-griotte-entre-as-refeicoes": {
+  "aliases": [
+   "Le blop griotte entre les repas",
+   "o blop griotte entre as refeicoes"
+  ],
+  "nome": "O Blop Griotte Entre as Refeições",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Blop Índigo, Vai, Vai. Alain Deix [2,-1].",
+   "Blop Griotte Real via Bibiblop [-25,-17].",
+   "Reportar a Alain."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-avances/"
+ },
+ "blop-de-reinette-sem-blop-de-api": {
+  "aliases": [
+   "Blop de reinette sans blop d'api",
+   "blop de reinette sem blop de api"
+  ],
+  "nome": "Blop de Reinette Sem Blop de Api",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: O Blop Griotte Entre as Refeições. Alain Deix [2,-1].",
+   "Blop Reinette Real via Bibiblop [-25,-17].",
+   "Reportar a Alain."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-avances/"
+ },
+ "um-kanniboul-versado": {
+  "aliases": [
+   "Un Kanniboul versé",
+   "um kanniboul versado"
+  ],
+  "nome": "Um Kanniboul Versado",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Blop de Reinette. Alain Deix [2,-1] entrega chave Kanniboul.",
+   "Calabouço Kanniboul [34,4] (2 Nozes de Kokoko para chegar).",
+   "Reportar a Alain."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-avances/"
+ },
+ "o-wa-pitia": {
+  "aliases": [
+   "Le Wa Pythie",
+   "o wa pitia"
+  ],
+  "nome": "O Wa Pítia",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Um Kanniboul Versado. Alain Deix [2,-1].",
+   "Castelo do Wa Wabbit [24,-13].",
+   "Reportar a Alain; manda a Thelma Geur [-16,2]."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-avances/"
+ },
+ "geleia-bem-pega": {
+  "aliases": [
+   "Gelée bien eue",
+   "geleia bem pega"
+  ],
+  "nome": "Geleia Bem Pega",
+  "nivel": 70,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Calabouços Avançados. Thelma Geur [-16,2].",
+   "Dimensão Gelaxiana via Angel Lax [8,31].",
+   "Reportar a Thelma."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-trois-point-cinq/"
+ },
+ "querido-me-de-medo": {
+  "aliases": [
+   "Chéri fais-moi peur",
+   "querido me de medo"
+  ],
+  "nome": "Querido, Me Dê Medo",
+  "nivel": 70,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Geleia Bem Pega. Thelma Geur [-16,2].",
+   "Arca de Otomai via Capitão Flams [-55,-4].",
+   "Reportar a Thelma."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-trois-point-cinq/"
+ },
+ "historia-de-cachorros": {
+  "aliases": [
+   "Histoire de chiens",
+   "historia de cachorros"
+  ],
+  "nome": "História de Cachorros",
+  "nivel": 70,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Querido, Me Dê Medo. Thelma Geur [-16,2].",
+   "Laboratório de Brumen Tinctorias via Tassa [-27,17].",
+   "Reportar a Thelma."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-trois-point-cinq/"
+ },
+ "a-bigorna-dos-dias": {
+  "aliases": [
+   "L'Enclume des Jours",
+   "a bigorna dos dias"
+  ],
+  "nome": "A Bigorna dos Dias",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: História de Cachorros. Thelma Geur [-16,2].",
+   "Barragem Cabeça-Dura via Ninzralon [-26,-22].",
+   "Reportar a Thelma."
+  ],
+  "nota": "fonte: https://papycha.fr/succes-donjons-trois-point-cinq/"
+ },
+ "a-comunidade-da-floresta": {
+  "aliases": [
+   "La communauté de la forêt",
+   "a comunidade da floresta"
+  ],
+  "nome": "A Comunidade da Floresta",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo (monstros zona 72-80 enciclopédia Touch)",
+  "passos": [
+   "Victoire Cerfeuil [-19,-40], Floresta de Cania.",
+   "Submissões com NPCs da zona (Nila Die [-19,-41], Teffie Beck [-19,-39] etc.).",
+   "Terminar 3 submissões e voltar a Victoire."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-communaute-de-la-foret/"
+ },
+ "os-bandidos-da-floresta-de-cania": {
+  "aliases": [
+   "Les bandits de la forêt de Cania",
+   "os bandidos da floresta de cania"
+  ],
+  "nome": "Os Bandidos da Floresta de Cania",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Leslie Norcie [-19,-40].",
+   "Esconderijo [-14,-41], bolsa, Aricie Cerfeuil; contar a Victoire.",
+   "Escada [-14,-38], esconder nos barris e ouvir.",
+   "10 glândulas de gligli a Leslie; perfume nos pontos; reportar."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-les-bandits-de-la-foret-de-cania/"
+ },
+ "melhores-inimigos": {
+  "aliases": [
+   "Meilleurs ennemis",
+   "melhores inimigos"
+  ],
+  "nome": "Melhores Inimigos",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Pré-requisito: Os Bandidos da Floresta de Cania. Victoire [-19,-40].",
+   "Esconderijo [-14,-41], pedra [-14,-40] e plantas [-16,-39] com Aricie.",
+   "Escada [-21,-42], enfrentar Nick Dantru, Leslie Norcie.",
+   "Fechar com Victoire."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-meilleurs-ennemis/"
+ },
+ "licenca-de-caca": {
+  "aliases": [
+   "Permis de chasse",
+   "licenca de caca"
+  ],
+  "nome": "Licença de Caça",
+  "nivel": 80,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "passos": [
+   "Nila Die [-19,-41].",
+   "Armadilhas [-20,-40], [-17,-41], [-15,-39].",
+   "Gretel [-16,-42], escada [-14,-38], bilhete e luta com bandido.",
+   "Gretel e Feira do Trool [-9,-41]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-permis-de-chasse/"
+ },
+ "bem-vindo-a-feira-do-trool": {
+  "aliases": [
+   "Bienvenue à la foire du Trool",
+   "bem vindo a feira do trool"
+  ],
+  "nome": "Bem-vindo à Feira do Trool",
+  "nivel": 60,
+  "nivelNota": "faixa estimada, confere no jogo (chefe Beurky nv.60)",
+  "passos": [
+   "Bilheteiro [-11,-36], cartão de carimbos.",
+   "Carimbar Julietta Raut [-9,-41] e loja [-9,-40].",
+   "Ringue [-11,-40]: vencer Beurky (turno 3 perde 500% resistência).",
+   "Aceitar trabalhar para o Capitão Amakna."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-bienvenue-a-la-foire-du-trool/"
  }
 }
