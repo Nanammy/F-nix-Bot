@@ -23,6 +23,7 @@ const ehSpamDecrypt = (args) => args.some((a) => typeof a === 'string' &&
 console.log = (...args) => { if (!ehSpamDecrypt(args)) _log(...args); };
 console.error = (...args) => { if (!ehSpamDecrypt(args)) _err(...args); };
 const { escolherMetodo, pedirCodigoPareamento } = require('./src/login');
+const { iniciarAvisoAlmanax } = require('./src/aviso-almanax');
 
 // Método escolhido na primeira vez (vale pras reconexões, sem perguntar de novo).
 // O número fica só na memória: não é salvo em arquivo nenhum.
@@ -86,7 +87,7 @@ async function iniciar() {
       console.log('\n📱 Escaneia este QR com o WhatsApp do NÚMERO SEPARADO do bot:\n');
       qrcode.generate(qr, { small: true });
     }
-    if (connection === 'open') console.log('✅ Fênix Bot conectado! Digita /menu num grupo pra testar.');
+    if (connection === 'open') { console.log('✅ Fênix Bot conectado! Digita /menu num grupo pra testar.'); iniciarAvisoAlmanax(sock); }
     if (connection === 'close') {
       const codigo = lastDisconnect && lastDisconnect.error && lastDisconnect.error.output
         ? lastDisconnect.error.output.statusCode : 0;

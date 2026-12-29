@@ -4,6 +4,7 @@ const calaboucos = require('../data/calaboucos.json');
 const missoes = require('../data/missoes.json');
 const rotas = require('../data/rotas.json');
 const { almanax } = require('./almanax');
+const { definirAviso, avisoLigado } = require('./aviso-almanax');
 const { tratarMidia } = require('./midia');
 const { tratarJogos } = require('./jogos');
 const { tratarDesafios } = require('./desafios');
@@ -71,6 +72,9 @@ const SUBMENUS = {
 🌷 *TODO DIA*
 */almanax*
 _/almanax amanha_
+
+*/avisoalmanax*
+_/avisoalmanax on_
 
 */evento*
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
@@ -364,6 +368,12 @@ async function responder(texto) {
     case 'menujogos': return SUBMENUS.menujogos;
     case 'ajuda': case 'help': return AJUDA;
     case 'almanax': return fmtAlmanax(norm(resto).startsWith('amanha'));
+    case 'avisoalmanax': {
+      const arg = norm(resto).trim();
+      if (arg === 'on') { definirAviso(ctx.chatId, true); return '📅 Aviso do Almanax ligado aqui! Todo dia às 19h (virada do Almanax) eu mando a oferenda e o bônus neste grupo.'; }
+      if (arg === 'off') { definirAviso(ctx.chatId, false); return '📅 Aviso do Almanax desligado aqui.'; }
+      return `📅 Aviso do Almanax aqui: *${avisoLigado(ctx.chatId) ? 'ligado' : 'desligado'}*.\nUsa */avisoalmanax on* ou */avisoalmanax off*.`;
+    }
     case 'evento': case 'eventos': return EVENTOS;
     case 'profissoes': return `🛠️ *Profissões*\n${lista(profissoes)}\n\nDetalhe: /profissao <nome>`;
     case 'profissao': {
