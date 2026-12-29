@@ -128,7 +128,10 @@ const MSG_BONUS = `\n🎁 Bônus diário: *+${BONUS_DIARIO} kamenis 🪙* por at
 // ---------- fichas: parse, lista ----------
 // nome_classe_lvl -> {nome, classe, nivel} ou {erro}
 function parseFicha(token, uso) {
-  const partes = (token || '').split('_').filter(Boolean);
+  let partes = (token || '').split('_').filter(Boolean);
+  let sexo = 'm';
+  const ultimo = norm(partes[partes.length - 1] || '');
+  if (ultimo === 'f' || ultimo === 'm') { sexo = ultimo; partes = partes.slice(0, -1); }
   if (partes.length < 3) return { erro: uso };
   const nivelTxt = partes[partes.length - 1];
   const classeTxt = partes[partes.length - 2];
@@ -138,7 +141,7 @@ function parseFicha(token, uso) {
   if (nivel < 1 || nivel > 200) return { erro: `⚠️ Nível tem que ser de *1 a 200* (tu colocou ${nivel}).\n` + uso };
   const classe = classeValida(classeTxt);
   if (!classe) return { erro: `⚠️ Não conheço a classe "*${classeTxt}*". Classes válidas:\n${LISTA_CLASSES}\n` + uso };
-  return { nome, classe, nivel };
+  return { nome, classe, nivel, sexo };
 }
 const fmtNum = (n) => Math.round(n).toLocaleString('pt-BR');
 // "50000" | "50k" (mil) | "50kk"/"1.5kk"/"1,5kk" (milhão) | "2.314.041"
@@ -166,11 +169,11 @@ function totalKamas(p) {
   const informados = p.personagens.filter((f) => f.kamas != null);
   return informados.length ? informados.reduce((a, f) => a + f.kamas, 0) : null;
 }
-const USO_REGISTRAR = 'Uso: */registrar nome_classe_lvl* — ex.: */registrar Hikary-Chan_osamodas_185*\n' +
+const USO_REGISTRAR = 'Uso: */registrar nome_classe_lvl_sexo* — ex.: */registrar Hikary-Chan_osamodas_185_f* (f = feminino, m = masculino)\n' +
   'Nome pode ter hífen; classe e nível (1 a 200) separados por underline (_). ' +
   `Cada pessoa pode ter até *${MAX_FICHAS} fichas* de personagens.`;
 const SEM_PERFIL = (ctx) => `👤 Tu ainda não tem perfil, *${nomeDe(ctx)}*!\n` +
-  'Registra assim: */registrar nome_classe_lvl* — ex.: */registrar Hikary-Chan_osamodas_185*\n' +
+  'Registra assim: */registrar nome_classe_lvl_sexo* — ex.: */registrar Hikary-Chan_osamodas_185_f*\n' +
   `Dá pra ter até *${MAX_FICHAS} personagens*. Depois o */perfil* mostra tudo.`;
 
 // ---------- /registrar nome_classe_lvl (cria ficha nova) ----------
@@ -186,7 +189,7 @@ function registrar(resto, ctx) {
       'com */atualizar perfil <número> <novo_nível>* (ou */atualizar perfil nome_classe_lvl* pra principal).';
   }
   const agora = new Date().toISOString();
-  p.personagens.push({ nome: ficha.nome, classe: ficha.classe, nivel: ficha.nivel, kamas: null, set: null,
+  p.personagens.push({ nome: ficha.nome, classe: ficha.classe, nivel: ficha.nivel, sexo: ficha.sexo, kamas: null, set: null,
     registradoEm: agora, atualizadoEm: agora });
   const numero = p.personagens.length;
   if (numero === 1) p.principal = 0;
@@ -284,10 +287,10 @@ function fichaFoto(p) {
 }
 function fotoClasse(ficha) {
   if (!ficha) return null;
-  const base = slugClasse(ficha.classe);
+  const base = slugClasse(ficha.classe) + (ficha.sexo === 'f' ? '-f' : '');
   const candidatos = ficha.nivel >= 200
-    ? [base + '-angelical.jpg', base + '.jpg']
-    : [base + '.jpg'];
+    ? [base + '-angelical.jpg', base + '.jpg', slugClasse(ficha.classe) + '-angelical.jpg', slugClasse(ficha.classe) + '.jpg']
+    : [base + '.jpg', slugClasse(ficha.classe) + '.jpg'];
   for (const nome of candidatos) {
     const caminho = path.join(CLASSES_DIR, nome);
     if (fs.existsSync(caminho)) return caminho;
@@ -445,7 +448,7 @@ function atualizar(resto, ctx) {
     } else {
       const nova = parseFicha(tokens[1], USO_ATUALIZAR);
       if (nova.erro) return nova.erro;
-      ficha.nome = nova.nome; ficha.classe = nova.classe; ficha.nivel = nova.nivel;
+      ficha.nome = nova.nome; ficha.classe = nova.classe; ficha.nivel = nova.nivel; ficha.sexo = nova.sexo;
     }
     ficha.atualizadoEm = new Date().toISOString();
     p.atualizadoEm = ficha.atualizadoEm;
@@ -456,7 +459,7 @@ function atualizar(resto, ctx) {
   const nova = parseFicha(tokens[0], USO_ATUALIZAR);
   if (nova.erro) return nova.erro;
   const ficha = fichaPrincipal(p);
-  ficha.nome = nova.nome; ficha.classe = nova.classe; ficha.nivel = nova.nivel;
+  ficha.nome = nova.nome; ficha.classe = nova.classe; ficha.nivel = nova.nivel; ficha.sexo = nova.sexo;
   ficha.atualizadoEm = new Date().toISOString();
   p.atualizadoEm = ficha.atualizadoEm;
   return iniciarAtualizacao(ctx, perfis, p, '',

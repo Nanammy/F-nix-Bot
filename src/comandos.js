@@ -77,7 +77,7 @@ _/almanax amanha_
   menuperfil: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *PERFIL*
 */registrar*
-_/registrar Hikary-Chan_osamodas_185_
+_/registrar Hikary-Chan_osamodas_185_f_
 
 */personagens*
 _/principal 1_
