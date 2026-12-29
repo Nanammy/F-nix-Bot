@@ -28,7 +28,7 @@
 const fs = require('fs');
 const path = require('path');
 const { pontuar, saldoDe, nomeDe, rankingDe } = require('./jogos');
-const { saldoAlmaHero } = require('./almahero');
+const { saldoAlmaHero, creditarAlmaHero } = require('./almahero');
 const { desafioDoDia } = require('./desafios');
 const { dataParis } = require('./almanax');
 const { ehLiderSupremo, ehLider } = require('./cargos');
@@ -192,6 +192,7 @@ function registrar(resto, ctx) {
   if (numero === 1) p.principal = 0;
   p.atualizadoEm = agora;
   const creditou = creditarBonusDiario(ctx, p);
+  const premio = premio200(ctx, p.personagens[p.personagens.length - 1]);
   salvarPerfis(perfis);
   let r = numero === 1
     ? `✅ Registrado, *${ficha.nome}*! *${ficha.classe} nível ${ficha.nivel}* — bem-vindo(a) ao grupo! 🎉\n` +
@@ -199,7 +200,7 @@ function registrar(resto, ctx) {
     : `✅ Ficha ${numero}/${MAX_FICHAS} criada: *${ficha.nome}* — *${ficha.classe} nível ${ficha.nivel}*.\n` +
       `Principal continua sendo ⭐ *${fichaPrincipal(p).nome}* (troca com */principal ${numero}*).`;
   if (creditou) r += MSG_BONUS + ` (saldo: ${saldoDe(ctx)} kamenis 🪙)`;
-  r += '\nVê tudo com */perfil* ou */personagens*.';
+  r += premio + '\nVê tudo com */perfil* ou */personagens*.';
   return r;
 }
 
@@ -273,6 +274,33 @@ function executarApagar(ctx, perfis, p, indice) {
 
 // ---------- /perfil e !perfil (só consulta) ----------
 const FOTOS_DIR = process.env.FENIX_FOTOS || path.join(__dirname, '..', 'data', 'fotos-perfil');
+const CLASSES_DIR = process.env.FENIX_CLASSES || path.join(__dirname, '..', 'assets', 'classes');
+const slugClasse = (c) => norm(c).replace(/\s+/g, '-');
+// Ficha que manda na foto: maior nível; empate = primeira registrada.
+function fichaFoto(p) {
+  let melhor = null;
+  for (const f of p.personagens) if (!melhor || f.nivel > melhor.nivel) melhor = f;
+  return melhor;
+}
+function fotoClasse(ficha) {
+  if (!ficha) return null;
+  const base = slugClasse(ficha.classe);
+  const candidatos = ficha.nivel >= 200
+    ? [base + '-angelical.jpg', base + '.jpg']
+    : [base + '.jpg'];
+  for (const nome of candidatos) {
+    const caminho = path.join(CLASSES_DIR, nome);
+    if (fs.existsSync(caminho)) return caminho;
+  }
+  return null;
+}
+// Nível 200: foto angelical + 100 AlmaHero (uma vez por ficha).
+function premio200(ctx, ficha) {
+  if (!ficha || ficha.nivel < 200 || ficha.premio200) return '';
+  ficha.premio200 = true;
+  const saldo = creditarAlmaHero(ctx, 100, ficha.nome);
+  return `\n👼 *${ficha.nome}* chegou ao nível 200! Ganhou a foto angelical da classe e *+100 AlmaHero* 🤝 (saldo: ${saldo}).`;
+}
 function caminhoFoto(ctx) {
   const id = String(ctx.userId || '').replace(/[^0-9]/g, '');
   return id ? path.join(FOTOS_DIR, id + '.jpg') : null;
@@ -324,7 +352,8 @@ async function perfil(ctx) {
   if (p.bonusDia !== hoje) {
     r += `\n🎁 Usa */atualizar perfil* pra pegar teus +${BONUS_DIARIO} kamenis 🪙 de hoje!`;
   }
-  const foto = caminhoFoto(ctx);
+  const pessoal = caminhoFoto(ctx);
+  const foto = (pessoal && fs.existsSync(pessoal)) ? pessoal : fotoClasse(fichaFoto(p));
   if (ctx.enviar && foto && fs.existsSync(foto)) {
     await ctx.enviar({ image: fs.readFileSync(foto), caption: r });
     return null;
@@ -382,6 +411,7 @@ function iniciarAtualizacao(ctx, perfis, p, prefixo, mudancas, etapaInicial) {
 function finalizarAtualizacao(ctx, perfis, p, pendente, prefixo) {
   pendentes.delete(chavePendente(ctx));
   const creditou = creditarBonusDiario(ctx, p);
+  const premio = premio200(ctx, p.personagens[p.personagens.length - 1]);
   salvarPerfis(perfis);
   let r = (prefixo ? prefixo + '\n' : '') + '✅ *Atualização concluída!*';
   if (pendente.mudancas.length) r += '\n' + pendente.mudancas.map((m) => '• ' + m).join('\n');
@@ -420,7 +450,7 @@ function atualizar(resto, ctx) {
     ficha.atualizadoEm = new Date().toISOString();
     p.atualizadoEm = ficha.atualizadoEm;
     return iniciarAtualizacao(ctx, perfis, p, '',
-      [`⬆️ *${ficha.nome}*: nível ${antes} → ${ficha.nivel}`], 'set');
+      [`⬆️ *${ficha.nome}*: nível ${antes} → ${ficha.nivel}` + premio200(ctx, ficha)], 'set');
   }
   // /atualizar perfil nome_classe_lvl -> ficha principal
   const nova = parseFicha(tokens[0], USO_ATUALIZAR);
@@ -430,7 +460,7 @@ function atualizar(resto, ctx) {
   ficha.atualizadoEm = new Date().toISOString();
   p.atualizadoEm = ficha.atualizadoEm;
   return iniciarAtualizacao(ctx, perfis, p, '',
-    [`⭐ Principal atualizado: *${ficha.nome}* — ${ficha.classe} nível ${ficha.nivel}`], 'set');
+    [`⭐ Principal atualizado: *${ficha.nome}* — ${ficha.classe} nível ${ficha.nivel}` + premio200(ctx, ficha)], 'set');
 }
 
 // Atalhos diretos: /kamas <número> <quantidade> | /kamas <quantidade>
@@ -584,7 +614,7 @@ function responderPendente(texto, ctx) {
     if (nivel < 1 || nivel > 200) return `⚠️ Nível tem que ser de *1 a 200*. Tenta de novo ou *pular*.`;
     const antes = ficha.nivel;
     ficha.nivel = nivel;
-    pendente.mudancas.push(`⬆️ *${ficha.nome}*: nível ${antes} → ${nivel}`);
+    pendente.mudancas.push(`⬆️ *${ficha.nome}*: nível ${antes} → ${nivel}` + premio200(ctx, ficha));
   } else if (base === 'set') {
     const nome = restoTokens.join(' ').trim();
     if (!nome) return null;

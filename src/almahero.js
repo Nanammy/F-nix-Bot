@@ -206,4 +206,14 @@ function saldoAlmaHero(ctx) {
     posicao: pos >= 0 ? pos + 1 : null, total: rank.length };
 }
 
-module.exports = { tratarAlmaHero, pendentesAjuda, decidirAjuda, saldoAlmaHero };
+function creditarAlmaHero(ctx, pontos, nome) {
+  const estado = lerEstado();
+  const saldos = saldoChat(estado, ctx.chatId);
+  const atual = saldos[ctx.userId] || { nome: nome || nomeDe(ctx), pontos: 0, ajudas: 0 };
+  atual.pontos += pontos;
+  if (nome) atual.nome = nome;
+  saldos[ctx.userId] = atual;
+  salvarEstado(estado);
+  return atual.pontos;
+}
+module.exports = { tratarAlmaHero, pendentesAjuda, decidirAjuda, saldoAlmaHero, creditarAlmaHero };
