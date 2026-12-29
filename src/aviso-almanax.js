@@ -1,12 +1,13 @@
 'use strict';
-// Aviso diário do Almanax nos grupos que ligarem com /avisoalmanax on.
-// Checa a cada minuto; quando vira o dia em Paris (19h em Rondônia no
-// inverno), manda a oferenda e o bônus do novo dia uma vez por grupo.
+// Aviso do Almanax nos grupos que ligarem com /avisoalmanax on.
+// Horários (Rondônia): 9h, 13h e 19h — o das 19h é a virada do dia.
+// Checa a cada 30s e manda uma vez por horário por dia.
 const fs = require('fs');
 const path = require('path');
-const { almanax, dataParis } = require('./almanax');
+const { almanax } = require('./almanax');
 
 const GRUPOS_PATH = process.env.FENIX_CONFIG_GRUPOS || path.join(__dirname, '..', 'data', 'config-grupos.json');
+const HORARIOS = [9, 13, 19]; // horas em America/Boa_Vista
 
 function lerGrupos() {
   try { return JSON.parse(fs.readFileSync(GRUPOS_PATH, 'utf8')); } catch { return {}; }
@@ -25,30 +26,44 @@ function avisoLigado(chatId) {
   return !!(g && g.avisoAlmanax);
 }
 
-let ultimoDiaAvisado = null;
+// Data/hora atuais em Rondônia.
+function agoraBoaVista() {
+  const partes = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Boa_Vista', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hour12: false,
+  }).formatToParts(new Date());
+  const v = {};
+  for (const p of partes) v[p.type] = p.value;
+  return { data: `${v.year}-${v.month}-${v.day}`, hora: parseInt(v.hour, 10) % 24, minuto: parseInt(v.minute, 10) };
+}
+
+const enviados = new Set(); // "data-hora" já avisados nesta sessão
 
 async function checar(sock) {
-  const hoje = dataParis(0);
-  if (ultimoDiaAvisado === null) { ultimoDiaAvisado = hoje; return; } // não avisa ao ligar
-  if (hoje === ultimoDiaAvisado) return;
+  const { data, hora, minuto } = agoraBoaVista();
+  if (!HORARIOS.includes(hora) || minuto > 2) return;
+  const chave = `${data}-${hora}`;
+  if (enviados.has(chave)) return;
   const grupos = lerGrupos();
   const destinos = Object.keys(grupos).filter((id) => grupos[id] && grupos[id].avisoAlmanax);
-  if (!destinos.length) { ultimoDiaAvisado = hoje; return; }
+  if (!destinos.length) { enviados.add(chave); return; }
   const a = await almanax(0).catch(() => null);
-  if (!a) return; // tenta de novo no próximo minuto
-  ultimoDiaAvisado = hoje;
+  if (!a) return; // tenta de novo dentro da janela de 3 minutos
+  enviados.add(chave);
   const [, mes, dia] = a.data.split('-');
   const texto = `📅 *Almanax de hoje* (${dia}/${mes})\n` +
     `🎁 Oferenda: *${a.oferenda}*\n✨ Bônus: ${a.bonus}\n` +
     `📍 Entregar no Bibliotemplo [-4,-24]\n` +
-    `_Aviso automático da Fênix. Desliga com /avisoalmanax off._`;
+    `_Aviso automático da Fênix (9h, 13h e 19h). Desliga com /avisoalmanax off._`;
   for (const id of destinos) {
     try { await sock.sendMessage(id, { text: texto }); } catch (e) { /* grupo saiu, etc. */ }
   }
 }
 
+let agendador = null;
 function iniciarAvisoAlmanax(sock) {
-  setInterval(() => { checar(sock).catch(() => {}); }, 60000);
+  if (agendador) clearInterval(agendador);
+  agendador = setInterval(() => { checar(sock).catch(() => {}); }, 30000);
 }
 
 module.exports = { definirAviso, avisoLigado, iniciarAvisoAlmanax };

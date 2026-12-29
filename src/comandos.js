@@ -368,12 +368,6 @@ async function responder(texto) {
     case 'menujogos': return SUBMENUS.menujogos;
     case 'ajuda': case 'help': return AJUDA;
     case 'almanax': return fmtAlmanax(norm(resto).startsWith('amanha'));
-    case 'avisoalmanax': {
-      const arg = norm(resto).trim();
-      if (arg === 'on') { definirAviso(ctx.chatId, true); return '📅 Aviso do Almanax ligado aqui! Todo dia às 19h (virada do Almanax) eu mando a oferenda e o bônus neste grupo.'; }
-      if (arg === 'off') { definirAviso(ctx.chatId, false); return '📅 Aviso do Almanax desligado aqui.'; }
-      return `📅 Aviso do Almanax aqui: *${avisoLigado(ctx.chatId) ? 'ligado' : 'desligado'}*.\nUsa */avisoalmanax on* ou */avisoalmanax off*.`;
-    }
     case 'evento': case 'eventos': return EVENTOS;
     case 'profissoes': return `🛠️ *Profissões*\n${lista(profissoes)}\n\nDetalhe: /profissao <nome>`;
     case 'profissao': {
@@ -423,6 +417,12 @@ async function tratarMensagem(texto, ctx) {
   if (ctx) { const perf = await tratarPerfil(texto, ctx); if (perf) return perf; }
   // Modo conversa por último: só pega /conversa e mensagem terminando com "fênix?."
   // que nenhum fluxo pendente (confirmação, perfil) consumiu.
+  if (ctx && /^\/avisoalmanax\b/i.test((texto || '').trim())) {
+    const arg = norm((texto || '').trim().split(/\s+/)[1] || '');
+    if (arg === 'on') { definirAviso(ctx.chatId, true); return '📅 Aviso do Almanax ligado aqui! Todo dia às 9h, 13h e 19h eu mando a oferenda e o bônus neste grupo.'; }
+    if (arg === 'off') { definirAviso(ctx.chatId, false); return '📅 Aviso do Almanax desligado aqui.'; }
+    return `📅 Aviso do Almanax aqui: *${avisoLigado(ctx.chatId) ? 'ligado' : 'desligado'}* (9h, 13h e 19h).\nUsa */avisoalmanax on* ou */avisoalmanax off*.`;
+  }
   if (ctx) { const conv = await tratarConversa(texto, ctx); if (conv) return conv; }
   return responder(texto);
 }
