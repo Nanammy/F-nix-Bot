@@ -7,6 +7,7 @@ const monstros = require('../data/monstros.json');
 const sets = require('../data/sets.json');
 const classes = require('../data/classes.json');
 const montarias = require('../data/montarias.json');
+const mecanicas = require('../data/mecanicas.json');
 const { almanax } = require('./almanax');
 const { definirAviso, avisoLigado } = require('./aviso-almanax');
 const { tratarMidia } = require('./midia');
@@ -167,6 +168,36 @@ _como consigo asas de scarafolhas fênix?._
 🌷 *MECÂNICAS DOFUS*
 *!bonusexp*
 _!bonusexp_
+
+*!prospeccao*
+_!prospeccao_
+
+*!resistencias*
+_!resistencias_
+
+*!trava-fuga*
+_!trava-fuga_
+
+*!pa-pm*
+_!pa-pm_
+
+*!critico*
+_!critico_
+
+*!iniciativa*
+_!iniciativa_
+
+*!sabedoria*
+_!sabedoria_
+
+*!desafios*
+_!desafios_
+
+*!invocacoes*
+_!invocacoes_
+
+*!xp-profissao*
+_!xp-profissao_
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
   menumidia: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *MÍDIA*
@@ -501,6 +532,10 @@ async function responder(texto) {
     case 'menuconversa': return SUBMENUS.menuconversa;
     case 'menumecanicas': case 'mecanicas': return SUBMENUS.menumecanicas;
     case 'bonusexp': case 'bonusxp': return BONUSEXP;
+    case 'prospeccao': case 'trava-fuga': case 'resistencias': case 'pa-pm':
+    case 'critico': case 'iniciativa': case 'sabedoria': case 'invocacoes':
+    case 'desafios': case 'xp-profissao':
+      return mecanicas[cmd] ? mecanicas[cmd].texto : null;
     case 'menumidia': return SUBMENUS.menumidia;
     case 'menulider': return SUBMENUS.menulider;
     case 'menujogos': return SUBMENUS.menujogos;

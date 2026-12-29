@@ -1,0 +1,62 @@
+{
+ "prospeccao": {
+  "comando": "!prospeccao",
+  "fonte": "https://papycha.fr/guide-le-drop/",
+  "texto": "*🔎 Prospecção e drop*\nA Prospecção (PP) aumenta sua chance de dropar alguns itens no fim do combate.\n\n*Como ela sobe hoje:*\n• pelo nível do personagem: +1 de PP a cada 3 níveis (166 de PP base no nível 200, sem equipamento);\n• por equipamentos que dão Prospecção.\n⚠️ *Sorte não aumenta mais a Prospecção.*\n\n*A conta:*\nchance final = chance base × (PP ÷ 100)\nExemplo: item com 5% de chance base e você com 250 de PP → 5 × 2,5 = *12,5%*.\n\n*Detalhe importante:* nem tudo usa PP. Recursos comuns, equipamentos, Dofus e armas lendárias são afetados; recursos específicos de monstro, não. Na dúvida, segure o item no Bestiário do jogo: ele mostra se a Prospecção afeta aquele drop.",
+  "titulo": "Prospecção e drop"
+ },
+ "resistencias": {
+  "comando": "!resistencias",
+  "fonte": "https://www.dofus-touch.com/en/mmorpg/tutorials/1664038-damage-resistances",
+  "texto": "*🛡️ Resistências: % e fixa*\nResistência faz você tomar menos dano daquele elemento. Existem dois tipos, e a ordem importa:\n\n1️⃣ *Resistência fixa* desconta primeiro, ponto a ponto.\nExemplo: dano de 150 de Água com 10 de resistência fixa a Água → você toma *140*.\n\n2️⃣ *Resistência em %* desconta por último, sobre o que sobrou.\nExemplo: dano de 200 de Fogo (já depois da fixa) com 25% de resistência a Fogo → você toma *150*.\n\n*Juntando os dois:* dano de 200, com 20 de fixa e 25% → 200 − 20 = 180; 180 − 25% = *135* de dano.\n\n⚠️ Personagem de jogador tem limite de *35%* de resistência em cada elemento. A fixa não tem esse limite de % — ela só subtrai os pontos dela.",
+  "titulo": "Resistências: % e fixa"
+ },
+ "trava-fuga": {
+  "comando": "!trava-fuga",
+  "fonte": "https://www.dofus-touch.com/en/mmorpg/tutorials/527348-leveling-up",
+  "texto": "*🧲 Trava e fuga*\nQuando você está colado num inimigo, sair de perto pode falhar: é a trava dele segurando você.\n\n• *Trava:* é a força de segurar quem está do seu lado e quer sair. *Agilidade* aumenta sua trava.\n• *Fuga:* é a força de escapar de quem está te travando. *Sorte* aumenta sua fuga.\n\nEquipamentos também podem dar Trava ou Fuga direto, além dos pontos de Agilidade e Sorte.\n\nResumindo: quer *prender* o mob em você? Agilidade + Trava. Quer *sair* de perto sem ficar preso? Sorte + Fuga.\n\n⚠️ A proporção exata de quantos pontos de Agilidade/Sorte viram 1 de Trava/Fuga não foi confirmada em fonte atual do Touch — confere no jogo, na tela de características do seu personagem.",
+  "titulo": "Trava e fuga"
+ },
+ "pa-pm": {
+  "comando": "!pa-pm",
+  "titulo": "PA, PM e alcance",
+  "texto": "*PA, PM e alcance*\n*PA (Pontos de Ação)* pagam magias e golpes de arma. Cada magia tem um custo: se ela custa mais PA do que você tem, não dá para lançar.\n*PM (Pontos de Movimento)* são as casas que você pode andar no turno. Sem PM, não se move.\nPA e PM recarregam a cada turno.\n*Alcance (PO)* é a distância mínima e máxima da magia, em casas. O alvo precisa estar dentro dessa faixa.\nExemplo: com *6 PA*, uma magia de *3 PA* pode sair 2 vezes, se o limite de usos por turno permitir. Com *4 PM*, você anda até 4 casas.\nAlcance *modificável* aumenta com bônus de +PO; alcance *não modificável* não estica com esse bônus. Confira na descrição da magia.",
+  "fonte": "https://www.dofus-touch.com/fr/mmorpg/tutoriels/518369-combats"
+ },
+ "critico": {
+  "comando": "!critico",
+  "titulo": "Crítico",
+  "texto": "*Crítico*\nÉ a chance, em %, de uma magia ou arma sair na versão crítica: normalmente mais forte e, em algumas magias, com efeito extra.\nA conta soma a chance base da magia/arma com os bônus de *% de Crítico* do equipamento e de efeitos.\nExemplo: magia com *5%* de base + *10%* de bônus = *15%* de chance de crítico a cada lançamento.\nNão é garantia: 15% pode falhar várias vezes seguidas ou sair duas vezes seguidas. É sorte, não contador.",
+  "fonte": "https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1578276-stat-based-passives"
+ },
+ "iniciativa": {
+  "comando": "!iniciativa",
+  "titulo": "Iniciativa e ordem de turno",
+  "texto": "*Iniciativa e ordem de turno*\nA iniciativa define quem age antes no combate. Quem tem mais iniciativa joga mais cedo; quem tem menos, joga depois.\nA ordem aparece na *timeline* (a fila de retratos), então confira ela antes de apertar Pronto e monte a estratégia pensando em quem vem antes e depois de você.\nExemplo prático: se um aliado precisa buffar o grupo antes do dano, ele quer iniciativa maior que quem vai bater.\nComo o valor total é calculado no seu personagem: confere no jogo, na tela de características.",
+  "fonte": "https://www.dofus-touch.com/fr/mmorpg/encyclopedie/equipements/13806-precursor"
+ },
+ "sabedoria": {
+  "comando": "!sabedoria",
+  "titulo": "Sabedoria hoje",
+  "texto": "*Sabedoria hoje*\nDesde a atualização *1.60*, Sabedoria *não aumenta mais o XP* do combate. O XP passou a depender do nível do personagem, não dos pontos de Sabedoria.\nHoje ela serve para a briga de PA/PM: a cada *10 de Sabedoria*, você ganha *+1* em Retirada de PA, Retirada de PM, Esquiva de PA e Esquiva de PM.\nExemplo: *100 de Sabedoria* = +10 em cada uma dessas quatro estatísticas. Isso ajuda a tirar PA/PM do inimigo e a não perder os seus.\nResumo: Sabedoria é controle, não é mais XP.",
+  "fonte": "https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1624527-separation-sagesse-experience-combat"
+ },
+ "desafios": {
+  "comando": "!desafios",
+  "fonte": "https://www.dofus-touch.com/fr/mmorpg/tutoriels/518369-combats",
+  "texto": "*Desafios de luta e bônus*\nDesafio é uma regra extra *dentro da luta* (não é sucesso de calabouço): cumprir a condição até o fim rende bônus de *XP* e de *saque* no resultado.\nO bônus depende da dificuldade do desafio e já aparece calculado quando a luta começa. Eles surgem na fase de preparação; o líder do grupo pode trocar pagando kamas (fora lutas de chefe e Ilha da Ascensão), e o preço sobe a cada troca.\n*A conta do saque:* chance final = chance base × (1 + bônus ÷ 100)\nExemplo: drop com *10%* de chance base + desafio de *+50%* de saque → 10 × 1,5 = *15%* (a Prospecção entra multiplicando depois, quando afeta o item).",
+  "titulo": "Desafios de luta e bônus"
+ },
+ "invocacoes": {
+  "comando": "!invocacoes",
+  "fonte": "https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch",
+  "texto": "*Invocações e limite*\nO número de *Invocações* da sua ficha é quantas criaturas ou objetos invocados você pode manter *ao mesmo tempo* no campo. Quanto maior esse número, mais invocações simultâneas cabem.\nExemplo: se a ficha mostra *3 Invocações*, o limite é manter 3 ao mesmo tempo; para colocar outra, uma precisa sair de campo ou o limite precisa aumentar (respeitando também custo e tempo de recarga de cada magia).\n*Osamodas:* só cabe *1 invocação de cada tipo* ao mesmo tempo — Tofu + Papatudo pode, dois Papatudos não.\n⚠️ O teto máximo dessa estatística não foi confirmado em fonte atual do Touch — confere no jogo, na tela de características.",
+  "titulo": "Invocações e limite"
+ },
+ "xp-profissao": {
+  "comando": "!xp-profissao",
+  "fonte": "https://dofustouchatlas.com/oficios/calculadora-xp.html",
+  "texto": "*XP de profissão e casas da receita*\nAo fabricar, o XP é comparado pelo *número de casas* (ingredientes diferentes) da receita e pela sua faixa de nível na profissão: receita maior tende a render mais por fabricação, mas uma receita pode *parar de dar XP* quando você já subiu demais — confira se ela ainda dá XP no seu nível antes de gastar recursos.\nToda profissão tem receita de *2 casas*, mais barata, que o Papycha indica como caminho possível até o nível *60* (nem sempre o mais rentável).\n*Bonus Pack:* +50% de XP de profissão. Exemplo: fabricação de *200 XP* vira *300 XP* com o bônus.\n⚠️ A tabela exata de XP por casas e os níveis de desbloqueio não foram confirmados em fonte atual do Touch — confere no jogo, na tela da profissão/receita.",
+  "titulo": "XP de profissão e casas da receita"
+ }
+}
