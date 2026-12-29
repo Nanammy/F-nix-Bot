@@ -119,8 +119,8 @@ async function tratarMidia(texto, ctx) {
     return false; // outra conversa qualquer: ignora, pendente segue até expirar
   }
 
-  if (norm.startsWith('/musica')) {
-    const termo = t.slice('/musica'.length).trim();
+  if (norm.startsWith('!musica')) {
+    const termo = t.slice('!musica'.length).trim();
     if (!termo) { await ctx.enviar({ text: 'Uso: *!musica <nome>* — ex.: !musica tipo pain mhrap' }); return true; }
     await ctx.enviar({ text: `🔎 Buscando *${termo}*...` });
     try {
@@ -136,8 +136,8 @@ async function tratarMidia(texto, ctx) {
     return true;
   }
 
-  if (norm.startsWith('/video')) {
-    const url = t.slice('/video'.length).trim();
+  if (norm.startsWith('!video')) {
+    const url = t.slice('!video'.length).trim();
     if (!/^https?:\/\/\S+$/.test(url)) {
       await ctx.enviar({ text: 'Uso: *!video <link>* — cola o link do YouTube, Instagram ou TikTok.' });
       return true;
