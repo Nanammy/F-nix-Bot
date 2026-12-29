@@ -248,6 +248,10 @@ function fmtCalabouco(c) {
   if (c.salas) r += `\n🚪 Salas: ${c.salas}`;
   r += `\n\n*Mecânica:*\n` + c.mecanica.map((s) => `• ${s}`).join('\n');
   if (c.recompensa) r += `\n\n🎁 ${c.recompensa}`;
+  if (c.missoes && c.missoes.length) {
+    r += `\n\n🗺️ *Missões que pedem este calabouço* (pega antes da run se quiser):\n` +
+      c.missoes.map((m) => `• *${m.missao}*${m.nivel ? ` (nv.~${m.nivel})` : ''}`).join('\n');
+  }
   r += `\n\nSucessos: */sucesso ${norm(c.nome.split(' ').pop())}*`;
   if (c.nota) r += `\n_${c.nota}_`;
   return r;

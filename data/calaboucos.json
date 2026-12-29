@@ -16,7 +16,24 @@
    "Último — Belladone morta por último",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": "Primeiro calabouço atual do Touch."
+  "nota": "Primeiro calabouço atual do Touch.",
+  "missoes": [
+   {
+    "missao": "A caça às bruxas",
+    "nivel": 12,
+    "nota": "Exige entrar no calabouço e vencer Belladone; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Limpeza expressa",
+    "nivel": 12,
+    "nota": "Repetível: dá a chave do calabouço (não exige fazer a run); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Detonar calabouços, pela glória",
+    "nivel": 25,
+    "nota": "Série de calabouços: pede passar pelo Castelo da Belladone; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "toca-piu": {
   "aliases": [
@@ -33,7 +50,19 @@
    "Expedito — menos de 7 turnos",
    "Fulgurante — menos de 5 turnos"
   ],
-  "nota": "Dá peças do conjunto do Piu Celeste."
+  "nota": "Dá peças do conjunto do Piu Celeste.",
+  "missoes": [
+   {
+    "missao": "Origem Inpiounhecida",
+    "nivel": 18,
+    "nota": "Na Toca do Piu, vencer o Piu Sombrio; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Endurecer para conseguir",
+    "nivel": 25,
+    "nota": "Série das tocas: badge da Toca do Piu; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "campos": {
   "aliases": [
@@ -52,7 +81,24 @@
    "Primeiro — Girassol Faminto morto primeiro",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "A revolta botânica",
+    "nivel": 20,
+    "nota": "Só falar com Amy Gui-Eaumin na entrada do calabouço [7,-25] — entrada/run não consta nos passos; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Ouse Mauvais",
+    "nivel": 22,
+    "nota": "Exige fazer o Calabouço dos Campos até a saída (José Mauvais); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O mestre das chaves",
+    "nivel": 30,
+    "nota": "Série Volta ao mundo: Campos é o 1º calabouço; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "arenoso": {
   "aliases": [
@@ -70,7 +116,29 @@
    "Versátil — não repetir a mesma ação no mesmo turno",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Um momento de pausa",
+    "nivel": 28,
+    "nota": "Exige fazer o Calabouço Arenoso até a saída (Tira); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Na água até o pescoço",
+    "nivel": 35,
+    "nota": "Exige fazer o Arenoso pela Areia dourada; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "A estrela do gerbé",
+    "nivel": 30,
+    "nota": "Dá a chave do Arenoso (não exige fazer a run); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Calabouço de espuma",
+    "nivel": 40,
+    "nota": "Série da Emma: exige fazer o Arenoso; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "toca-ploup": {
   "aliases": [
@@ -87,7 +155,29 @@
    "Expedito — menos de 7 turnos",
    "Fulgurante — menos de 5 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "O filho dado como desaparecido",
+    "nivel": 25,
+    "nota": "Patte Oger só fala após vencer o Ploup Azuré na toca; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Um prato exótico",
+    "nivel": 30,
+    "nota": "Na Toca do Ploup, vencer Ploup Azuré e Ploup Sanguíneo; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Endurecer para conseguir",
+    "nivel": 25,
+    "nota": "Série das tocas: badge da Toca do Ploup; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "A fonte dos sentimentos",
+    "nivel": 50,
+    "nota": "Ainda não está no bot. Etapa pede vencer o Ploup Azuré na Toca do Ploup. Fonte Touch: papycha.fr/quete-la-source-des-sentiments/ (nível estimado pelo calabouço mais alto da missão)."
+   }
+  ]
  },
  "bworks": {
   "aliases": [
@@ -105,7 +195,29 @@
    "Primeiro — Bworkette morta primeiro",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Os capangas do mestre",
+    "nivel": 40,
+    "nota": "Série Volta ao mundo: exige o Calabouço dos Bworks; já no bot (missoes.json, fonte Touch registrada). Atenção: mesma missão francesa de 'Os Lacaios do Mestre' — duplicada no bot."
+   },
+   {
+    "missao": "Os Lacaios do Mestre",
+    "nivel": 60,
+    "nota": "Série Volta ao mundo: exige o Calabouço dos Bworks; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot (ver 'Os capangas do mestre')."
+   },
+   {
+    "missao": "Maldição! (Frigost)",
+    "nivel": 160,
+    "nota": "Combate com Bworknroll dentro do calabouço dos Bworks (não consta run completa); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O poder das flores",
+    "nivel": 70,
+    "nota": "Ainda não está no bot. Pegar flor após o chefe dos Bworks (também passa por Larvas, Esqueletos, Escarafolhas e Craqueadores). Fonte Touch: papycha.fr/quete-le-pouvoir-des-fleurs/ (nível estimado)."
+   }
+  ]
  },
  "escarafolhas": {
   "aliases": [
@@ -123,7 +235,29 @@
    "Zumbi — usar exatamente 1 PM por turno",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "O mestre das chaves",
+    "nivel": 30,
+    "nota": "No fim dá a chave das Escarafolhas (não exige fazer a run nesta missão); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Os capangas do mestre",
+    "nivel": 40,
+    "nota": "Série Volta ao mundo: Escarafolhas é o 1º calabouço; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "Os Lacaios do Mestre",
+    "nivel": 60,
+    "nota": "Série Volta ao mundo: exige as Escarafolhas; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "O poder das flores",
+    "nivel": 70,
+    "nota": "Ainda não está no bot. Pegar flor após o chefe das Escarafolhas. Fonte Touch: papycha.fr/quete-le-pouvoir-des-fleurs/ (nível estimado)."
+   }
+  ]
  },
  "tofus": {
   "aliases": [
@@ -141,7 +275,29 @@
    "Versátil — não repetir a mesma ação no mesmo turno",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": "Entrada do Touch [9,-13], diferente do PC."
+  "nota": "Entrada do Touch [9,-13], diferente do PC.",
+  "missoes": [
+   {
+    "missao": "A besta negra de Hervé Caflip",
+    "nivel": 32,
+    "nota": "Exige fazer o Calabouço dos Tofus e vencer o Batofu; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O mestre das chaves",
+    "nivel": 30,
+    "nota": "Série Volta ao mundo: exige o Calabouço dos Tofus; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "A fonte dos sentimentos",
+    "nivel": 50,
+    "nota": "Ainda não está no bot. Etapa pede a Garra de Batofu, drop 100% ao fazer o Calabouço dos Tofus. Fonte Touch: papycha.fr/quete-la-source-des-sentiments/ (nível estimado)."
+   },
+   {
+    "missao": "Sem cair num osso",
+    "nivel": 50,
+    "nota": "Ainda não está no bot (Sans tomber sur un os). Exige fazer o Calabouço dos Tofus e falar com Kourk Ingalsse no fim; missão do Ilhote Rífico (sazonal). Fonte Touch: papycha.fr/quete-sans-tomber-sur-un-os/ (nível estimado)."
+   }
+  ]
  },
  "toca-tofu": {
   "aliases": [
@@ -158,7 +314,19 @@
    "Expedito — menos de 7 turnos",
    "Fulgurante — menos de 5 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "A besta negra de Hervé Caflip",
+    "nivel": 32,
+    "nota": "Na toca [11,-19], vencer o Tofu Sombrio (antes do Calabouço dos Tofus); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Endurecer para conseguir",
+    "nivel": 25,
+    "nota": "Série das tocas: badge da Toca do Tofu; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "larvas": {
   "aliases": [
@@ -176,7 +344,24 @@
    "Versátil — não repetir a mesma ação no mesmo turno",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": "Salas intermediárias exigem separar em dois grupos (confirmar no Touch)."
+  "nota": "Salas intermediárias exigem separar em dois grupos (confirmar no Touch).",
+  "missoes": [
+   {
+    "missao": "Os capangas do mestre",
+    "nivel": 40,
+    "nota": "Série Volta ao mundo: exige o Calabouço das Larvas; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "Os Lacaios do Mestre",
+    "nivel": 60,
+    "nota": "Série Volta ao mundo: exige as Larvas; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "O poder das flores",
+    "nivel": 70,
+    "nota": "Ainda não está no bot. Entrar nas Larvas e parar ANTES do chefe para pegar a flor. Fonte Touch: papycha.fr/quete-le-pouvoir-des-fleurs/ (nível estimado)."
+   }
+  ]
  },
  "esqueletos": {
   "aliases": [
@@ -194,7 +379,19 @@
    "Primeiro — Chafer Rōnin morto primeiro",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "O mestre das chaves",
+    "nivel": 30,
+    "nota": "Série Volta ao mundo: Esqueletos é o último calabouço da missão; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O poder das flores",
+    "nivel": 70,
+    "nota": "Ainda não está no bot. Pegar flor após o chefe dos Esqueletos. Fonte Touch: papycha.fr/quete-le-pouvoir-des-fleurs/ (nível estimado)."
+   }
+  ]
  },
  "casa-assombrada": {
   "aliases": [
@@ -212,7 +409,29 @@
    "Último — Boostache morto por último",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": "Nível 50 no Touch (PC é 40)."
+  "nota": "Nível 50 no Touch (PC é 40).",
+  "missoes": [
+   {
+    "missao": "Fantasmas contra Fantasmas",
+    "nivel": 50,
+    "nota": "Pegar com Hanniboul Smisse ANTES e terminar a Casa Assombrada (Boostache); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Calabouço de espuma",
+    "nivel": 40,
+    "nota": "No fim dá a chave da Casa Assombrada (não exige fazer a run nesta missão); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Calabouço em farrapos",
+    "nivel": 50,
+    "nota": "Série da Emma: exige fazer a Casa Assombrada; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Nova supermissão: funcionário polivalente",
+    "nivel": 60,
+    "nota": "Ainda não está no bot (Nouvelle Super Mission : employé polyvalent). Limpar a 2ª sala e terminar a Casa Assombrada vencendo o Boostache; cadeia da Feira do Trool. Fonte Touch: papycha.fr/quete-nouvelle-super-mission-employe-polyvalent/ (nível estimado)."
+   }
+  ]
  },
  "ferreiros": {
   "aliases": [
@@ -230,7 +449,19 @@
    "Primeiro — Baú morto primeiro",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Os capangas do mestre",
+    "nivel": 40,
+    "nota": "Série Volta ao mundo: exige o Calabouço dos Ferreiros; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "Os Lacaios do Mestre",
+    "nivel": 60,
+    "nota": "Série Volta ao mundo: exige os Ferreiros; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   }
+  ]
  },
  "gruta-hesque": {
   "aliases": [
@@ -252,7 +483,19 @@
    "Blitzkrieg — inimigo atacado morre antes do próximo turno dele",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": "É a 'Gruta' de Otomai nv.50; não confundir com Porão da Arca (70)."
+  "nota": "É a 'Gruta' de Otomai nv.50; não confundir com Porão da Arca (70).",
+  "missoes": [
+   {
+    "missao": "Calabouço aconchegante",
+    "nivel": 50,
+    "nota": "No fim dá a chave da Gruta Hesque (não exige fazer a run nesta missão); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Calabouço magistral",
+    "nivel": 50,
+    "nota": "Série da Emma: exige fazer a Gruta Hesque; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "ninho-kwakwa": {
   "aliases": [
@@ -273,7 +516,39 @@
    "Mãos limpas — finalizar sem dano direto",
    "Duo — vencer com no máximo 2 personagens"
   ],
-  "nota": "No fim, feitiço Captura de Alma."
+  "nota": "No fim, feitiço Captura de Alma.",
+  "missoes": [
+   {
+    "missao": "A Ascensão",
+    "nivel": 50,
+    "nota": "Pegar com Hanniboul Smisse antes e fazer o Ninho do Kwakwa; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Calabouço em farrapos",
+    "nivel": 50,
+    "nota": "No fim dá a chave do Ninho do Kwakwa (não exige fazer a run nesta missão); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Calabouço aconchegante",
+    "nivel": 50,
+    "nota": "Série da Emma: exige fazer o Ninho do Kwakwa; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Os capangas do mestre",
+    "nivel": 40,
+    "nota": "Série Volta ao mundo: exige o Ninho do Kwakwa; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "Os Lacaios do Mestre",
+    "nivel": 60,
+    "nota": "Série Volta ao mundo: exige o Ninho do Kwakwa; já no bot (missoes.json, fonte Touch registrada). Duplicada no bot."
+   },
+   {
+    "missao": "A colheita eterna (Dofus Ocre)",
+    "nivel": 180,
+    "nota": "Pré-requisito Captura de Alma: pode pegar no fim do Ninho do Kwakwa (alternativa: comprar no HdV, não é obrigatório passar); já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "kankreblath": {
   "aliases": [
@@ -286,7 +561,14 @@
    "Chefe: Kankreblath; foque o Pyrasite que buffa aliados"
   ],
   "sucessos": [],
-  "nota": "No Touch NÃO é calabouço clássico: só missão, SEM sucessos."
+  "nota": "No Touch NÃO é calabouço clássico: só missão, SEM sucessos.",
+  "missoes": [
+   {
+    "missao": "A fonte dos sentimentos",
+    "nivel": 50,
+    "nota": "Ainda não está no bot. Etapa 8 é o único acesso ao Esconderijo de Kankreblath no Touch (não é calabouço clássico, sem sucessos). Fonte Touch: papycha.fr/donjons/cache-de-kankreblath/ e papycha.fr/quete-la-source-des-sentiments/ (nível estimado)."
+   }
+  ]
  },
  "nowel": {
   "aliases": [
@@ -299,9 +581,24 @@
    "Chefe: Sapik"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Crono — vencer em menos de 9 turnos",
+   "Audacioso — terminar o turno em casa adjacente a um adversário",
+   "Blitzkrieg — adversário atacado deve morrer antes do turno dele",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Sazonal fim de ano."
+  "nota": "Sazonal fim de ano.",
+  "missoes": [
+   {
+    "missao": "A estrela do Sapik",
+    "nivel": 50,
+    "nota": "Ainda não está no bot (L'Étoile du Sapik). Sazonal: lança ao fazer o Calabouço de Nowel pela 1ª vez e termina falando com Hector Nowel na saída; parte de 'As estrelas de Nowel'. Fonte Touch: papycha.fr/quete-letoile-du-sapik/ (nível estimado; ilha 50+ no Touch)."
+   },
+   {
+    "missao": "Sapik épico e Colégram",
+    "nivel": 50,
+    "nota": "Ainda não está no bot (Sapik épique et Colégram). Sazonal: lança junto com 'A estrela do Sapik' na 1ª run do Calabouço de Nowel, dá a atitude Oferecer um Presente. Fonte Touch: papycha.fr/quete-letoile-du-sapik/ (nível estimado)."
+   }
+  ]
  },
  "papatudo": {
   "aliases": [
@@ -321,7 +618,19 @@
    "Blitzkrieg — inimigo atacado morre antes do turno dele (antes da cura do Real)",
    "Duo — no máximo 2 personagens e menos de 20 turnos"
   ],
-  "nota": "Papycha lista nv.55; Ankama põe na faixa 1-50 do TemporiX."
+  "nota": "Papycha lista nv.55; Ankama põe na faixa 1-50 do TemporiX.",
+  "missoes": [
+   {
+    "missao": "O segredo de Orphélia Kulteur",
+    "nivel": 50,
+    "nota": "Exige entrar e completar o Calabouço dos Papatudos (Papatudo Real); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O mestre das chaves",
+    "nivel": 30,
+    "nota": "Série Volta ao mundo: exige o Calabouço dos Papatudos; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "cova-papatudo": {
   "aliases": [
@@ -338,7 +647,19 @@
    "Expeditivo — menos de 7 turnos",
    "Fulgurante — menos de 5 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Endurecer para conseguir",
+    "nivel": 25,
+    "nota": "Série das tocas: badge da Cova do Papatudo; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Bem-vindo à família Kulteur",
+    "nivel": 47,
+    "nota": "Não verificada: bot manda vencer o Papatudo Sombrio [2,-31], chefe da Cova do Papatudo na lista Touch do Papycha, mas os passos não dizem que é dentro da toca; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "blops": {
   "aliases": [
@@ -354,7 +675,29 @@
    "Blops Reais — vencer os 4 Blops Reais",
    "demais sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Você Tem o Blop Coco",
+    "nivel": 60,
+    "nota": "Série do Alain Deix: exige o Blop Coco Real neste calabouço; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Blop Índigo, Vai, Vai",
+    "nivel": 60,
+    "nota": "Série do Alain Deix: exige o Blop Índigo Real; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O Blop Griotte Entre as Refeições",
+    "nivel": 60,
+    "nota": "Série do Alain Deix: exige o Blop Griotte Real (cereja); já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Blop de Reinette Sem Blop de Api",
+    "nivel": 60,
+    "nota": "Série do Alain Deix: exige o Blop Reinette Real (maçã); já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "castelo-wei-wabbit": {
   "aliases": [
@@ -367,9 +710,28 @@
    "Chefe: Wei Wabbit"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Audacioso — terminar o turno em casa adjacente a um adversário",
+   "Blitzkrieg — adversário atacado deve morrer antes do turno dele",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "O castelo do Wa",
+    "nivel": 60,
+    "nota": "Ativa ao entrar no Castelo do Wa/Wei Wabbit e exige completar e falar com o Wa Wabbit; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O Wa Pítia",
+    "nivel": 60,
+    "nota": "Série do Alain Deix: exige o Castelo do Wa Wabbit; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Bandanarquia (Bonta 65)",
+    "nivel": 155,
+    "nota": "Só a 1ª sala do Castelo do Wa Wabbit para pegar a Bandana Furada; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "enseada-rochedo-ostico": {
   "aliases": [
@@ -384,7 +746,14 @@
   "sucessos": [
    "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
   ],
-  "nota": "Evento."
+  "nota": "Evento.",
+  "missoes": [
+   {
+    "missao": "Tudo escrito, os S.O.S.",
+    "nivel": 60,
+    "nota": "Ainda não está no bot (Tout l'écrit, les S.O.S.). Sazonal (Ilhote Rífico): exige fazer a Enseada do Rochedo Óstico e voltar por ela depois. Fonte Touch: papycha.fr/quete-tout-lecrit-les-s-o-s/ (nível estimado)."
+   }
+  ]
  },
  "dimensao-gelatinosa": {
   "aliases": [
@@ -397,9 +766,18 @@
    "Chefes: 4 Gelatinas Reais, fracas só no próprio elemento, 50% nos demais"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Duelo — quem ataca um adversário é o único que pode atacá-lo no combate",
+   "Grudento — terminar o turno em casa adjacente a um aliado",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Geleia Bem Pega",
+    "nivel": 70,
+    "nota": "Série da Thelma Geur: exige a Dimensão Gelatinosa via Angel Lax; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "kanibola": {
   "aliases": [
@@ -412,10 +790,23 @@
    "Chefe: Kanibola Ebil; invoca boneca que absorve o dano dele — mate a boneca primeiro"
   ],
   "sucessos": [
-   "Primeiro — matar o chefe primeiro (dano indireto por causa da boneca)",
-   "demais sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Zumbi — usar exatamente 1 PM por turno",
+   "Primeiro — vencer o chefe designado primeiro",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Um Kanniboul Versado",
+    "nivel": 60,
+    "nota": "Série do Alain Deix: exige o Calabouço Kanibola; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "Um Indigesto entre os Indígenas",
+    "nivel": 60,
+    "nota": "Não verificada no Touch: bot registra de fonte PC fazer a Aldeia Kanniboul e falar com Kanniboul Ebil — pode não ser a run do calabouço; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "templo-bakara": {
   "aliases": [
@@ -428,11 +819,28 @@
    "Chefe: Zabelle; aura 2 casas dano Fogo e -25% PV atuais de quem entra; invoca Embriões de Asalar"
   ],
   "sucessos": [
-   "Pusilânime — nunca terminar o turno adjacente a um adversário",
-   "Estático — condição exata não verificada (Papycha: não empurrar/repelir Zabelle)",
-   "Duo — no máximo 2 personagens e menos de 20 turnos"
+   "Pusilânime — nunca terminar o turno em casa adjacente a um adversário",
+   "Estático — nunca tentar atrair ou empurrar um adversário",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Novo na 1.75."
+  "nota": "Novo na 1.75.",
+  "missoes": [
+   {
+    "missao": "As sombras do passado",
+    "nivel": 45,
+    "nota": "Instância de história no Templo de Bakara (guardiã + guardas da Zabelle), não consta run do chefe; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O Templo de Bakara",
+    "nivel": 48,
+    "nota": "Continuação da instância de história dentro do templo, não consta run do chefe; já no bot (missoes.json, fonte Touch registrada)."
+   },
+   {
+    "missao": "O fim de um reinado",
+    "nivel": 50,
+    "nota": "Exige fazer o calabouço Templo de Bakara e vencer Zabelle; já no bot (missoes.json, fonte Touch registrada)."
+   }
+  ]
  },
  "cova-javali": {
   "aliases": [
@@ -464,9 +872,23 @@
    "Barril invocado colado nele tira resistência do elemento do barril"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Primeiro — vencer o chefe designado primeiro",
+   "Econômico — cada ação só pode ser usada uma vez no combate",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Não confundir com Gruta Hesque (50)."
+  "nota": "Não confundir com Gruta Hesque (50).",
+  "missoes": [
+   {
+    "missao": "Querido, Me Dê Medo",
+    "nivel": 70,
+    "nota": "No bot. Série Donjons trois point cinq (Thelma Geur): fazer a Arca de Otomai via Capitão Flams [-55,-4] e reportar. Fonte Touch: papycha.fr/succes-donjons-trois-point-cinq/"
+   },
+   {
+    "missao": "A Vingança do Kito",
+    "nivel": 80,
+    "nota": "No bot. Derrotar Barbroussa, Flib e Sparo na Arca de Otomai [-55,-4] (monstros do calabouço, não é o chefe Gourlo). Fonte Touch: papycha.fr/quete-la-vengeance-du-kito/"
+   }
+  ]
  },
  "craqueadores": {
   "aliases": [
@@ -479,9 +901,23 @@
    "Chefe: Craqueador Lendário; invoca monstro turno 1 e a cada 5, máx. 2"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Pusilânime — nunca terminar o turno em casa adjacente a um adversário",
+   "Primeiro — vencer o chefe designado primeiro",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Os Lacaios do Mestre",
+    "nivel": 60,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços: última etapa é o Calabouço dos Craqueadores [-3,-7], depois Pat Akess e Chris de Naire. Fonte Touch: papycha.fr/quete-les-sbires-du-maitre/"
+   },
+   {
+    "missao": "Os capangas do mestre",
+    "nivel": 40,
+    "nota": "No bot, mas parece duplicata da mesma missão francesa (Les sbires du maître) com nível diferente — conferir/deduplicar antes de avisar duas vezes. Também termina nos Craqueadores. Fonte Touch: papycha.fr/quete-les-sbires-du-maitre/"
+   }
+  ]
  },
  "brumen-tinctorias": {
   "aliases": [
@@ -494,9 +930,18 @@
    "Chefe: Nelween; desmagia, efeito que devolve dano recebido"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Último — vencer o chefe designado por último",
+   "Anacoreta — nunca terminar o turno em casa adjacente a um aliado",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "História de Cachorros",
+    "nivel": 70,
+    "nota": "No bot. Série Donjons trois point cinq (Thelma Geur): fazer o Laboratório de Brumen Tinctorias via Tassa [-27,17] e reportar. Fonte Touch: papycha.fr/succes-donjons-trois-point-cinq/"
+   }
+  ]
  },
  "cova-aranha": {
   "aliases": [
@@ -526,9 +971,28 @@
    "Chefe: Wei Wobot; atrai em linha, invoca Wobot Tamponador onde o personagem estava"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Mãos limpas — eliminar os adversários sem dano direto",
+   "Blitzkrieg — adversário atacado deve morrer antes do turno dele",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "O ovo ou a Cenowa",
+    "nivel": 80,
+    "nota": "No bot. Missão final do Dofus Cenowa: fazer a Toca do Wa/Wei Wabbit com Coroa, Capa e Cajado do Wa equipados antes de falar com o guarda e de novo no fim. Fonte Touch: papycha.fr/quete-loeuf-ou-la-cawotte/"
+   },
+   {
+    "missao": "Dofus Cenowa",
+    "nivel": 80,
+    "nota": "No bot como resumo da rota (a missão que exige a Toca é 'O ovo ou a Cenowa' acima — evitar aviso duplicado)."
+   },
+   {
+    "missao": "Bandanarquia (Bonta 65)",
+    "nivel": 155,
+    "nota": "No bot. Só a primeira sala: recuperar a Bandana Furada com os Wobots (calabouço do Wa Wabbit registrado no bot; Wobots são da Toca). Fonte Touch: papycha.fr/quete-bandanarthrie-bontarien-65/"
+   }
+  ]
  },
  "cova-troolls-litneg": {
   "aliases": [
@@ -558,9 +1022,18 @@
    "Chefe: Abraknídio Ancestral; invoca até 3 Aranhas Maiores, tira PA/Agilidade, recupera PV"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Nômade — usar todos os PM disponíveis a cada turno",
+   "Primeira posição — vencer o Abraknídio Ancestral primeiro",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Um Juiz Histérico",
+    "nivel": 90,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços (Chris de Naire): primeira etapa é o Calabouço dos Abraknídios [-9,14]. Fonte Touch: papycha.fr/quete-un-juge-hysterique/"
+   }
+  ]
  },
  "represa-cabeca-dura": {
   "aliases": [
@@ -573,9 +1046,18 @@
    "Chefe: Colonimb Selim Quartz; Pesado; abaixo de 70% PV buffa Potência dos aliados +75/turno acumulável — mate rápido"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Versátil — usar cada ação no máximo uma vez por turno",
+   "Mãos limpas — eliminar os adversários sem dano direto",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "A Bigorna dos Dias",
+    "nivel": 80,
+    "nota": "No bot. Série Donjons trois point cinq (Thelma Geur): fazer a Represa/Barragem Cabeça-Dura via Ninzralon [-26,-22] e reportar. Fonte Touch: papycha.fr/succes-donjons-trois-point-cinq/"
+   }
+  ]
  },
  "chouque": {
   "aliases": [
@@ -590,7 +1072,19 @@
   "sucessos": [
    "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
   ],
-  "nota": "Papycha: não é propriamente calabouço."
+  "nota": "Papycha: não é propriamente calabouço.",
+  "missoes": [
+   {
+    "missao": "Esqueletos e Amuletos",
+    "nivel": 90,
+    "nota": "No bot, mas NÃO verificada no Touch (fonte PC no próprio bot): pediria o Navio do Tchuke/Chouque e exigir o amuleto. Ligação não verificada — não afirmar no Touch sem conferir no jogo."
+   },
+   {
+    "missao": "Aperto de Mãos",
+    "nivel": 90,
+    "nota": "No bot, mas NÃO verificada no Touch (nem existência, fonte PC no próprio bot): começaria com o Tchuke/Chouque ao fim do calabouço dele. Ligação não verificada."
+   }
+  ]
  },
  "cova-troolls-capela": {
   "aliases": [
@@ -635,9 +1129,23 @@
    "Chefe: Dragão Porco; Tontura Mortal turno 1 mata quem usar PA (1 turno, desmagiável, recarrega a cada 5)"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Audaz — terminar cada turno em casa adjacente a um adversário",
+   "Versátil — usar cada ação no máximo uma vez por turno",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": "Drop Dofus Turquesa segundo Papycha."
+  "nota": "Drop Dofus Turquesa segundo Papycha.",
+  "missoes": [
+   {
+    "missao": "Um Juiz Histérico",
+    "nivel": 90,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços: etapa do Antro do Dragão Porco [-1,33]. Fonte Touch: papycha.fr/quete-un-juge-hysterique/"
+   },
+   {
+    "missao": "Dofus Turquesa (drop, sem missão no Touch)",
+    "nivel": 160,
+    "nota": "No bot, mas NÃO é missão: no Touch o Turquesa dropa do Dragão Porco (e do Carvalho Mole). Avisar como farm/drop, não como missão. Fonte Touch: papycha.fr/les-dofus-sur-dofus-touch/"
+   }
+  ]
  },
  "canideos": {
   "aliases": [
@@ -650,9 +1158,18 @@
    "Chefe: Meulou; invoca Milimulous, +10 dano por golpe recebido — evite golpes pequenos"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Primeira posição — matar o Meulou primeiro",
+   "Audaz — terminar cada turno em casa adjacente a um adversário",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Um Juiz Histérico",
+    "nivel": 90,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços: etapa do Calabouço dos Canídeos (chefe Meulou). Fonte Touch: papycha.fr/quete-un-juge-hysterique/"
+   }
+  ]
  },
  "koulosse": {
   "aliases": [
@@ -671,7 +1188,14 @@
    "Mãos limpas — eliminar sem dano direto",
    "Duo — no máximo 2 personagens e menos de 20 turnos"
   ],
-  "nota": "Sucessos do Atlas Touch. Fim: 50 folhas + 50 flores de Kaliptus ensinam Domesticação de Montaria."
+  "nota": "Sucessos do Atlas Touch. Fim: 50 folhas + 50 flores de Kaliptus ensinam Domesticação de Montaria.",
+  "missoes": [
+   {
+    "missao": "Um Juiz Histérico",
+    "nivel": 90,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços: etapa da Caverna do Koulosse [-17,8]. Fonte Touch: papycha.fr/quete-un-juge-hysterique/"
+   }
+  ]
  },
  "moon": {
   "aliases": [
@@ -687,7 +1211,19 @@
   "sucessos": [
    "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
   ],
-  "nota": "Mecânica totem/glyph do PC NÃO vale. Recompensa: Martelo do Moon."
+  "nota": "Mecânica totem/glyph do PC NÃO vale. Recompensa: Martelo do Moon.",
+  "missoes": [
+   {
+    "missao": "Volta ao horizonte (Tour d'horizon)",
+    "nivel": 100,
+    "nota": "Ainda não está no bot. Série Le siège des donjons (Anne Ullaire [-45,19], após Donjons trois point cinq): fazer o Calabouço do Moon [32,12] e reportar. Nível estimado pelo calabouço. Fonte Touch: papycha.fr/succes-le-siege-des-donjons/"
+   },
+   {
+    "missao": "Encontro com a Lua",
+    "nivel": 100,
+    "nota": "No bot, mas NÃO verificada no Touch (passos de fonte PC no próprio bot; confirmado no Touch só o calabouço Moon e suas exigências). Ligação não verificada — cadeia do Dokoko, conferir no jogo."
+   }
+  ]
  },
  "horta-halouine": {
   "aliases": [
@@ -700,7 +1236,10 @@
    "Chefe: Halouine; atrai, Pesantez, reinvoca mortos invulneráveis"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Crono — vencer em menos de 9 turnos",
+   "Audaz — terminar cada turno em casa adjacente a um adversário",
+   "Última posição — matar o Halouine por último",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
   "nota": "Evento sazonal."
  },
@@ -716,9 +1255,18 @@
    "No Hololole bater sempre no mesmo elemento: cada golpe -50% resistência dele"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Primeira posição — vencer o Silf, o Rasboul Maior, primeiro",
+   "O tempo passa — não retirar PA dos adversários",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Vez a vez (Tour à tour)",
+    "nivel": 110,
+    "nota": "Ainda não está no bot. Série Le siège des donjons (Anne Ullaire [-45,19]): fazer a Garganta do Rasboul via Razbitume [-51,9] e reportar. Nível estimado pelo calabouço. Fonte Touch: papycha.fr/succes-le-siege-des-donjons/"
+   }
+  ]
  },
  "mestre-corbac": {
   "aliases": [
@@ -731,9 +1279,18 @@
    "Chefe: Mestre Corbac; turno 1 efeito 3 turnos: perde PA/PM, reflete dano, rouba vida por veneno; depois bate forte corpo a corpo"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Grudado — terminar cada turno em casa adjacente a um aliado",
+   "Primeira posição — matar o Mestre Corbac primeiro",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Calabouços, mais calabouços (Des donjons, encore des donjons)",
+    "nivel": 110,
+    "nota": "Ainda não está no bot. Série Volta ao mundo em 27 calabouços (Kal Vissi, após Um Juiz Histérico): começa pela Biblioteca do Mestre Corbac via Virgil [-20,-62]. Nível estimado pelo calabouço. Fonte Touch: papycha.fr/quete-des-donjons-encore-des-donjons/"
+   }
+  ]
  },
  "ratos-bonta": {
   "aliases": [
@@ -746,9 +1303,18 @@
    "Chefe: Rato Branco; elemento usado contra ele dá +50% resistência nele 3 turnos — concentre elementos"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Primeira posição — matar o Rato Branco primeiro",
+   "Audaz — terminar cada turno em casa adjacente a um adversário",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": "Dá parte da chave dos Ratos do Castelo de Amakna."
+  "nota": "Dá parte da chave dos Ratos do Castelo de Amakna.",
+  "missoes": [
+   {
+    "missao": "Um Juiz Histérico",
+    "nivel": 90,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços: etapa do Calabouço dos Ratos de Bonta [-34,-59]. Fonte Touch: papycha.fr/quete-un-juge-hysterique/"
+   }
+  ]
  },
  "ratos-brakmar": {
   "aliases": [
@@ -761,9 +1327,18 @@
    "Chefe: Rato Preto; Peste Negra/Kackitu punem cura/contato"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Audaz — terminar cada turno em casa adjacente a um adversário",
+   "Blitzkrieg — inimigo atacado deve morrer antes do turno dele",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": "Dá parte da chave dos Ratos do Castelo de Amakna."
+  "nota": "Dá parte da chave dos Ratos do Castelo de Amakna.",
+  "missoes": [
+   {
+    "missao": "Um Juiz Histérico",
+    "nivel": 90,
+    "nota": "No bot. Série Volta ao mundo em 27 calabouços: etapa do Calabouço dos Ratos de Brakmar (entrada registrada [-23,31] na fonte). Fonte Touch: papycha.fr/quete-un-juge-hysterique/"
+   }
+  ]
  },
  "blop-multicolor": {
   "aliases": [
@@ -776,9 +1351,18 @@
    "Chefe: Blop Multicolor Real + 4 Blops Reais; sala única"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Audaz — terminar cada turno em casa adjacente a um adversário",
+   "Duelo — alvo atacado por um personagem não pode ser atacado por outro",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Volta à mesa",
+    "nivel": 120,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). Série Heróis de Pacotilha / Cerco aos calabouços (FR: Tour de table, Le siège des donjons): Anne Ullaire entrega a chave e pede o Antro do Blop Multicolor. Fonte Touch: papycha.fr/succes-le-siege-des-donjons/"
+   }
+  ]
  },
  "minotoror": {
   "aliases": [
@@ -791,9 +1375,23 @@
    "Chefe: Minotoror; labirinto 25 salas, relíquias do Mominotor e Déminoboule ao Lorkos"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Eremita — não terminar o turno em casa adjacente a um aliado",
+   "Mãos limpas — eliminar os adversários sem dano direto",
+   "Duo — vencer com no máximo 2 personagens em menos de 20 turnos"
   ],
-  "nota": "Outra sala do centro é Minotot nv.160."
+  "nota": "Outra sala do centro é Minotot nv.160.",
+  "missoes": [
+   {
+    "missao": "O caminho do guerreiro (Volta ao mundo em 27 calabouços)",
+    "nivel": 170,
+    "nota": "Já está no bot. Etapa 12/14 da Volta ao Mundo: pede fazer este calabouço (Labirinto do Minotoror, antes da Sala do Minotot). Fonte Touch: papycha.fr/quete-la-voie-du-guerrier/"
+   },
+   {
+    "missao": "Dofus Carmesim (drop, sem missão no Touch)",
+    "nivel": 160,
+    "nota": "Já está no bot como drop, não é missão: dropa do Minotoror neste calabouço."
+   }
+  ]
  },
  "royalmouth": {
   "aliases": [
@@ -806,9 +1404,33 @@
    "Chefe: Royalmouth; Frigost 1, abre Berço de Alma com Mansot Real"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Mãos limpas — eliminar os adversários sem dano direto",
+   "Primeira posição — vencer primeiro o monstro designado",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Antiroyalista",
+    "nivel": 120,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). FR: Antiroyaliste: começa com Truffo [-84,-49], pede fazer a Estufa do Royalmouth e vencer o Royalmouth; libera o transporte frigostiano junto com Os alegres da coroa. Fonte Touch: papycha.fr/quete-antiroyaliste/"
+   },
+   {
+    "missao": "Calabouços e recrutas",
+    "nivel": 170,
+    "nota": "Ainda não está no bot (nível estimado: pede todos os calabouços de Frigost 1 e 2, da Estufa do Royalmouth à Antessala dos Gloursons; já feito antes valida sozinho). FR: Donjons et trouffions. Fonte Touch: papycha.fr/quete-donjons-et-trouffions/"
+   },
+   {
+    "missao": "Maldição! (Frigost)",
+    "nivel": 160,
+    "nota": "Já está no bot. Não pede refazer o calabouço: um passo pega o Eco do Passado no Berço de Alma, zona que só abre depois de Royalmouth + Mansot Real."
+   },
+   {
+    "missao": "Uma piada lamacenta",
+    "nivel": 160,
+    "nota": "Ainda não está no bot (nível estimado). Não pede refazer o calabouço: pré-requisito é ter acesso às Lágrimas de Ouronigride, que exige já ter passado Royalmouth + Mansot Real + Ben. FR: Une blague vaseuse ? Fonte Touch: papycha.fr/quete-une-blague-vaseuse/"
+   }
+  ]
  },
  "tofu-real": {
   "aliases": [
@@ -821,9 +1443,12 @@
    "Chefe: Tofu Real, 30 PM; prender em canto/bloquear"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Última posição — vencer por último o monstro designado",
+   "Estátua — terminar cada turno na mesma casa em que o começou",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": []
  },
  "dragoeufs": {
   "aliases": [
@@ -836,9 +1461,18 @@
    "Chefe: Crocabulia; monstros invocam cascas"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Pegajoso — terminar o turno numa casa adjacente à de um aliado",
+   "Blitzkrieg — inimigo atacado deve ser eliminado antes do começo do turno dele",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Dofus Vulbis (drop, sem missão no Touch)",
+    "nivel": 180,
+    "nota": "Já está no bot como drop, não é missão: dropa da Crocabulia neste calabouço."
+   }
+  ]
  },
  "skeunk": {
   "aliases": [
@@ -853,9 +1487,23 @@
    "4 broches trocam pelo Dofus Kaliptus na saída"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Estátua — terminar cada turno na mesma casa em que o começou",
+   "Blitzkrieg — inimigo atacado deve ser eliminado antes do começo do turno dele",
+   "Duo — no máximo 2 personagens e em menos de 26 turnos"
   ],
-  "nota": "Sucesso especial ordem das bonecas é PC, não confirmado Touch."
+  "nota": "Sucesso especial ordem das bonecas é PC, não confirmado Touch.",
+  "missoes": [
+   {
+    "missao": "O caminho do guerreiro (Volta ao mundo em 27 calabouços)",
+    "nivel": 170,
+    "nota": "Já está no bot. Etapa 12/14 da Volta ao Mundo: pede fazer este calabouço (Esconderijo do Skeunk). Fonte Touch: papycha.fr/quete-la-voie-du-guerrier/"
+   },
+   {
+    "missao": "Dofus Kaliptus (recompensa do calabouço, sem missão)",
+    "nivel": 120,
+    "nota": "Ainda não está no bot e não é missão: no fim do Esconderijo do Skeunk dá pra pegar o Dofus Kaliptus falando com o Skeunk (equipa no nível 80). Fonte Touch: papycha.fr/repaire-de-skeunk/ e papycha.fr/les-dofus-sur-dofus-touch/"
+   }
+  ]
  },
  "mineroc": {
   "aliases": [
@@ -869,9 +1517,23 @@
    "Invulnerável corpo a corpo; dano de empurrão -5% resistência/turno — empurre e bata de longe"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Última posição — vencer o Guardião Crujakillian por último",
+   "Zumbi — usar só 1 PM por turno",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "O caminho do guerreiro (Volta ao mundo em 27 calabouços)",
+    "nivel": 170,
+    "nota": "Já está no bot. Etapa 12/14 da Volta ao Mundo: pede fazer este calabouço (Santuário Mineroc). Fonte Touch: papycha.fr/quete-la-voie-du-guerrier/"
+   },
+   {
+    "missao": "O guardião Crakillian",
+    "nivel": 130,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). FR: Le gardien Crakillian, série Atirar a primeira pedra: pede fazer o Santuário Mineroc e falar com o Guardião Crakillian no fim. Fonte Touch: papycha.fr/quete-le-gardien-crakillian/"
+   }
+  ]
  },
  "carvalho-mole": {
   "aliases": [
@@ -884,9 +1546,23 @@
    "Chefe: Carvalho Mole + Ramo Curandeiro e Invocador; bate Terra de longe tirando PA; buff a cada 4 turnos"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Liberdade — não retirar PM nem alcance dos adversários",
+   "Primeira posição — vencer o Carvalho Mole primeiro",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Chave nv.130, chefe 140."
+  "nota": "Chave nv.130, chefe 140.",
+  "missoes": [
+   {
+    "missao": "O caminho do guerreiro (Volta ao mundo em 27 calabouços)",
+    "nivel": 170,
+    "nota": "Já está no bot. Etapa 12/14 da Volta ao Mundo: pede fazer este calabouço (Calabouço do Carvalho Mole). Fonte Touch: papycha.fr/quete-la-voie-du-guerrier/"
+   },
+   {
+    "missao": "Dofus Turquesa (drop, sem missão no Touch)",
+    "nivel": 160,
+    "nota": "Já está no bot como drop, não é missão: dropa também do Carvalho Mole neste calabouço."
+   }
+  ]
  },
  "tynril": {
   "aliases": [
@@ -899,9 +1575,18 @@
    "Chefes: 4 Tynrils, um por elemento, resistentes exceto no fraco — leve 4 elementos"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Intocável — não perder PV nem energia",
+   "Zumbi — usar só 1 PM por turno",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Saída dá chave da Copa do Kimbo (160)."
+  "nota": "Saída dá chave da Copa do Kimbo (160).",
+  "missoes": [
+   {
+    "missao": "Truque de passe-passe",
+    "nivel": 140,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). Série Heróis de Pacotilha / Cerco aos calabouços (FR: Tour de passe-passe): Anne Ullaire entrega a chave e pede o Laboratório do Tynril. Fonte Touch: papycha.fr/succes-le-siege-des-donjons/"
+   }
+  ]
  },
  "mansot-real": {
   "aliases": [
@@ -914,9 +1599,38 @@
    "Chefe: Mansot Real, começa invulnerável; detalhe da janela de dano não verificado Touch"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Última posição — vencer o Mansot Real por último",
+   "Pegajoso — terminar o turno em casa adjacente a um aliado",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Com Royalmouth abre Berço de Alma."
+  "nota": "Com Royalmouth abre Berço de Alma.",
+  "missoes": [
+   {
+    "missao": "Os alegres da coroa",
+    "nivel": 140,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). FR: Les joyeux de la couronne: Waldos [-64,-55], pede fazer a Escavação do Mansot Real e entregar o Poiskaille Real dropado do chefe; libera o transporte frigostiano junto com Antiroyalista. Fonte Touch: papycha.fr/quete-les-joyeux-de-la-couronne/"
+   },
+   {
+    "missao": "Pesca em águas geladas",
+    "nivel": 140,
+    "nota": "Ainda não está no bot (nível estimado). FR: Pêche en eaux gelées: no fim pede recuperar um anel no calabouço do Mansot Real, vencendo o chefe. Fonte Touch: papycha.fr/quete-peche-en-eaux-gelees/"
+   },
+   {
+    "missao": "Calabouços e recrutas",
+    "nivel": 170,
+    "nota": "Ainda não está no bot (nível estimado: pede todos os calabouços de Frigost 1 e 2, da Estufa do Royalmouth à Antessala dos Gloursons; já feito antes valida sozinho). FR: Donjons et trouffions. Fonte Touch: papycha.fr/quete-donjons-et-trouffions/"
+   },
+   {
+    "missao": "Maldição! (Frigost)",
+    "nivel": 160,
+    "nota": "Já está no bot. Não pede refazer o calabouço: um passo pega o Eco do Passado no Berço de Alma, zona que só abre depois de Royalmouth + Mansot Real."
+   },
+   {
+    "missao": "Uma piada lamacenta",
+    "nivel": 160,
+    "nota": "Ainda não está no bot (nível estimado). Não pede refazer o calabouço: pré-requisito é ter acesso às Lágrimas de Ouronigride, que exige já ter passado Royalmouth + Mansot Real + Ben. FR: Une blague vaseuse ? Fonte Touch: papycha.fr/quete-une-blague-vaseuse/"
+   }
+  ]
  },
  "kanigroula": {
   "aliases": [
@@ -929,9 +1643,28 @@
    "Chefe: Kanigroula invulnerável enquanto invocações vivas; classes com invocações ajudam"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Primeira posição — vencer a Kanigroula primeiro",
+   "Mãos limpas — eliminar os adversários sem dano direto",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Nv.140 Touch (PC 160)."
+  "nota": "Nv.140 Touch (PC 160).",
+  "missoes": [
+   {
+    "missao": "O caminho do guerreiro (Volta ao mundo em 27 calabouços)",
+    "nivel": 170,
+    "nota": "Já está no bot. Etapa 12/14 da Volta ao Mundo: pede fazer este calabouço (Esconderijo da Kanigroula). Fonte Touch: papycha.fr/quete-la-voie-du-guerrier/"
+   },
+   {
+    "missao": "Kanigroula",
+    "nivel": 140,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). Série Atirar a primeira pedra (FR: Kanigroula): pede fazer o Esconderijo da Kanigroula inteiro e falar com ela no fim. Fonte Touch: papycha.fr/quete-kanigroula/"
+   },
+   {
+    "missao": "O quinto guardião",
+    "nivel": 140,
+    "nota": "Ainda não está no bot (nível estimado). FR: Le cinquième gardien: entra no Esconderijo da Kanigroula só até a primeira sala, passa a grade e luta com o carcereiro Kanig — dá pra fazer na mesma run da missão Kanigroula. Fonte Touch: papycha.fr/quete-le-cinquieme-gardien/"
+   }
+  ]
  },
  "longo-sono": {
   "aliases": [
@@ -944,9 +1677,23 @@
    "Chefe: Hell Mina invulnerável/Pesada até contador de fúria VI; bater no elemento atribuído sobe contador"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Primeira posição — vencer primeiro o monstro designado",
+   "Sobrevivente — nenhum aliado pode morrer",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": "Nível exibido 140 vs 150 confirmar."
+  "nota": "Nível exibido 140 vs 150 confirmar.",
+  "missoes": [
+   {
+    "missao": "A guardiã dos Polters",
+    "nivel": 45,
+    "nota": "Já está no bot (nível 45 registrado lá, estimado pela cadeia — conferir no jogo, pois o calabouço é nível 140). Segue a Mériana até o Túmulo do Longo Sono e luta contra a Hell Mina dentro do calabouço. Fonte Touch: papycha.fr/quete-la-gardienne-des-polters/"
+   },
+   {
+    "missao": "Dofus Esmeralda (drop, sem missão no Touch)",
+    "nivel": 140,
+    "nota": "Já está no bot como drop, não é missão: dropa da Hell Mina neste calabouço."
+   }
+  ]
  },
  "ben": {
   "aliases": [
@@ -960,9 +1707,28 @@
    "Chefe: Ben le Ripate invulnerável/Pesado; invoca Hamrack a cada 2 turnos; Hamrack colado usando habilidade o deixa vulnerável 5 turnos — guarde burst"
   ],
   "sucessos": [
-   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+   "Circulando — não retirar PM dos adversários",
+   "Estátua — terminar cada turno na mesma casa em que o começou",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
   ],
-  "nota": ""
+  "nota": "",
+  "missoes": [
+   {
+    "missao": "Dorme que tem bolo",
+    "nivel": 150,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). FR: Fais dodo, t'auras du gâteau: começa automaticamente ao falar com Fantômahawk na entrada, pede terminar o Naufrágio e matar o Ben; abre as Lágrimas de Ouronigride. Fonte Touch: papycha.fr/quete-fais-dodo-tauras-du-gateau/"
+   },
+   {
+    "missao": "Calabouços e recrutas",
+    "nivel": 170,
+    "nota": "Ainda não está no bot (nível estimado: pede todos os calabouços de Frigost 1 e 2, da Estufa do Royalmouth à Antessala dos Gloursons; já feito antes valida sozinho). FR: Donjons et trouffions. Fonte Touch: papycha.fr/quete-donjons-et-trouffions/"
+   },
+   {
+    "missao": "Uma piada lamacenta",
+    "nivel": 160,
+    "nota": "Ainda não está no bot (nível estimado). Não pede refazer o calabouço: pré-requisito é ter acesso às Lágrimas de Ouronigride, que exige já ter passado Royalmouth + Mansot Real + Ben. FR: Une blague vaseuse ? Fonte Touch: papycha.fr/quete-une-blague-vaseuse/"
+   }
+  ]
  },
  "ratos-castelo-amakna": {
   "aliases": [
@@ -976,8 +1742,661 @@
    "Tartaruga colorida colada nele e no atacante: -200% resistência do elemento dela adjacente 2 turnos; teleporta a cada 2 turnos"
   ],
   "sucessos": [
+   "Ousado — terminar o turno numa casa adjacente à de um adversário",
+   "Última posição — vencer por último o monstro designado",
+   "Duo — no máximo 2 personagens e em menos de 20 turnos"
+  ],
+  "nota": "Chaves parciais de Bonta/Brakmar.",
+  "missoes": [
+   {
+    "missao": "Volta de rins",
+    "nivel": 150,
+    "nota": "Ainda não está no bot (nível estimado pelo calabouço). Série Heróis de Pacotilha / Tornado dos calabouços (FR: Tour de rein, La tornade des donjons): Lorie Culère entrega a chave e pede o Calabouço dos Ratos do Castelo de Amakna. Fonte Touch: papycha.fr/succes-la-tornade-des-donjons/"
+   }
+  ]
+ },
+ "ilha-ascensao": {
+  "aliases": [
+   "Île de l'Ascension",
+   "Ascension",
+   "Ul'khan"
+  ],
+  "nome": "Ilha da Ascensão",
+  "nivel": 100,
+  "entrada": "[-73,-17]; missões de Orado começam em [-33,-11]",
+  "mecanica": [
+   "Chefes especiais: Mucane (andar 25) e Ul'Khan (andar 50 clássico / 100 pesadelo)",
+   "50 andares clássicos nv.100-200 (16 patamares de 3 andares + 2 de chefe especial); pesadelo nv.200-300 após fechar o clássico",
+   "Conteúdo PvM competitivo em trio, rotações periódicas; progresso salvo por patamar",
+   "Ul'Khan: Pesado/Enraizado, invoca Shushus nos turnos 1-3, rollback Shulshok no turno 4 reposiciona todos e o deixa invulnerável 4 turnos"
+  ],
+  "sucessos": [
    "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
   ],
-  "nota": "Chaves parciais de Bonta/Brakmar."
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1766522-ile-ascension-40-decide-givre ; https://papycha.fr/boss-ulkhan/"
+ },
+ "capela-inundada": {
+  "aliases": [
+   "La Chapelle inondée",
+   "Zombrute"
+  ],
+  "nome": "Capela Inundada",
+  "nivel": 160,
+  "entrada": "Cemitério de Bonta, falar com Milicien Paul Téron (coordenada não verificada)",
+  "mecanica": [
+   "Chefe: Zombrute, bate de perto, área Fogo ~2000 em círculo 2",
+   "Glifo Combat Rabord: terminar turno nele causa dano Água; matar monstro com Répit Temporaire esvazia a água (some o glifo)",
+   "Mortes buffam aliados (ex.: +3 Alcance ou +250 Potência conforme monstro) — ordem de abate importa"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/la-chapelle-inondee/ ; lista oficial TemporiX 151-190"
+ },
+ "kimbo": {
+  "aliases": [
+   "Canopée du Kimbo",
+   "Kimbo"
+  ],
+  "nome": "Copa do Kimbo",
+  "nivel": 160,
+  "entrada": "Folhagem da Árvore Hakam (Otomai), NPC Chachka; uma pessoa faz o caminho e teleporta o grupo",
+  "mecanica": [
+   "Chefe: Kimbo, invulnerável com 400% de resistência em todos os elementos",
+   "Limpe a sala sem bater no Kimbo nem no Discípulo (Discípulo mata no corpo a corpo)",
+   "Bater Terra/Água gera tabuleiro ímpar: fique nas casas pares em relação ao Discípulo; bater Fogo/Ar gera tabuleiro par: fique nas ímpares",
+   "Kimbo precisa começar o turno sobre um glifo para perder resistência no par de elementos escolhido; personagem que começa sobre glifo morre"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/canopee-du-kimbo/ (Touch, nv.160); Papycha cita Duo como possível, mas não lista os 2 desafios"
+ },
+ "obsidemon": {
+  "aliases": [
+   "Hypogée de l'Obsidiantre",
+   "Obsidiantre",
+   "Obsidemon"
+  ],
+  "nome": "Hipogeu do Obsidemon",
+  "nivel": 160,
+  "entrada": "[-71,-83] Lágrimas de Ouronigride (Frigost), NPC Lave Azza; exige ter vencido Ben, o Pirata",
+  "mecanica": [
+   "Chefe: Obsidemon (Obsidiantre), começa invulnerável",
+   "Para vulnerabilizar: um personagem (não invocação) precisa ser empurrado contra ele",
+   "Ele bate forte só em linha; não fique alinhado",
+   "Invoca Pougnette no turno 2; ela explode no 5º turno dela (turno 6) e mata quem estiver a mais de 8 de alcance — mantenha-a perto do grupo"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/lhypogee-de-lobsidiantre/ e https://papycha.fr/quete-lavomatique/ (Touch, nv.160)"
+ },
+ "minotot": {
+  "aliases": [
+   "Salle du Minotot",
+   "Minotot"
+  ],
+  "nome": "Sala do Minotot",
+  "nivel": 160,
+  "entrada": "[-42,-17] Ilha do Minotoror, NPC Lorkos, após vencer o Minotoror (nv.120) no labirinto",
+  "mecanica": [
+   "Chefe: Minotot, acompanhado de Minotoror, Deminobola e Mominotor, em sala única; drop do Dofus Púrpura",
+   "Parte do grupo mantém o Minotot longe enquanto o resto limpa os acompanhantes",
+   "Quem fica no corpo a corpo dele pode virar Tofu (0 PA/0 PM por 3 turnos, desenfeitiçável)",
+   "Cuidado com o Mominotor: atrai em linha e pode puxar alguém para perto do chefe"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-du-minotot/ e https://papycha.fr/quete-la-voie-du-guerrier/ (Touch, nv.160)"
+ },
+ "piramide-rei-skaille": {
+  "aliases": [
+   "Pyramide du Roi Skaille",
+   "Roi Skaille",
+   "Orado"
+  ],
+  "nome": "Pirâmide do Rei Skaille",
+  "nivel": 170,
+  "entrada": "[-73,-10], Cidade de Orado, falar com a Progênie de Araknas",
+  "mecanica": [
+   "Chefe: Rei Skaille; glifo de 2 de alcance ao redor intercepta dano dos monstros dentro dele",
+   "Bate em linha (Neutro/Terra sem linha de visão, Água empurrando 3); buffa +1 PA aliados",
+   "Monstros aplicam estado Presa: cada golpe sofrido com Presa gera sangramento Fogo acumulável"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/pyramide-du-roi-skaille/ ; https://papycha.fr/succes-la-tornade-des-donjons/"
+ },
+ "givrefoux": {
+  "aliases": [
+   "givrefoux",
+   "tengu givrefoux",
+   "antre givrefoux",
+   "toca givrefoux"
+  ],
+  "nome": "Toca dos Givrefoux",
+  "nivel": 170,
+  "entrada": "Frigost (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe: Tengu Givrefoux (confirmar no jogo)",
+   "Mecânica detalhada não verificada em fonte Touch — conferir no jogo"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Existência/faixa 151-190 na lista oficial Ankama Touch TemporiX; detalhes não verificados. fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1771532-temporix-exploits-recompenses"
+ },
+ "vale-da-dama-das-aguas": {
+  "aliases": [
+   "Vallée de la Dame des Eaux",
+   "Akwadala",
+   "Nagate"
+  ],
+  "nome": "Vale da Dama das Águas (Akwadala)",
+  "nivel": 170,
+  "entrada": "Akwadala, falar com Kyhuri (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe: Nagate",
+   "Fase 1: Nagate fica na cachoeira, invulnerável à distância e intercepta o dano dos Kwapa (+20% resist. neles); bata nos lacaios em área para baixar a vida dela",
+   "Abaixo de 60% dos PV ela sai da cachoeira (fase 2); matar Pepinos dá +100 de dano a ela",
+   "Fase 2: tsunami em 7 turnos mata todos os jogadores; cada monstro morto na fase 2 dá -7% de resist. nela (e +100 de dano)",
+   "Kwapa abaixo de 30% dos PV geram glifo que buffa monstros e debuffa jogadores (pesanteur)"
+  ],
+  "sucessos": [
+   "Dernier (Último) — derrotar Nagate por último",
+   "Hardi (Atrevido) — terminar o turno colado num inimigo (Kwamouraï é o alvo ideal)",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/valee-de-la-dame-des-eaux/ ; nível real no Touch é 170, não 140"
+ },
+ "korriandre": {
+  "aliases": [
+   "Antre du Korriandre",
+   "Korriandre"
+  ],
+  "nome": "Antro do Korriandre",
+  "nivel": 180,
+  "entrada": "[-73,-69] Floresta Petrificada (Frigost 2), NPC Sylvie Barbe; exige ter vencido Tengu Givrefoux",
+  "mecanica": [
+   "Chefe: Korriandre, vulnerável desde o início — mate primeiro, pois ressuscita os monstros mortos",
+   "Cada personagem deixa um glifo-cogumelo mortal na casa onde joga: começar ou terminar o turno sobre ele é morte instantânea",
+   "Ele atrai em linha, rouba vida e bate mais forte conforme perde PV; invoca Sporakne a cada 4 turnos",
+   "Não bata na Mérulette à distância sem plano: ela devolve todos às casas iniciais e deixa o grupo incurável por 1 turno"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/antre-du-korriandre/ e https://papycha.fr/quete-sans-ma-barbe-quelle-barbe/ (Touch, nv.180)"
+ },
+ "kralamoure-gigante": {
+  "aliases": [
+   "Antre du Kralamoure Géant",
+   "Kralamoure"
+  ],
+  "nome": "Antro do Kralamoure Gigante",
+  "nivel": 180,
+  "entrada": "[-60,-8], Turfeira Fétida, Otomai; sem chave: abertura coletiva",
+  "mecanica": [
+   "Chefe: Kralamoure Gigante, 900% resistência em tudo, imóvel, só bate com linha de visão",
+   "Abertura: 48 personagens nas lajes de 4 salas de Otomai + 1 na laje da entrada; porta aberta ~40 min",
+   "Vulnerabilidade via tentáculos invocados ao ser atingido por elemento (detalhe fino confirmar no Touch)"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/donjons/ (nv.180); abertura/mecânica via fontes não-Papycha — confirmar no jogo; fora da lista TemporiX"
+ },
+ "atelier-do-tanukoui-san": {
+  "aliases": [
+   "Atelier du Tanukouï San",
+   "Terrdala",
+   "Tanukouï San"
+  ],
+  "nome": "Ateliê do Tanukouï San (Terrdala)",
+  "nivel": 180,
+  "entrada": "Terrdala, falar com Tanugu Asuo (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Ciclo de olaria dos Tanuki: Modelagem (70% resist. à distância) → bater Água → Umedecimento (tira linha de visão) → bater Fogo → Cozimento (cura recebida x150%) → bater Ar → Secagem (invulnerável) → bater Terra; também avança no início do turno deles",
+   "Mate o Lolojiki rápido: ele invoca 4 jarros que taclam forte (100) e viram 'bêbados' móveis",
+   "Chefe aplica Teinture: dano de jarro vira morte instantânea; ele transforma jarro em General de terracota que intercepta o dano dele e mata colado quem está com Teinture",
+   "Limitar deslocamento é a chave; Feca/Enutrof ajudam"
+  ],
+  "sucessos": [
+   "Nomade (Nômade) — mover-se todo turno (dica: matar Lolojiki e depois Shinibaru para liberar o mapa)",
+   "Blitzkrieg — vencer rápido (dica: posicionar jarros bêbados perto dos inimigos para baixar os PV máx. deles)",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-tanukoui-san/"
+ },
+ "ougah": {
+  "aliases": [
+   "Donjon Fungus",
+   "Ougah",
+   "Ugah"
+  ],
+  "nome": "Calabouço Fungus (Ugah)",
+  "nivel": 180,
+  "entrada": "[-14,33], NPC Ernesto Rouste (teleporta o grupo)",
+  "mecanica": [
+   "Chefe: Ugah (Ougah), alcance ~10 modificável, dano em área de Fogo muito alto e venenos acumuláveis",
+   "Invoca até 6 monstros do calabouço, sem linha de visão, e buffa aliados/invocações",
+   "Alucinação: em turnos alternados após receber dano, cada golpe nele cura 5000 PV — desenfeitice ou pare de bater",
+   "Leve proteção, cura, retirada de alcance e desenfeitiço; mate rápido antes de venenos e invocações dominarem"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-fungus/ (Touch, nv.180); nome francês Ougah"
+ },
+ "bworker": {
+  "aliases": [
+   "Donjon du Bworker",
+   "Grotte du Bworker",
+   "Bworker"
+  ],
+  "nome": "Calabouço do Bworker",
+  "nivel": 180,
+  "entrada": "Gisgoul / Terras de Sidimote, NPC Bworkie",
+  "mecanica": [
+   "Chefe: Bworker, só bate no corpo a corpo mas com dano altíssimo e 9 PM — mate rápido antes de ele chegar ao grupo",
+   "Dano Neutro varia com a vida dele: uma pancada forte com vida cheia, outra forte com vida baixa; empurra 4 casas",
+   "Fraqueza em Ar; resiste bem a Terra e Fogo",
+   "Cuidado com o Sacrifício do Cybwork e a Reconstituição da Mama Bwork"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-du-bworker/ (Touch, nv.180)"
+ },
+ "casa-papa-nowel": {
+  "aliases": [
+   "La maison du Papa Nowel",
+   "Père Fwetar"
+  ],
+  "nome": "Casa do Papai Nowel",
+  "nivel": 180,
+  "entrada": "[-34,-89], Taiga de Nowel, falar com Hector Nowel; só no evento de Nowel",
+  "mecanica": [
+   "Chefe: Pai Fwetar; mata instantaneamente no corpo a corpo, atrai até 4 em linha, bate 8-20 sem linha de visão",
+   "Turno 1 e a cada 3 invoca Poutch que vira chefe antigo (Papatudo Real, Dragão Porco, Dark Vlad, Minotoror ou Meulou)",
+   "Manter longe num canto empurrando todo turno; matar/bloquear a Pelúcia Wabbit que cura ~900-1000 3x/turno"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/la-maison-du-papa-nowel/"
+ },
+ "cavernas-nutrizes": {
+  "aliases": [
+   "cavernes nourricieres",
+   "cavernas nutrizes",
+   "nutrizes"
+  ],
+  "nome": "Cavernas Nutrizes",
+  "nivel": 190,
+  "entrada": "Frigost (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Calabouço de Frigost na faixa 151-190 da lista oficial Touch",
+   "Mecânica/chefe não verificados em fonte Touch — conferir no jogo"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Nível 190 conforme varredura Papycha/TemporiX da frente 3; detalhes não verificados. fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1771532-temporix-exploits-recompenses"
+ },
+ "kolosso": {
+  "aliases": [
+   "Cavernes du Kolosso",
+   "Kolosso"
+  ],
+  "nome": "Cavernas do Kolosso",
+  "nivel": 190,
+  "entrada": "Presas de Vidro (Frigost 2), NPC Professor Xa",
+  "mecanica": [
+   "Chefes: Kolosso + Professor Xa; Kolosso começa invulnerável",
+   "Para vulnerabilizar o Kolosso: uma invocação aliada precisa bater nele",
+   "Professor Xa aplica -10000 de cura permanente (invocações não afetadas), retira PA e ressuscita o último monstro morto a cada 3 turnos com 25% dos PV",
+   "Ao morrer, Xa dá +500 de dano aos monstros restantes; elimine ressuscitados na hora e mantenha Kolosso longe do grupo e dos monstros"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/cavernes-du-kolosso/ (Touch, nv.190)"
+ },
+ "cratera-minus": {
+  "aliases": [
+   "Cratère Minus",
+   "Grozilla",
+   "Grasmera"
+  ],
+  "nome": "Cratera Minus (Grozilla e Grasmera)",
+  "nivel": 190,
+  "entrada": "[-51,40], Vulkania, mostrar passaporte a G.O. Cortek; só no evento de Vulkania, 1x/dia",
+  "mecanica": [
+   "Chefes: Grozilla e Grasmera (versão normal nv.190; versões 40/90/140 existem)",
+   "Pré-req: missão Cratera de Admissão + antro aberto pelo servidor; sem chave, sem teleporte de grupo",
+   "Grasmera invoca Krokille 1x/turno e atrai; turnos 5/10/15... entram em Massa Crítica"
+  ],
+  "sucessos": [
+   "Crono — vencer em menos de 9 turnos (versão normal)",
+   "Zumbi — usar só 1 PM por turno",
+   "Ousado — terminar cada turno colado num inimigo",
+   "Duo — no máximo 2 personagens e menos de 20 turnos"
+  ],
+  "nota": "fonte: https://papycha.fr/cratere-minus/"
+ },
+ "fabrica-de-foux-de-artificio": {
+  "aliases": [
+   "Fabrique de Foux d'artifice",
+   "Feudala",
+   "Founoroshi"
+  ],
+  "nome": "Fábrica de Foux de Artifício (Feudala)",
+  "nivel": 190,
+  "entrada": "Feudala, falar com Hinaba (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe: Founoroshi",
+   "Firefoux começam invulneráveis; no turno do Founoroshi cada jogador acende uma lanterna-bomba que explode após 1 turno em cruz de 3 casas",
+   "Explosão tira a invulnerabilidade dos Firefoux próximos (mas dá +400 Potência por 1 turno); lanterna atingida por outra explode curando aliados (reação em cadeia)",
+   "Evitar lanternas alinhadas/coladas; posicionar para explodir junto aos inimigos e só então bater",
+   "Founoroshi volta a ficar invulnerável todo turno se não tiver estado Fogo (explosão de lanterna aplica por 2 turnos); muito móvel, use erosão nos turnos sem dano"
+  ],
+  "sucessos": [
+   "Dernier (Último) — derrotar Founoroshi por último",
+   "Anachorète (Anacoreta) — vencer sem aliado/invocação (lanternas contam como aliadas, cuidado)",
+   "Duo — vencer com no máximo 2 personagens (só o 2º jogador causa dano; atenção à iniciativa)"
+  ],
+  "nota": "fonte: https://papycha.fr/fabrique-de-foux-dartifice/"
+ },
+ "mina-sakai": {
+  "aliases": [
+   "mine de sakai",
+   "mina de sakai",
+   "grolloum",
+   "grohlum"
+  ],
+  "nome": "Mina de Sakaï",
+  "nivel": 190,
+  "entrada": "Ilha de Sakaï, Frigost (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe: Grolloum (confirmar grafia/mecânica no jogo)",
+   "Mecânica detalhada não verificada em fonte Touch — conferir no jogo"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "Existência/faixa na lista oficial Ankama Touch TemporiX; detalhes não verificados. fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1771532-temporix-exploits-recompenses"
+ },
+ "glourso-celeste": {
+  "aliases": [
+   "Antichambre des Gloursons",
+   "Glourséleste"
+  ],
+  "nome": "Antecâmara dos Glursos (Glourso Celeste)",
+  "nivel": 200,
+  "entrada": "Colmeia dos Glursos, Monte Torrideau (Frigost 2), NPC Willy La Bille (teleporta o grupo)",
+  "mecanica": [
+   "Chefe: Glourso Celeste (Glourséleste), invulnerável; bate mais forte conforme perde PV e ressuscita aliados a cada retirada de PA/PM/alcance ou tentativa de empurrar/atrai-lo",
+   "Cada jogador precisa bater nele no corpo a corpo para vulnerabilizá-lo só durante o próprio turno; o primeiro golpe não causa dano, use o feitiço mais barato ou arma multilinha",
+   "Dano de empurrão na sala é multiplicado: ser projetado contra obstáculo mata na hora (Glourmand empurra 2, chefe empurra 4 ao ser batido no corpo a corpo)",
+   "Vencer libera o acesso a Frigost 3"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/antichambre-des-gloursons/ (Touch, nv.200 na lista Papycha)"
+ },
+ "bambusal-da-damadrya": {
+  "aliases": [
+   "Bambusaie de Damadrya",
+   "Plantala",
+   "Damadrya"
+  ],
+  "nome": "Bambusal da Damadrya (Plantala)",
+  "nivel": 200,
+  "entrada": "Plantala, falar com Bulbi (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe: Damadrya",
+   "Damadrya cercada por glifo preto (mata quem entra) e glifo azul (proteção fásica por 1 turno)",
+   "Fase 1: bater 6 vezes nela (3 últimos golpes de dentro do glifo azul), virar 'folha' (-1800 vitalidade, imune ao glifo preto) e dar o 7º golpe colado; quem não estiver em proteção fásica morre; ela fica vulnerável por 4 turnos",
+   "Bater colado nela mata quem não estiver em proteção fásica; cada golpe nela atrai todas as entidades 1 casa (cenoura/Cawotte bloqueia a atração)",
+   "Fase 2: ela ganha 3 PM e novos golpes; monstros mortos retiram PM em linha/diagonal"
+  ],
+  "sucessos": [
+   "Premier (Damadrya) — derrotar Damadrya primeiro",
+   "Anachorète (Anacoreta) — vencer sem aliado/invocação (sem cenouras para se esconder)",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-de-damadrya/ ; variante espanhola do Papycha lista Hardi em vez de Anachorète — confirmar na tela de sucessos"
+ },
+ "conde-harebourg": {
+  "aliases": [
+   "Donjon du Comte Harebourg",
+   "Comte Harebourg"
+  ],
+  "nome": "Calabouço do Conde Harebourg",
+  "nivel": 200,
+  "entrada": "Topo da Torre da Clepsidra (pé da torre em [-62,-79], Frigost 3), NPC Dorléans; exige ter vencido Nileza, Sylargh, Klime e Missiz Frizz",
+  "mecanica": [
+   "Chefe: Conde Harebourg, invulnerável; na sala de transição dá para escolher enfrentá-lo sozinho ou acompanhado de um dos 4 mestres",
+   "Confusão: a mira dos feitiços gira conforme seu % de PV no início do turno (91-100%: 1/4 horário; 75-90%: 1/4 anti-horário; 46-74%: meia-volta; 31-45%: 1/4 anti-horário; 1-30%: 1/4 horário); bater no corpo a corpo adiciona confusão por linha de dano",
+   "Só vulnerabiliza em turno par: bata nele para teleportá-lo sobre um aliado ou monstro, trocando de posição com ele, por 1 turno",
+   "Glifo em cruz que ele deixa mata quem começar o turno nele (exceto casa central); se alguém terminar em parede/buraco após o teleporte, o grupo todo morre"
+  ],
+  "sucessos": [
+   "Versátil — desafio Versátil: não repetir a mesma ação no mesmo turno",
+   "Estátua — desafio Estátua: não se mover (ver condição exata na tela de sucessos)",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-du-comte-harebourg/ e https://papycha.fr/quete-chaud-et-froid/ (Touch, nv.200)"
+ },
+ "coracao-elemental-de-pandala": {
+  "aliases": [
+   "Cœur élémentaire de Pandala",
+   "Pandala"
+  ],
+  "nome": "Coração Elemental de Pandala",
+  "nivel": 200,
+  "entrada": "Vilarejo de Pandala, falar com Etsicroxe; só 1 entrada por dia e só de segunda a quinta (elemento muda por dia) ou no 3º fim de semana do mês (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Elemento do dia: segunda Ar, terça Fogo, quarta Água, quinta Terra; fechado no resto da semana",
+   "Chefe invoca 4 corações elementais: ficar em linha/diagonal de um coração e levar golpe = morte instantânea (alinhamento infeliz)",
+   "Para destravar: chefe precisa terminar o turno a 2 casas do coração do elemento dele (corações trocam de posição em ciclo a partir do turno 2); vulnerável por 2 turnos",
+   "Bater num coração no elemento dele move o chefe 4 casas na direção do coração; Golem com 15 PA destrava golpe que mata de perto"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/coeur-elementaire-de-pandala/ ; página não lista sucessos"
+ },
+ "dojo-do-vento": {
+  "aliases": [
+   "Dojo du Vent",
+   "Aerdala",
+   "Hanshi",
+   "Shihan"
+  ],
+  "nome": "Dojo do Vento (Aerdala)",
+  "nivel": 200,
+  "entrada": "Aerdala, falar com Deshi (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe:s Hanshi e Shihan",
+   "Hanshi e Shihan são invulneráveis e compartilham o dano recebido",
+   "Subir Wukin do Hanshi a 10 libera bater na Shihan; subir Wukang da Shihan a 10 libera bater no Hanshi (nenhum sobe a própria barra sozinho)",
+   "Se matar um chefe, não dá mais para tirar a invulnerabilidade do outro: só bata quando os dois estiverem vulneráveis e termine o segundo rápido",
+   "Limpe os Kozaru antes e junte os chefes para compartilharem Wukin/Wukang"
+  ],
+  "sucessos": [
+   "Premier (Shihan) — derrotar Shihan primeiro",
+   "Pusillanime (Pusilânime) — não terminar o turno colado num inimigo",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/dojo-du-vent/"
+ },
+ "dedalo": {
+  "aliases": [
+   "Le Dédale",
+   "Dédale",
+   "Dofus Ébène"
+  ],
+  "nome": "Dédalo (Dofus Ébano)",
+  "nivel": 200,
+  "entrada": "[-24,-24], coração do Monte Neselite (devblog cita [-24,-22] — confirmar no jogo); só nv.200, 1-2 jogadores",
+  "mecanica": [
+   "Sem chefe único: roguelite procedural, 7 profundidades, biomas/gardiões variados",
+   "Entrada gratuita e ilimitada na versão 1.0 (1.73)",
+   "Cadeia do Dofus Ébano: 2ª parte exige sucesso 'À l'ombre, depuis trop longtemps' (pré-req nv.180); Ébano = +10% dano indireto (veneno/bomba/armadilha/glifo)"
+  ],
+  "sucessos": [
+   "Terminar as 7 profundidades do Dédalo",
+   "Vencer Guardiões na profundidade 5 certo número de vezes",
+   "Vencer 100 monstros no Dédalo"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1770318-dedale-ligne ; https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1769710-dedale"
+ },
+ "missiz-frizz": {
+  "aliases": [
+   "Forgefroide de Missiz Frizz",
+   "Missiz Frizz"
+  ],
+  "nome": "Forjafria de Missiz Frizz",
+  "nivel": 200,
+  "entrada": "[-70,-81] Frigost 3; exige ter vencido o Glourso Celeste",
+  "mecanica": [
+   "Chefe: Missiz Frizz; todos os monstros da sala começam invulneráveis",
+   "No início do turno cada jogador cria glifos de neve ao redor: pisar neles desloca 1 casa para fora e gera empurrão em cadeia em linha/diagonal até 6 de alcance",
+   "Monstro deslocado pelo empurrão em cadeia fica vulnerável por 1 turno; empurrão direto em monstro cura ele, e dano de empurrão direto mata jogador",
+   "Ao bater na Missiz, quem estiver em linha/diagonal até 6 é atraído ao corpo a corpo dela e fica Congelado; Sram com Armadilha Repulsiva facilita vulnerabilizar todo turno"
+  ],
+  "sucessos": [
+   "Nômade — desafio Nômade (ver condição exata na tela de sucessos)",
+   "Colante — desafio Colante: terminar o turno colado a um aliado, dominando os glifos de neve",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/forgefroide-de-missiz-frizz/ e https://papycha.fr/quete-le-tour-de-guet/ (Touch, nv.200)"
+ },
+ "goulden-palace": {
+  "aliases": [
+   "Goulden Palace",
+   "Délégoule du Personnel"
+  ],
+  "nome": "Goulden Palace",
+  "nivel": 200,
+  "entrada": "[22,6], Platô Rífico (Ilhota Rífica, evento Halouine), falar com Ra's Al Goule; acesso à ilha via Marco Côtier [14,14]",
+  "mecanica": [
+   "Chefe: Delegoule do Pessoal, só corpo a corpo, dano Neutro altíssimo; sala única",
+   "Marcha das Goules: no início do turno de cada monstro, aliados colados ganham 2 PM, 150 Potência e cura ~900",
+   "Matar primeiro Gouleton e as duas Goulvernantes; remoção de PM e Pesantez no chefe ajudam"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://papycha.fr/goulden-palace/ ; https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772015-fin-temporix-debut-nouvelle-aventure"
+ },
+ "laboratorio-secreto-amakna": {
+  "aliases": [
+   "Laboratoire secret du château d'Amakna"
+  ],
+  "nome": "Laboratório Secreto do Castelo de Amakna",
+  "nivel": 200,
+  "entrada": "[6,-8], subterrâneos do Castelo de Amakna; evento temporário (~2 semanas), sem chave",
+  "mecanica": [
+   "Sem chefe fixo: 3 salas independentes, grupos de 3-4 réplicas de guardiões de calabouço no nível original",
+   "Até 5 jogadores; faixas 50-100 / 100-150 / 150-190 / 190-200 conforme edição",
+   "Recompensa: 20 cupons de animação comunitária por sala (1x por conta/servidor)"
+  ],
+  "sucessos": [
+   "sucessos não verificados no Touch — confirmar na tela de sucessos do jogo"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1756577-laboratoire-secret-chateau-amakna"
+ },
+ "nileza": {
+  "aliases": [
+   "Laboratoire de Nileza",
+   "Nileza"
+  ],
+  "nome": "Laboratório de Nileza",
+  "nivel": 200,
+  "entrada": "[-61,-74] Jardins de Inverno, Frigost 3; exige ter vencido o Glourso Celeste",
+  "mecanica": [
+   "Chefe: Nileza, invulnerável; vulnerabiliza ao sofrer dano de empurrão (empurrões sem dano, como Libertação, ajudam a posicionar)",
+   "Bater nele à distância troca sua posição com a dele e reflete dano em área ao redor da casa de chegada; bater no corpo a corpo evita teleporte indesejado",
+   "Terminar o turno a menos de 3 casas em linha de um aliado mata esse aliado; terminar a mais de 9 casas de um aliado também mata",
+   "Nos turnos pares o limite de distância do Nileza aperta (9, depois 7, depois 5); do turno 9 em diante, ficar longe demais deixa o grupo incurável"
+  ],
+  "sucessos": [
+   "Último — desafio Último: deixar o Nileza por último",
+   "Pusilânime — desafio Pusilânime: não terminar o turno colado a um inimigo",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/laboratoire-de-nileza/ e https://papycha.fr/quete-le-tour-de-guet/ (Touch, nv.200)"
+ },
+ "klime": {
+  "aliases": [
+   "Salons privés de Klime",
+   "Klime"
+  ],
+  "nome": "Salões Privados de Klime",
+  "nivel": 200,
+  "entrada": "[-63,-86] Frigost 3, NPC Domie Natrix; exige ter vencido o Glourso Celeste",
+  "mecanica": [
+   "Chefe: Klime, invulnerável; para vulnerabilizar, empurre um aliado contra ele (empurrar o Klime contra aliado não funciona)",
+   "Do turno 3 em diante, cada monstro deixa um glifo na casa onde começa o turno (dura 2 turnos, some se o monstro morrer); terminar o turno sobre glifo renova a Pele Lisa que protege da morte instantânea",
+   "Klime só entra no sistema de glifos a partir do turno 5; quem jogar depois de um monstro precisa estar com Pele Lisa quando ele rejogar, senão morre",
+   "Klime bate muito mais forte conforme perde PV: ou mate em um turno após vulnerabilizar, ou jogue na erosão curando ele a cada turno"
+  ],
+  "sucessos": [
+   "Nômade — desafio Nômade (ver condição exata na tela de sucessos)",
+   "Pusilânime — desafio Pusilânime: não terminar o turno colado a um inimigo",
+   "Duo — vencer com no máximo 2 personagens (Pandawa tanque + curandeiro)"
+  ],
+  "nota": "fonte: https://papycha.fr/salons-prives-de-klime/ e https://papycha.fr/quete-le-tour-de-guet/ (Touch, nv.200)"
+ },
+ "santuario-das-almas-perdidas": {
+  "aliases": [
+   "Sanctuaire des âmes Égarées",
+   "Grobe",
+   "Katamashii"
+  ],
+  "nome": "Santuário das Almas Perdidas (Grobe)",
+  "nivel": 200,
+  "entrada": "Ilha de Grobe (plano astral), falar com o Guardião do santuário (coordenada não verificada em fonte Touch)",
+  "mecanica": [
+   "Chefe: Katamashii",
+   "Todos os monstros começam invulneráveis; deslocar um monstro aplica Ressonância/Dissonância em linha/diagonal conforme o plano (material/astral)",
+   "Para destravar o chefe, ele precisa passar pela Ressonância de cada monstro/chama sem entrar em Dissonância",
+   "Monstro morto vira chama (sem dano) que serve para destravar; Katamashii troca de lugar com chama e ganha 1100 de escudo",
+   "Limpe os monstros antes (Onirakam primeiro) ou mate o chefe primeiro (destrava mais fácil, luta mais dura)"
+  ],
+  "sucessos": [
+   "Mains propres (Mãos limpas) — finalizar os monstros só com dano indireto (veneno, armadilha, glifo, muro de bombas)",
+   "Hardi (Atrevido) — terminar o turno colado num inimigo (mais fácil em trio, colar no Kaonashi)",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-sanctuaire-des-ames-egarees/"
+ },
+ "sylargh": {
+  "aliases": [
+   "Transporteur de Sylargh",
+   "Sylargh"
+  ],
+  "nome": "Transportador de Sylargh",
+  "nivel": 200,
+  "entrada": "[-53,-84] Frigost 3, NPC Hiroze; exige ter vencido o Glourso Celeste",
+  "mecanica": [
+   "Chefe: Sylargh, começa invulnerável; monstros mortos voltam como zumbis com 20% dos PV, imóveis e inativos no primeiro turno",
+   "Ao morrer, o zumbi explode em área e mata na hora quem estiver com mais de 89% dos PV — jogue com PV em % visível",
+   "Para vulnerabilizar o Sylargh: mate um zumbi entre 5 e 10 de alcance dele",
+   "Retirada de PM (Cra, Enutrof, Sadida) é muito recomendada para controlar a horda de zumbis"
+  ],
+  "sucessos": [
+   "Bárbaro — desafio Bárbaro, inclusive nos zumbis: só dano de arma (arma à distância ajuda)",
+   "Anacoreta — desafio Anacoreta: não terminar o turno ao lado de aliado",
+   "Duo — vencer com no máximo 2 personagens"
+  ],
+  "nota": "fonte: https://papycha.fr/transporteur-de-sylargh/ e https://papycha.fr/quete-le-tour-de-guet/ (Touch, nv.200)"
  }
 }
