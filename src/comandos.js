@@ -1,0 +1,275 @@
+'use strict';
+const profissoes = require('../data/profissoes.json');
+const calaboucos = require('../data/calaboucos.json');
+const missoes = require('../data/missoes.json');
+const rotas = require('../data/rotas.json');
+const { almanax } = require('./almanax');
+const { tratarMidia } = require('./midia');
+const { tratarJogos } = require('./jogos');
+const { tratarDesafios } = require('./desafios');
+const { tratarAlmaHero } = require('./almahero');
+const { tratarPerfil } = require('./perfil');
+const { tratarConversa } = require('./conversa');
+
+const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+
+function buscar(dicionario, termo) {
+  const t = norm(termo);
+  if (!t) return null;
+  for (const item of Object.values(dicionario)) {
+    if (norm(item.nome) === t || (item.aliases || []).some((a) => norm(a) === t)) return item;
+  }
+  for (const item of Object.values(dicionario)) {
+    if (norm(item.nome).includes(t) || (item.aliases || []).some((a) => norm(a).includes(t) || t.includes(norm(a)))) return item;
+  }
+  return null;
+}
+const lista = (d) => Object.values(d).map((i) => i.nome).join(', ');
+
+const MENU = `╔══════════════════════╗
+   🦉 *FÊNIX BOT — DOFUS TOUCH*
+╚══════════════════════╝
+Oi, aventureiro! Digita o comando:
+
+📅 *TODO DIA*
+!almanax → bônus e oferenda de hoje
+!almanax amanha → o de amanhã
+!evento → eventos ativos e prazos
+
+👤 *PERFIL* (até 5 personagens)
+!registrar nome_classe_lvl → nova ficha, ex.: !registrar Hikary-Chan_osamodas_185
+!personagens → tuas fichas (!principal <nº> troca o principal ⭐)
+!atualizar perfil → guiado: nível, set, kamas 💰 e Almanax (+10 kamenis 🪙)
+!kamas 1 210393 / !set 1 Minotot → atalhos por ficha (kamas = total que a ficha tem)
+/perfil → consulta: fichas, kamenis 🪙, AlmaHero 🤝, desafio do dia
+
+🗺️ *MISSÕES E ROTAS*
+!missao → lista TODAS as missões
+!missao <nome> → passo a passo
+!rota <nível> → o que fazer nesse nível
+
+🏰 *CALABOUÇOS*
+!calabouco <nome> → salas e mecânica
+!sucesso <nome> → sucessos da masmorra
+
+🛠️ *PROFISSÕES*
+!profissoes → lista todas
+!profissao <nome> → como pegar
+!upar <profissão> <nível> → plano da faixa de 10
+
+🏅 *DESAFIOS DIÁRIOS*
+!desafio <teu nível> → desafio de masmorra do dia (vira às 19h)
+!entregar → manda junto com o print (legenda)
+!premios → tabela de prêmios no Dofus
+!resgatar <número> → troca kamenis 🪙 por prêmio
+
+🤝 *ALMAHERO — quem ajuda ganha*
+!ajudou @pessoa <tipo> → registra quem te ajudou
+!almahero → teu saldo e título
+!almahero tabela → valores por tipo de ajuda
+!almahero top → ranking de quem mais ajuda
+
+💬 *CONVERSA*
+!conversa on/off → (só ADM do grupo) liga/desliga o papo comigo
+ligado: termina chamando *fênix?.* que eu respondo
+
+🎵 *MÍDIA*
+!musica <nome> → busca e confirma antes de baixar MP3
+!video <link> → baixa vídeo (YouTube/Instagram/TikTok)
+
+👑 *LÍDER* (só quem tem o cargo; líder supremo pode tudo)
+!aprovacoes → tudo que espera aprovação
+
+🎮 *JOGOS*
+!ppt pedra → desafia o grupo (!ppt bot pedra = contra mim)
+!sorteio a, b, c → sorteia (!sorteio grupo / numero 1 100)
+!forca → forca em grupo (!forca <letra>)
+!quiz → pergunta valendo kamenis 🪙
+!numero → adivinhe de 1 a 100
+!dado <aposta> → dado valendo kamenis 🪙
+!placar → ranking de kamenis 🪙
+!jogos on/off → (só ADM do grupo) liga/desliga os jogos
+
+ℹ️ !ajuda → como usar os comandos`;
+
+const AJUDA = `ℹ️ *Como usar*
+• !menu — todos os comandos
+• !almanax / !almanax amanha
+• !profissao cacador — como pegar + regras
+• !upar cacador 50 — plano da faixa 50→60 (de 10 em 10)
+• !missao — lista todas as missões por nível
+• !calabouco skeunk — mecânica da masmorra
+• !sucesso skeunk — sucessos dela
+• !missao bambeli — passo a passo
+• !rota 120 — o que fazer no nível 120
+• !musica <nome> — escolhe o número e baixa o MP3
+• !video <link> — baixa o vídeo do link
+• !ppt pedra / !sorteio / !forca / !quiz / !numero / !dado / !placar — jogos
+• !desafio 100 — desafio do dia pra tua faixa; entrega o print com legenda !entregar
+• !premios / !resgatar 1 — troca kamenis 🪙 por prêmio no jogo
+• !ajudou @amigo masmorra — registra quem te ajudou (líder aprova e credita AlmaHero 🤝)
+• !almahero / !almahero tabela / !almahero top — saldo, valores e ranking de ajuda
+• !aprovacoes — (só líder 👑) lista única de entregas, resgates e ajudas pendentes, com o comando de aprovar/recusar de cada um
+• !registrar nome_classe_lvl — cria uma ficha de personagem (até 5 por pessoa; ex.: !registrar Hikary-Chan_osamodas_185)
+• !personagens — lista tuas fichas; !principal <número> escolhe o principal ⭐; !apagar personagem <número> apaga uma (pede confirmação)
+• !atualizar perfil — atualização do dia guiada, pergunta em sequência: subiu de nível? trocou de set? quantas kamas você tem? (opcional) fez o Almanax? (pular pula; no fim +10 kamenis 🪙 uma vez por dia e resumo). Atalhos: !atualizar perfil <número> <novo_nível>, !kamas <número> <quantidade> (50k, 1.5kk, 2.314.041), !set <número> <nome do set>
+• /perfil (ou !perfil) — só consulta: fichas, kamenis 🪙, AlmaHero 🤝, desafio do dia e Almanax feito ou não
+• !jogos on / !jogos off / !jogos status — (só ADM do grupo ou líder 👑) liga/desliga os jogos da conversa
+• !conversa on / !conversa off / !conversa status — (só ADM do grupo ou líder 👑) liga/desliga o modo conversa; ligado, eu só respondo quando me chamam no fim da mensagem com fênix?. (com ou sem acento), ex.: "como consigo o item asas de scarafolhas vermelho fênix?." — sem meu nome no fim, fico quieto
+Sem acento e maiúscula funciona igual. 😉`;
+
+function fmtProfissao(p) {
+  let r = `🛠️ *${p.nome}* (${p.tipo})`;
+  if (p.comoPegar) r += `\n\n*Como pegar:*\n` + p.comoPegar.map((s, i) => `${i + 1}. ${s}`).join('\n');
+  if (p.regras) r += `\n\n*Regras:*\n` + p.regras.map((s) => `• ${s}`).join('\n');
+  if (p.resumo) r += `\n${p.resumo}`;
+  if (p.faixas && p.faixas.length) r += `\n\nPra rota de up: *!upar ${norm(p.nome)} <teu nível>*`;
+  if (p.nota) r += `\n\n_${p.nota}_`;
+  return r;
+}
+
+function fmtUpar(p, nivel) {
+  if (!p.faixas || !p.faixas.length) return `🛠️ *${p.nome}*: rota de up detalhada entra na Fase 2.\n${p.resumo || ''}`;
+  const n = parseInt(nivel, 10);
+  if (!n || n < 1) return `Uso: !upar ${norm(p.nome)} <teu nível> — ex.: !upar ${norm(p.nome)} 50`;
+  if (n >= 100) return `🏆 *${p.nome} nível ${n}*: já tá no máximo, parabéns! 🎉`;
+  const faixa = p.faixas.find((f) => n >= f.de && n < f.ate) || p.faixas[p.faixas.length - 1];
+  let r = `🛠️ *Upar ${p.nome}: ${faixa.de} → ${faixa.ate}*\n`;
+  if (n !== faixa.de) r += `_Tu tá no ${n}; este é o plano da faixa inteira ${faixa.de}→${faixa.ate}, então falta menos que o total._\n`;
+  r += `\n📦 Itens formados na faixa: *${faixa.itens}*`;
+  if (faixa.xpPorItem) r += ` (${faixa.xpPorItem} XP cada)`;
+  r += `\n🍖 Carne: ${faixa.oQue}`;
+  if (faixa.animal) r += `\n🐾 Animal: ${faixa.animal}`;
+  r += `\n📍 Onde: ${faixa.onde}`;
+  if (faixa.dica) r += `\n💡 ${faixa.dica}`;
+  r += `\n\nXP vem ao preparar/conservar, não ao coletar. Outra faixa: !upar ${norm(p.nome)} <nível>`;
+  return r;
+}
+
+function fmtCalabouco(c) {
+  let r = `🏰 *${c.nome}* — nível ${c.nivel}\n📍 Entrada: ${c.entrada}`;
+  if (c.salas) r += `\n🚪 Salas: ${c.salas}`;
+  r += `\n\n*Mecânica:*\n` + c.mecanica.map((s) => `• ${s}`).join('\n');
+  if (c.recompensa) r += `\n\n🎁 ${c.recompensa}`;
+  r += `\n\nSucessos: *!sucesso ${norm(c.nome.split(' ').pop())}*`;
+  if (c.nota) r += `\n_${c.nota}_`;
+  return r;
+}
+
+function fmtSucesso(c) {
+  return `🏆 *Sucessos — ${c.nome}*\n` + c.sucessos.map((s) => `⭐ ${s}`).join('\n') +
+    `\n\n💡 Mecânica completa: !calabouco ${norm(c.nome.split(' ').pop())}` +
+    `\n_Nomes/condições exatos dos desafios: confere na aba de sucessos no jogo._`;
+}
+
+function fmtMissao(m) {
+  let r = `🗺️ *Missão: ${m.nome}*`;
+  if (m.nivel) r += ` (nível ~${m.nivel})`;
+  r += `\n` + m.passos.map((s, i) => `${i + 1}. ${s}`).join('\n');
+  if (m.nota) r += `\n_${m.nota}_`;
+  return r;
+}
+
+function fmtMenuMissoes() {
+  const ordenadas = Object.values(missoes).slice().sort((a, b) =>
+    (a.nivel || 999) - (b.nivel || 999) || a.nome.localeCompare(b.nome, 'pt-BR'));
+  let r = `╔══════════════════════╗\n   🗺️ *MISSÕES — FÊNIX BOT*\n╚══════════════════════╝\n` +
+    `Por nível recomendado. Pra abrir uma: *!missao <nome>*\n`;
+  let faixaAtual = null;
+  for (const m of ordenadas) {
+    const faixa = m.nivel ? Math.floor(m.nivel / 50) * 50 : null;
+    if (faixa !== faixaAtual) {
+      faixaAtual = faixa;
+      r += `\n📍 *Nível ${faixa === null ? '?' : faixa + '–' + (faixa + 49)}*\n`;
+    }
+    const chamada = (m.aliases && m.aliases[0]) || norm(m.nome);
+    r += `• nv.~${m.nivel || '?'} *${m.nome}* → !missao ${chamada}\n`;
+  }
+  r += `\n_Nível é recomendado/estimativa; confere no jogo. Missão nova entra na Fase 2 — pede pro Hikary!_`;
+  return r;
+}
+
+function fmtRota(nivel) {
+  const n = parseInt(nivel, 10);
+  if (!n) return 'Uso: !rota <nível> — ex.: !rota 120';
+  const faixa = rotas.faixas.find((f) => n >= f.de && n <= f.ate) || rotas.faixas[rotas.faixas.length - 1];
+  return `🗺️ *Rota nível ${n}* (${faixa.de}–${faixa.ate})\n` +
+    faixa.dicas.map((d) => `• ${d}`).join('\n') + `\n_${rotas.nota}_`;
+}
+
+const EVENTOS = `🎉 *Eventos ativos* (confere as datas no jogo)
+• Ilha de Nowel: até 26/jan/2027, nível 50+, barco Hector Nowel [8,-6]
+• Ilha da Ascensão (inverno): trio, níveis 100–200, até 26/jan/2027
+• Contador de Beléfones: mascotes grátis na loja até 05/jan/2027
+_Datas conferidas em dez/2026; evento novo entra na Fase 2._`;
+
+async function fmtAlmanax(amanha) {
+  const a = await almanax(amanha ? 1 : 0);
+  const quando = amanha ? 'de amanhã' : 'de hoje';
+  if (!a) {
+    return `📅 *Almanax ${quando}*: não consegui buscar agora 😕\n` +
+      `Confere no jogo (Bibliotemplo [-4,-24]) ou tenta de novo daqui a pouco.\n` +
+      `_O dia do Almanax vira às 19h no horário de Rondônia._`;
+  }
+  const [ano, mes, dia] = a.data.split('-');
+  return `📅 *Almanax ${quando}* (${dia}/${mes})\n` +
+    `🎁 Oferenda: *${a.oferenda}*\n✨ Bônus: ${a.bonus}\n` +
+    `📍 Entregar no Bibliotemplo [-4,-24]\n_Vira às 19h (horário de Rondônia)._`;
+}
+
+// Recebe o texto da mensagem; retorna a resposta ou null (ignora).
+async function responder(texto) {
+  const t = (texto || '').trim();
+  if (!t.startsWith('!')) return null;
+  const partes = t.slice(1).split(/\s+/);
+  const cmd = norm(partes[0]);
+  const resto = partes.slice(1).join(' ');
+  switch (cmd) {
+    case 'menu': return MENU;
+    case 'ajuda': case 'help': return AJUDA;
+    case 'almanax': return fmtAlmanax(norm(resto).startsWith('amanha'));
+    case 'evento': case 'eventos': return EVENTOS;
+    case 'profissoes': return `🛠️ *Profissões*\n${lista(profissoes)}\n\nDetalhe: !profissao <nome>`;
+    case 'profissao': {
+      const p = buscar(profissoes, resto);
+      return p ? fmtProfissao(p) : `Não achei essa profissão. Tenho: ${lista(profissoes)}`;
+    }
+    case 'upar': {
+      const tokens = resto.split(/\s+/);
+      const nivel = tokens[tokens.length - 1];
+      const nome = tokens.slice(0, -1).join(' ') || resto;
+      const p = buscar(profissoes, nome);
+      return p ? fmtUpar(p, nivel) : `Uso: !upar <profissão> <nível> — ex.: !upar cacador 40\nTenho: ${lista(profissoes)}`;
+    }
+    case 'calabouco': case 'masmorra': case 'dg': {
+      const c = buscar(calaboucos, resto);
+      return c ? fmtCalabouco(c) : `Não achei esse calabouço. Tenho: ${lista(calaboucos)}`;
+    }
+    case 'sucesso': case 'sucessos': {
+      const c = buscar(calaboucos, resto);
+      return c ? fmtSucesso(c) : `Uso: !sucesso <masmorra> — ex.: !sucesso skeunk\nTenho: ${lista(calaboucos)}`;
+    }
+    case 'missao': case 'quest': case 'missoes': {
+      if (!resto.trim()) return fmtMenuMissoes();
+      const m = buscar(missoes, resto);
+      return m ? fmtMissao(m) : `Não achei essa missão ainda (Fase 2 amplia). Digita *!missao* pra ver todas as que tenho.`;
+    }
+    case 'rota': return fmtRota(resto);
+    default: return `Não conheço *!${cmd}* ainda. Digita *!menu* pra ver os comandos.`;
+  }
+}
+
+// Ponto de entrada do index.js: mídia (com estado) primeiro, resto é texto.
+async function tratarMensagem(texto, ctx) {
+  if (ctx && ctx.enviar && await tratarMidia(texto, ctx)) return null;
+  if (ctx) { const des = await tratarDesafios(texto, ctx); if (des) return des; }
+  if (ctx) { const alma = await tratarAlmaHero(texto, ctx); if (alma) return alma; }
+  if (ctx) { const jogo = await tratarJogos(texto, ctx); if (jogo) return jogo; }
+  if (ctx) { const perf = await tratarPerfil(texto, ctx); if (perf) return perf; }
+  // Modo conversa por último: só pega !conversa e mensagem terminando com "fênix?."
+  // que nenhum fluxo pendente (confirmação, perfil) consumiu.
+  if (ctx) { const conv = await tratarConversa(texto, ctx); if (conv) return conv; }
+  return responder(texto);
+}
+
+module.exports = { responder, tratarMensagem, MENU };

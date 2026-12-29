@@ -1,0 +1,10 @@
+node_modules/
+auth/
+data/placar.json
+data/perfis.json
+data/desafios-estado.json
+data/almahero-estado.json
+data/config-grupos.json
+data/almanax-cache.json
+tmp/
+*.zip

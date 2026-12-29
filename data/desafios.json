@@ -1,0 +1,197 @@
+{
+ "_nota": "Pool de desafios diários por faixa de nível. REGRA DE OURO (Hikary): desafio é SOMENTE masmorra/calabouço, NUNCA impossível de fazer sozinho naquela faixa de nível e NUNCA exigindo set do nível — set atrasado/abaixo do nível tem que dar conta. Por isso cada faixa recebe masmorra de nível recomendado bem abaixo do topo da faixa (ex.: faixa 51-100 recebe masmorra nv.50-70, não nv.100) e nada de chefe com mecânica que exige grupo. Dificuldade define os kamenis: facil=20, medio=40, dificil=70 (editável em src/desafios.js). Só masmorras da base da Fênix/data/calaboucos.json; onde a dificuldade solo não é certa, foi escolhida a opção mais fácil. Pra adicionar desafio, copia um item da faixa e troca os textos — respeitando a regra de ouro.",
+ "faixas": [
+  {
+   "de": 1,
+   "ate": 50,
+   "desafios": [
+    {
+     "titulo": "Masmorra dos Tofus",
+     "descricao": "Fecha a masmorra dos Tofus sozinho, no teu ritmo.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Masmorra dos Gobballs",
+     "descricao": "Fecha a masmorra dos Gobballs [2,-34] (confere no mapa) sozinho.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Tofus sem cair",
+     "descricao": "Fecha a masmorra dos Tofus sem morrer nenhuma vez.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Gobballs sem cair",
+     "descricao": "Fecha a masmorra dos Gobballs [2,-34] (confere no mapa) sem morrer nenhuma vez.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Tofus com sucesso",
+     "descricao": "Fecha a masmorra dos Tofus completando um sucesso dela (qualquer um; confere na aba de sucessos).",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Dobradinha fácil",
+     "descricao": "Fecha a masmorra dos Tofus e a dos Gobballs no mesmo dia, sozinho.",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Gobballs rápido",
+     "descricao": "Fecha a masmorra dos Gobballs em até 30 turnos no total, sozinho.",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    }
+   ]
+  },
+  {
+   "de": 51,
+   "ate": 100,
+   "desafios": [
+    {
+     "titulo": "Casa Assombrada",
+     "descricao": "Fecha a Casa Assombrada [-13,-41] (masmorra nv.50), na Feira do Trool, sozinho.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Ninho do Kwakwa",
+     "descricao": "Fecha o Ninho do Kwakwa [-4,-7] (confere no mapa) sozinho.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Papatudo tranquilo",
+     "descricao": "Fecha o Papatudo sozinho, sem pressa — é masmorra fácil de farm.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Casa sem cair",
+     "descricao": "Fecha a Casa Assombrada [-13,-41] sem morrer nenhuma vez.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Castelo do Wei Wabbit",
+     "descricao": "Fecha o Castelo do Wei Wabbit [24,-13] (confere no mapa) sozinho.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Gruta de Otomai",
+     "descricao": "Fecha a Gruta de Otomai (Gruta Hesca), na Ilha de Otomai, sozinho.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Kwakwa com sucesso",
+     "descricao": "Fecha o Ninho do Kwakwa completando um sucesso dele (qualquer um; confere na aba de sucessos).",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    }
+   ]
+  },
+  {
+   "de": 101,
+   "ate": 150,
+   "desafios": [
+    {
+     "titulo": "Casa Assombrada rápida",
+     "descricao": "Fecha a Casa Assombrada [-13,-41] (nv.50) sozinho, em até 20 turnos no total.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Wei Wabbit sem cair",
+     "descricao": "Fecha o Castelo do Wei Wabbit [24,-13] (confere no mapa) sem morrer nenhuma vez.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Papatudo em série",
+     "descricao": "Fecha o Papatudo 3 vezes hoje, sozinho.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Koulosse sem virar estátua",
+     "descricao": "Fecha a Caverna do Koulosse (nv.100) sozinho, ficando a mais de 4 células e fora de linha do chefe pra não tomar o sopro que transforma e zera PA.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Gruta sem cair",
+     "descricao": "Fecha a Gruta de Otomai (Gruta Hesca) sem morrer nenhuma vez.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Moon do totem",
+     "descricao": "Fecha a Árvore de Moon [29,6] (confere no mapa; nv.100) sozinho, abrindo a resistência com o totem da cor do teu elemento. Não bate no Darkli Moon.",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Koulosse com sucesso",
+     "descricao": "Fecha a Caverna do Koulosse (nv.100) completando um sucesso dela (qualquer um; confere na aba de sucessos).",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    }
+   ]
+  },
+  {
+   "de": 151,
+   "ate": 200,
+   "desafios": [
+    {
+     "titulo": "Papatudo em série",
+     "descricao": "Fecha o Papatudo 5 vezes hoje, sozinho.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Gruta em série",
+     "descricao": "Fecha a Gruta de Otomai (Gruta Hesca) 3 vezes hoje, sozinho.",
+     "dificuldade": "facil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Moon sem cair",
+     "descricao": "Fecha a Árvore de Moon [29,6] (confere no mapa; nv.100) sozinho, sem morrer nenhuma vez.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Koulosse sem cair",
+     "descricao": "Fecha a Caverna do Koulosse (nv.100) sozinho, sem morrer nenhuma vez e longe da linha do chefe.",
+     "dificuldade": "medio",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Skeunk fechado",
+     "descricao": "Fecha o Esconderijo do Skeunk (nv.120) sozinho: Boneca Faminta primeiro, alimentando ela com invocações. Se for tua primeira vez, fala com o Skeunk no final e entrega os broches pra sair com o Dofus Kaliptus.",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Moon com sucesso",
+     "descricao": "Fecha a Árvore de Moon (nv.100) completando um sucesso dela (qualquer um; confere na aba de sucessos).",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    },
+    {
+     "titulo": "Dobradinha 100",
+     "descricao": "Fecha a Caverna do Koulosse e a Árvore de Moon (ambas nv.100) no mesmo dia, sozinho.",
+     "dificuldade": "dificil",
+     "prova": "Print da sala final ou da recompensa da masmorra."
+    }
+   ]
+  }
+ ]
+}

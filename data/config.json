@@ -1,0 +1,14 @@
+{
+  "_nota": "Cargo de LÍDER 👑: quem aprova/recusa entregas de desafio, resgates de prêmio e ajudas AlmaHero, e vê a lista única com !aprovacoes. São líderes todos os números destes campos: 'dono' (dono do bot), 'liderDesafios' (líder dos desafios — cola o número aqui quando o Hikary passar o contato) e 'admins' (outros líderes). Só dígitos, com DDI+DDD, ex.: 5569999999999. Sem ninguém aqui, o bot NÃO deixa aprovar nada.",
+  "_nota_ia": "Cérebro do modo conversa (!conversa on): já configurado pro Gemini GRATUITO do Google. Só falta colar tua chave em 'chave' (pega grátis, sem cartão, em aistudio.google.com → Get API key → criar chave) e reiniciar o bot. Limite grátis desse modelo: 15 respostas/minuto e 500/dia (vira à meia-noite do Pacífico, 04h de Rondônia no inverno dos EUA). NÃO compartilha esse arquivo depois de colar a chave. Ver README, seção 'Modo conversa'.",
+  "admins": [],
+  "dono": "556992655740",
+  "ia": {
+    "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+    "chave": "cola-tua-chave-do-gemini-aqui",
+    "modelo": "gemini-3.5-flash-lite"
+  },
+  "liderDesafios": "",
+  "liderSupremo": "556992655740",
+  "_nota_supremo": "LÍDER SUPREMO 👑: acesso a tudo — aprovações (!aprovacoes) e comandos de ADM de grupo (!jogos on/off, !conversa on/off) em qualquer grupo, mesmo sem ser ADM dele. Aceita o número com ou sem o 9 depois do DDD."
+}

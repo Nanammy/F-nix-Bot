@@ -1,0 +1,202 @@
+{
+ "acougueiro": {
+  "aliases": [
+   "acougueiro",
+   "açougueiro"
+  ],
+  "faixas": [],
+  "nome": "Açougueiro",
+  "resumo": "Prepara carnes em comida de cura; combina com Caçador (guarda o Focinho pra ele). Rota detalhada na Fase 2.",
+  "tipo": "fabricação"
+ },
+ "alquimista": {
+  "aliases": [
+   "alquimista"
+  ],
+  "faixas": [],
+  "nome": "Alquimista",
+  "resumo": "Coleta plantas e faz poções; coleta pode virar lucro (confere demanda no HdV do teu servidor). Rota detalhada na Fase 2.",
+  "tipo": "coleta + fabricação"
+ },
+ "cacador": {
+  "aliases": [
+   "cacador",
+   "caçador",
+   "hunter"
+  ],
+  "comoPegar": [
+   "Fala com o mestre da profissão de Caçador (confere o NPC/coordenada no jogo).",
+   "Equipa uma arma de caça (ou arma com linha de caça): sem ela a carne não dropa.",
+   "Limite: 1 carne de cada tipo por monstro, por caçador, em cada luta."
+  ],
+  "faixas": [
+   {
+    "ate": 10,
+    "de": 1,
+    "itens": 192,
+    "oQue": "Carne de Ave/Larva/Inseto conservada",
+    "onde": "Tofu no Campo dos Ingalsses [6,7]; Larva Azul; Moskito",
+    "xpPorItem": 10,
+    "animal": "Tofu, Larva Azul, Moskito",
+    "dica": "Ingredientes baratos no merceeiro de Astrub [1,-16]."
+   },
+   {
+    "ate": 20,
+    "de": 10,
+    "itens": 248,
+    "oQue": "Perna de Gobbly conservada",
+    "onde": "Canto dos Gobballs [5,7]",
+    "xpPorItem": 25,
+    "animal": "Gobbly Preto/Branco",
+    "dica": "Perna de Gobbly é a carne da faixa."
+   },
+   {
+    "ate": 30,
+    "de": 20,
+    "itens": 223,
+    "oQue": "Perna de Wabbit conservada",
+    "onde": "Tiwabbit, Ilha dos Wabbit",
+    "xpPorItem": 50,
+    "animal": "Tiwabbit",
+    "dica": "Aproveita a diária da Ilha dos Wabbit."
+   },
+   {
+    "ate": 40,
+    "de": 30,
+    "itens": 348,
+    "oQue": "Lombo de Porco conservado (guarda o Focinho pro Açougueiro)",
+    "onde": "Javali/Miliboowolf perto do zaap [5,7]",
+    "xpPorItem": 50,
+    "animal": "Javali, Miliboowolf",
+    "dica": "Guarda o Focinho pro Açougueiro; faixa lenta (4 casas)."
+   },
+   {
+    "ate": 50,
+    "de": 40,
+    "itens": 259,
+    "oQue": "Carne de Drago conservada (5 casas = 100 XP)",
+    "onde": "Dragoperu Amêndoa Selvagem [-16,-2] (confere no mapa); alternativas: Perna de Wabbit ** da diária, Carne de Ave ** nos Kwaks [-4,-7]",
+    "xpPorItem": 100,
+    "animal": "Dragoperu Amêndoa Selvagem",
+    "dica": "5 casas liberam no 40: XP por item dobra. Perna de Wabbit ** da diária também serve."
+   },
+   {
+    "ate": 60,
+    "de": 50,
+    "itens": 380,
+    "oQue": "Continuar nas receitas de 5 casas",
+    "onde": "Scarafolhas (zaap [-1,24]), Javali das Planícies, Boowolf",
+    "xpPorItem": 100,
+    "animal": "Scarafolhas, Javali das Planícies, Boowolf",
+    "dica": "Faixa mais longa das de 5 casas: guarda Polvilho Atemporal em quantidade."
+   },
+   {
+    "ate": 70,
+    "de": 60,
+    "itens": 225,
+    "oQue": "Carne de Kaniger (6 casas = 250 XP)",
+    "onde": "Kaniger, Planícies Rochosas de Cania [-14,-47]",
+    "xpPorItem": 250,
+    "animal": "Kaniger",
+    "dica": "6 casas liberam no 60: 250 XP por item e drop alto do Kaniger."
+   },
+   {
+    "ate": 80,
+    "de": 70,
+    "itens": 338,
+    "oQue": "Kaniger + Focinho ***",
+    "onde": "[-14,-47]",
+    "xpPorItem": 250,
+    "animal": "Kaniger, Moowolf",
+    "dica": "No 70 o Kaniger também dropa Focinho ***, dobra o aproveitamento."
+   },
+   {
+    "ate": 90,
+    "de": 80,
+    "itens": 262,
+    "oQue": "Carne de Crocodilo conservada (7 casas = 500 XP)",
+    "onde": "Pântanos de Amakna [10,-2] (confere no mapa)",
+    "xpPorItem": 500,
+    "animal": "Crocodilo",
+    "dica": "7 casas liberam no 80: 500 XP por item."
+   },
+   {
+    "ate": 100,
+    "de": 90,
+    "itens": 420,
+    "oQue": "Carne de Crocodilo conservada",
+    "onde": "Pântanos de Amakna [10,-2] (confere no mapa)",
+    "xpPorItem": 500,
+    "animal": "Crocodilo",
+    "dica": "Última faixa; carne pronta cura muito e vende bem."
+   }
+  ],
+  "nome": "Caçador",
+  "nota": "Total 1→100: 2.895 itens formados. Números calculados da curva de XP de profissão e conferidos com guia Touch (25/dez/2026); se a barra no jogo mostrar diferente, o jogo vence.",
+  "regras": [
+   "Coletar carne NÃO dá XP. O XP vem ao preparar/conservar a carne na bancada.",
+   "XP por item formado = casas da receita: 2 casas=10, 3=25, 4=50, 5=100, 6=250, 7=500.",
+   "Casas liberam nos níveis 1, 10, 20, 40, 60 e 80 da profissão.",
+   "Cada item consome 1 carne crua + ingredientes de conservação (Polvilho Atemporal em quase todas). Comprar o polvilho pronto economiza tempo."
+  ],
+  "tipo": "coleta + preparo"
+ },
+ "fabricante-de-chaves": {
+  "aliases": [
+   "chaves",
+   "bricoleur",
+   "chaveiro"
+  ],
+  "faixas": [],
+  "nome": "Fabricante de Chaves (Bricoleur)",
+  "resumo": "Fabrica chaves de masmorra com recursos dos chefes — evita comprar chave. Rota detalhada na Fase 2.",
+  "tipo": "fabricação"
+ },
+ "fazendeiro": {
+  "aliases": [
+   "fazendeiro",
+   "agricultor"
+  ],
+  "faixas": [],
+  "nome": "Fazendeiro",
+  "resumo": "Colhe cereais (trigo, centeio, arroz...). Base do Padeiro. Rota detalhada entra na Fase 2 — confere no jogo onde pegar.",
+  "tipo": "coleta"
+ },
+ "lenhador": {
+  "aliases": [
+   "lenhador"
+  ],
+  "faixas": [],
+  "nome": "Lenhador",
+  "resumo": "Corta madeira pra fabricação e chaves. Rota detalhada na Fase 2.",
+  "tipo": "coleta"
+ },
+ "mineiro": {
+  "aliases": [
+   "mineiro"
+  ],
+  "faixas": [],
+  "nome": "Mineiro",
+  "resumo": "Minera minérios pra ferreiro/joalheiro e chaves. Rota detalhada na Fase 2.",
+  "tipo": "coleta"
+ },
+ "padeiro": {
+  "aliases": [
+   "padeiro"
+  ],
+  "faixas": [],
+  "nome": "Padeiro",
+  "resumo": "Faz pães com farinha do Fazendeiro. Comida de cura barata. Rota detalhada na Fase 2.",
+  "tipo": "fabricação"
+ },
+ "peixeiro": {
+  "aliases": [
+   "peixeiro",
+   "pescador"
+  ],
+  "faixas": [],
+  "nome": "Peixeiro",
+  "resumo": "Pesca e prepara peixes. Rota detalhada na Fase 2.",
+  "tipo": "coleta + preparo"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "cenowa": {
+  "aliases": [
+   "cenowa"
+  ],
+  "nome": "Dofus Cenowa (rota)",
+  "nota": "Se o Cenowa de missão fica ligado antes de vender: confere a descrição no jogo.",
+  "passos": [
+   "Pandala introdutória + Ilha dos Wabbit até a missão final.",
+   "Missão final exige Coroa, Cajado e Capa do Wei Wabbit equipados pra falar com o guarda e de novo na última sala.",
+   "Cenowa no Touch: +25 em Força/Sorte/Inteligência/Agilidade + modificador de XP potência 1 (+25% do XP base)."
+  ],
+  "nivel": 80,
+  "nivelNota": "estimativa: rota Ilha dos Wabbit; confere no jogo"
+ },
+ "ele-quer-ser-enterrado-no-mar": {
+  "aliases": [
+   "enterrado",
+   "espirito rebelde",
+   "pirata"
+  ],
+  "nome": "Ele quer ser enterrado no mar",
+  "nota": "Espera de 24h pra tentar de novo foi relatada, sem confirmação em fonte Touch.",
+  "passos": [
+   "⚠️ Guia NÃO verificado em fonte exclusiva do Touch — confere no jogo.",
+   "A luta usa forma transformada com atributos fixos e não é feita pra solar: grupo de até 4 recomendado.",
+   "Sala 1: Espirates batem em linha — encosta na parede e cura os aliados.",
+   "Sala 2: Espírito Rebelde é imune a Neutro e não desloca; só morre com Espíritos de Balão explodindo perto dele. Nunca mata todos os balões; fica perto do chefe."
+  ],
+  "nivel": 100,
+  "nivelNota": "Frigost; estimativa, confere no jogo"
+ },
+ "em-busca-dos-multimen": {
+  "aliases": [
+   "multimen",
+   "multiman",
+   "skalo",
+   "lumino"
+  ],
+  "nome": "Em busca dos Multimen",
+  "nota": "Coordenadas de guia Touch (dez/2026).",
+  "passos": [
+   "Skalo está em [12,-22], perto da diligência da Ponte de Pandala.",
+   "Fala com ele dizendo que procura o Lumino e vence a luta. Cuidado: ele ganha PA/PM e potência, remove PA/PM e pode ficar intravável.",
+   "Leva ele de volta ao Capitão Amakna, na prisão do QG dos Heróis [-10,-40]."
+  ],
+  "nivel": 50,
+  "nivelNota": "estimativa; confere no jogo"
+ },
+ "serrando-para-bambeli": {
+  "aliases": [
+   "bambeli",
+   "bambelle",
+   "serrando",
+   "hugo frost"
+  ],
+  "nome": "Serrando para Bambeli",
+  "nota": "Passo do Hugo Frost confirmado em jogo (28/dez/2026). Coordenadas dos ajustes de cano depois da entrega: confere no jogo/Fase 2.",
+  "passos": [
+   "Fala com Bambeli em [-64,-51] (Frigost).",
+   "O passo que trava todo mundo: neutralizar Hugo Frost em [-78,-43] é só CONVERSA — fala com ele e escolhe a opção de nocautear no diálogo. Não é luta nem furtividade.",
+   "Pega a chave dos arquivos, sobe ao último andar e procura na estante da direita pra copiar os planos.",
+   "Volta e entrega os planos pra Bambeli em [-64,-51]."
+  ],
+  "nivel": 100,
+  "nivelNota": "Frigost; estimativa, confere no jogo"
+ }
+}

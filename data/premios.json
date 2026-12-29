@@ -1,0 +1,25 @@
+{
+ "_nota": "EDITÁVEL PELO DONO: troca os prêmios e os preços em kamenis (🪙, os pontos do bot) pelos que tu realmente vai entregar no jogo. O número do prêmio é a posição na lista (1, 2, 3...).",
+ "premios": [
+  {
+   "descricao": "Chaves entregues no jogo pelo Hikary (combinar qual calabouço).",
+   "nome": "10 chaves de calabouço fácil",
+   "pontos": 100
+  },
+  {
+   "descricao": "O Hikary entra contigo numa masmorra do teu nível pra fechar junto.",
+   "nome": "Ajuda numa masmorra",
+   "pontos": 250
+  },
+  {
+   "descricao": "Item ou conjunto dentro do orçamento, combinado com o Hikary antes.",
+   "nome": "Item/conjunto a combinar",
+   "pontos": 500
+  },
+  {
+   "descricao": "Prêmio especial combinado com o Hikary (ex.: ajuda em conteúdo difícil ou item valioso).",
+   "nome": "Prêmio grande a combinar",
+   "pontos": 1000
+  }
+ ]
+}
