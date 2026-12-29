@@ -53,12 +53,9 @@ const CLASSES = [
   ['Sram', ['sram']],
   ['Xelor', ['xelor', 'xel']],
   ['Pandawa', ['pandawa', 'panda']],
-  ['Roque', ['roque', 'roublard', 'rogue']],
+  ['Ladino', ['ladino', 'roque', 'roublard', 'rogue']],
   ['Zobal', ['zobal', 'masqueraider', 'mascara']],
   ['Steamer', ['steamer', 'foggernaut', 'fogger']],
-  ['Eliotropo', ['eliotropo', 'eliotrope', 'elio']],
-  ['Hipermago', ['hipermago', 'huppermage', 'hupper']],
-  ['Ouginak', ['ouginak', 'ougi']],
   ['Beléfone', ['belefone', 'bellaphone', 'bele']],
 ];
 function classeValida(texto) {
@@ -281,6 +278,7 @@ const CLASSES_DIR = process.env.FENIX_CLASSES || path.join(__dirname, '..', 'ass
 const slugClasse = (c) => norm(c).replace(/\s+/g, '-');
 // Ficha que manda na foto: maior nível; empate = primeira registrada.
 function fichaFoto(p) {
+  if (p.fotoEscolhida != null && p.personagens[p.fotoEscolhida]) return p.personagens[p.fotoEscolhida];
   let melhor = null;
   for (const f of p.personagens) if (!melhor || f.nivel > melhor.nivel) melhor = f;
   return melhor;
@@ -320,6 +318,51 @@ async function png(ctx) {
   fs.writeFileSync(destino, buf);
   return `🖼️ Foto do perfil de *${fichaPrincipal(p).nome}* atualizada! Manda */perfil* pra ver.`;
 }
+// /ping perfil <classe> [feminina|masculino|angelical] — escolhe a foto do perfil
+// entre as fichas registradas. Angelical só com ficha nível 200.
+async function pingPerfil(resto, ctx) {
+  const perfis = lerPerfis();
+  const p = perfilDe(perfis, ctx);
+  if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
+  const tokens = norm(resto).split(/\s+/).filter(Boolean);
+  if (tokens[0] === 'perfil') tokens.shift();
+  const uso = 'Uso: */ping perfil <classe> [feminina|masculino]* — ex.: */ping perfil iop feminina*\n' +
+    'A foto angelical entra sozinha quando a ficha chega no nível 200.';
+  if (!tokens.length) {
+    const atual = fichaFoto(p);
+    return `🖼️ Foto atual do perfil: *${atual.nome}* — ${atual.classe} nível ${atual.nivel}${atual.nivel >= 200 ? ' 👼 angelical' : ''}.\n` +
+      `Tu pode escolher entre tuas fichas:\n${fmtFichas(p)}\n` + uso;
+  }
+  const querAngelical = tokens.includes('angelical');
+  const sexoTxt = tokens.find((t) => ['feminina','feminino','f','masculina','masculino','m'].includes(t));
+  const sexo = sexoTxt ? (sexoTxt.startsWith('f') ? 'f' : 'm') : null;
+  const classeTxt = tokens.find((t) => !['angelical','feminina','feminino','f','masculina','masculino','m'].includes(t));
+  const classe = classeTxt ? classeValida(classeTxt) : null;
+  if (!classe) return `⚠️ Não conheço essa classe. Classes válidas:\n${LISTA_CLASSES}\n` + uso;
+  const candidatas = p.personagens.map((f, i) => ({ f, i })).filter(({ f }) =>
+    f.classe === classe && (!sexo || (f.sexo || 'm') === sexo));
+  if (!candidatas.length) {
+    return `⚠️ Tu não tem ficha de *${classe}*${sexo ? (sexo === 'f' ? ' feminina' : ' masculina') : ''} registrada.\n` +
+      `Tuas fichas:\n${fmtFichas(p)}\nRegistra com */registrar nome_classe_lvl_sexo*.`;
+  }
+  candidatas.sort((a, b) => b.f.nivel - a.f.nivel);
+  const { f: ficha, i: indice } = candidatas[0];
+  if (querAngelical && ficha.nivel < 200) {
+    return `👼 A foto angelical de *${classe}* só libera no nível 200 — tua ficha *${ficha.nome}* tá no ${ficha.nivel}.\n` +
+      `Posso deixar a foto normal dela por enquanto: */ping perfil ${norm(classe)}${sexo ? (sexo === 'f' ? ' feminina' : ' masculino') : ''}*`;
+  }
+  p.fotoEscolhida = indice;
+  salvarPerfis(perfis);
+  const foto = fotoClasse(ficha);
+  const msg = `🖼️ Foto do perfil agora é a de *${ficha.nome}* — ${ficha.classe} nível ${ficha.nivel}` +
+    (ficha.nivel >= 200 ? ' 👼 angelical' : '') + `! Manda */perfil* pra ver.`;
+  if (ctx.enviar && foto && fs.existsSync(foto)) {
+    await ctx.enviar({ image: fs.readFileSync(foto), caption: msg });
+    return null;
+  }
+  return msg;
+}
+
 async function perfil(ctx) {
   const p = perfilDe(lerPerfis(), ctx);
   if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
@@ -658,6 +701,7 @@ async function tratarPerfil(texto, ctx) {
     case 'set': return atalhoSet(resto, ctx);
     case 'perfil': return perfil(ctx);
     case 'png': case 'foto': return png(ctx);
+    case 'ping': return pingPerfil(resto, ctx);
     default: return null;
   }
 }

@@ -91,6 +91,12 @@ _/kamas 1 210393_
 _/set 1 Minotot_
 
 */perfil*
+
+*/ping perfil*
+_/ping perfil iop feminina_
+
+*/png*
+_/png (marcando uma imagem)_
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
   menumissoes: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *MISSÕES E ROTAS*
