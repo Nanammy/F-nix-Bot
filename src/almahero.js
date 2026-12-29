@@ -1,8 +1,8 @@
 'use strict';
 // AlmaHero 🤝 — pontos de reputação de quem AJUDA outros players.
-// Moeda separada dos kamenis: não mistura no !placar (kamenis); o ranking
-// AlmaHero é próprio (!almahero top). Quem foi ajudado registra com
-// !ajudou @pessoa <tipo/descrição>; o registro fica pendente e só credita
+// Moeda separada dos kamenis: não mistura no /placar (kamenis); o ranking
+// AlmaHero é próprio (/almahero top). Quem foi ajudado registra com
+// /ajudou @pessoa <tipo/descrição>; o registro fica pendente e só credita
 // depois da aprovação do LÍDER (cargo único: dono, liderDesafios ou admins
 // em data/config.json) — assim não dá pra farmar combinando entre amigos.
 // Tabela de valores e títulos editáveis em data/almahero.json.
@@ -57,7 +57,7 @@ function tipoDe(texto) {
   return tipos.find((x) => x.chave === 'geral') || tipos[tipos.length - 1];
 }
 
-// !ajudou @pessoa <tipo/descrição>  (menção de verdade ou número solto)
+// /ajudou @pessoa <tipo/descrição>  (menção de verdade ou número solto)
 function ajudou(resto, ctx) {
   let alvoId = null;
   let descricao = resto.trim();
@@ -74,12 +74,12 @@ function ajudou(resto, ctx) {
     }
   }
   if (!alvoId) {
-    return 'Uso: *!ajudou @pessoa <o que ela fez>* — ex.: !ajudou @amigo masmorra, me ajudou a fechar o Skeunk\n' +
-      'Marca a pessoa com @ ou cola o número dela. Tipos e valores: *!almahero tabela*';
+    return 'Uso: */ajudou @pessoa <o que ela fez>* — ex.: /ajudou @amigo masmorra, me ajudou a fechar o Skeunk\n' +
+      'Marca a pessoa com @ ou cola o número dela. Tipos e valores: */almahero tabela*';
   }
   if (digitos(String(alvoId).split('@')[0]) === digitos(String(ctx.userId || '').split('@')[0])) {
     return '😅 Não vale registrar ajuda pra ti mesmo, *' + nomeDe(ctx) + '*! AlmaHero é quem ajuda os outros. ' +
-      'Pede pra pessoa que tu ajudou registrar com *!ajudou @ti*.';
+      'Pede pra pessoa que tu ajudou registrar com */ajudou @ti*.';
   }
   const estado = lerEstado();
   const limite = tabela().limitePendentesPorPessoa || 3;
@@ -87,7 +87,7 @@ function ajudou(resto, ctx) {
     r.chatId === ctx.chatId && r.deId === ctx.userId && r.status === 'pendente').length;
   if (pendentesMeus >= limite) {
     return `⏳ Tu já tem *${pendentesMeus} registros de ajuda pendentes* (limite ${limite}). ` +
-      'Espera o líder 👑 aprovar/recusar (ele vê com *!aprovacoes*) antes de registrar mais.';
+      'Espera o líder 👑 aprovar/recusar (ele vê com */aprovacoes*) antes de registrar mais.';
   }
   const tipo = tipoDe(descricao);
   estado.seq += 1;
@@ -103,7 +103,7 @@ function ajudou(resto, ctx) {
   salvarEstado(estado);
   return `🤝 Ajuda registrada, *${nomeDe(ctx)}*! Registro *#${reg.id}*: *${reg.paraNome}* — ${tipo.nome} ` +
     `(vale *${tipo.pontos} AlmaHero*).\n` +
-    'Aguardando aprovação do líder 👑 (anti-farm 😉). Ele vê com *!aprovacoes* e aprova com *!aprovar ajuda ' + reg.id + '*.';
+    'Aguardando aprovação do líder 👑 (anti-farm 😉). Ele vê com */aprovacoes* e aprova com */aprovar ajuda ' + reg.id + '*.';
 }
 
 function fmtTabela() {
@@ -116,8 +116,8 @@ function fmtTabela() {
     const prox = titulos[i + 1];
     r += `\n• ${ti.min}${prox ? '–' + (prox.min - 1) : '+'}: *${ti.nome}*`;
   });
-  r += '\n\nFoi ajudado? Registra: *!ajudou @pessoa <tipo>* (ex.: !ajudou @amigo masmorra)\n' +
-    'O líder 👑 aprova e os pontos caem. Teu saldo: *!almahero* · Ranking: *!almahero top*';
+  r += '\n\nFoi ajudado? Registra: */ajudou @pessoa <tipo>* (ex.: /ajudou @amigo masmorra)\n' +
+    'O líder 👑 aprova e os pontos caem. Teu saldo: */almahero* · Ranking: */almahero top*';
   return r;
 }
 
@@ -132,24 +132,24 @@ function fmtSaldo(ctx) {
   let r = `🤝 *AlmaHero de ${nomeDe(ctx)}*: *${eu.pontos} AlmaHero* — título *${tituloDe(eu.pontos)}*`;
   r += pos >= 0 ? `\n🏆 Posição no ranking: *${pos + 1}º* de ${rank.length} · ${eu.ajudas} ajuda(s) aprovada(s)`
     : '\nAinda sem ajuda aprovada nesta conversa.';
-  r += '\n\nAjuda alguém e pede pra registrar *!ajudou @ti <tipo>*.\nTabela: *!almahero tabela* · Ranking: *!almahero top*';
+  r += '\n\nAjuda alguém e pede pra registrar */ajudou @ti <tipo>*.\nTabela: */almahero tabela* · Ranking: */almahero top*';
   return r;
 }
 
 function fmtTop(ctx) {
   const rank = ranking(ctx.chatId).slice(0, 10);
-  if (!rank.length) return '🤝 *Ranking AlmaHero* vazio ainda. Ajuda alguém e pede pra registrar com *!ajudou @ti <tipo>*!';
+  if (!rank.length) return '🤝 *Ranking AlmaHero* vazio ainda. Ajuda alguém e pede pra registrar com */ajudou @ti <tipo>*!';
   const medalha = ['🥇', '🥈', '🥉'];
   return '🤝 *Ranking AlmaHero — quem mais ajuda*\n' + rank.map((p, i) =>
     `${medalha[i] || (i + 1) + '.'} *${p.nome}* — ${p.pontos} AlmaHero · ${tituloDe(p.pontos)} (${p.ajudas} ajudas)`).join('\n');
 }
 
-// Pendentes pra entrar no !aprovacoes (chamado por desafios.js).
+// Pendentes pra entrar no /aprovacoes (chamado por desafios.js).
 function pendentesAjuda(chatId) {
   return lerEstado().registros.filter((r) => r.chatId === chatId && r.status === 'pendente');
 }
 
-// !aprovar ajuda <n> [valor] / !recusar ajuda <n> <motivo> (chamado por desafios.js).
+// /aprovar ajuda <n> [valor] / /recusar ajuda <n> <motivo> (chamado por desafios.js).
 function decidirAjuda(resto, ctx, aprova) {
   if (!temLider()) return SEM_LIDER;
   if (!ehLider(ctx)) return '🔒 Só quem tem o cargo de *líder* 👑 pode aprovar ou recusar ajuda.';
@@ -158,7 +158,7 @@ function decidirAjuda(resto, ctx, aprova) {
   const id = parseInt(tokens[1], 10);
   const estado = lerEstado();
   const reg = estado.registros.find((r) => r.chatId === ctx.chatId && r.id === id && r.status === 'pendente');
-  if (!reg) return `Não achei registro de ajuda pendente #${id || '?'}. Vê com *!aprovacoes*.`;
+  if (!reg) return `Não achei registro de ajuda pendente #${id || '?'}. Vê com */aprovacoes*.`;
   if (!aprova) {
     const motivo = tokens.slice(2).join(' ');
     reg.status = 'recusado';
@@ -181,7 +181,7 @@ function decidirAjuda(resto, ctx, aprova) {
 // Retorna a resposta (string) ou null se não for comando AlmaHero.
 async function tratarAlmaHero(texto, ctx) {
   const t = (texto || '').trim();
-  if (!t.startsWith('!')) return null;
+  if (!t.startsWith('/')) return null;
   const partes = t.slice(1).split(/\s+/);
   const cmd = norm(partes[0]);
   const resto = partes.slice(1).join(' ');

@@ -1,10 +1,10 @@
 'use strict';
-// Desafios diários: !desafio <nível> sorteia 1 desafio por pessoa por dia
+// Desafios diários: /desafio <nível> sorteia 1 desafio por pessoa por dia
 // (virada à meia-noite de Paris = 19h em Rondônia no inverno, igual ao Almanax).
-// Entrega é por print (imagem com legenda !entregar) e quem aprova é o LÍDER
+// Entrega é por print (imagem com legenda /entregar) e quem aprova é o LÍDER
 // (cargo único: dono, liderDesafios ou admins em data/config.json) — o bot não "vê" o print.
-// !aprovacoes lista tudo que espera aprovação (entregas, resgates e ajudas
-// AlmaHero) e só o líder pode ver; !entregas é atalho pra mesma lista.
+// /aprovacoes lista tudo que espera aprovação (entregas, resgates e ajudas
+// AlmaHero) e só o líder pode ver; /entregas é atalho pra mesma lista.
 // Os pontos se chamam KAMENIS (🪙) e vão pro mesmo
 // placar dos jogos; prêmios em data/premios.json, resgate desconta na hora e
 // estorna se o líder recusar. Estado/histórico em data/desafios-estado.json.
@@ -45,7 +45,7 @@ function faixaDe(nivel) {
 function fmtDesafio(reg, nome) {
   const d = reg.desafio;
   const status = {
-    pendente: '⏳ aguardando teu print: manda a imagem com legenda *!entregar*',
+    pendente: '⏳ aguardando teu print: manda a imagem com legenda */entregar*',
     entregue: '📸 print entregue, aguardando aprovação do líder 👑',
     aprovado: '✅ aprovado e kamenis creditados! Amanhã tem outro (vira às 19h)',
     recusado: '❌ recusado pelo líder 👑 — pode tentar entregar de novo com outro print',
@@ -65,9 +65,9 @@ function desafio(resto, ctx) {
   }
   const nivel = parseInt(resto, 10);
   if (!nivel || nivel < 1 || nivel > 200) {
-    return 'Uso: *!desafio <teu nível de verdade>* — ex.: !desafio 70, !desafio 184 (vale de 1 a 200)\n' +
+    return 'Uso: */desafio <teu nível de verdade>* — ex.: /desafio 70, /desafio 184 (vale de 1 a 200)\n' +
       'Eu monto um desafio de masmorra do dia pra tua faixa, feito pra fechar sozinho mesmo sem set do nível. ' +
-      'Depois manda o print com legenda *!entregar* pra ganhar kamenis 🪙. Vê os prêmios com *!premios*.';
+      'Depois manda o print com legenda */entregar* pra ganhar kamenis 🪙. Vê os prêmios com */premios*.';
   }
   const faixa = faixaDe(nivel);
   const reg = {
@@ -81,16 +81,16 @@ function desafio(resto, ctx) {
 
 function entregar(ctx) {
   if (!ctx.imagem) {
-    return '📸 Pra entregar, manda a *imagem do print* com a legenda *!entregar* (na mesma mensagem).';
+    return '📸 Pra entregar, manda a *imagem do print* com a legenda */entregar* (na mesma mensagem).';
   }
   const estado = lerEstado();
   const hoje = diaAtual();
   const reg = ((estado.desafios[ctx.chatId] || {})[ctx.userId]);
   if (!reg || reg.data !== hoje) {
-    return '🏅 Tu ainda não tem desafio hoje. Pega um com *!desafio <teu nível>* primeiro.';
+    return '🏅 Tu ainda não tem desafio hoje. Pega um com */desafio <teu nível>* primeiro.';
   }
   if (reg.status === 'aprovado') return '✅ Teu desafio de hoje já foi aprovado. Amanhã tem outro (vira às 19h)!';
-  if (reg.status === 'entregue') return '📸 Teu print já tá aguardando aprovação. O líder 👑 vê com *!aprovacoes*.';
+  if (reg.status === 'entregue') return '📸 Teu print já tá aguardando aprovação. O líder 👑 vê com */aprovacoes*.';
   estado.seqEntrega += 1;
   const entrega = {
     id: estado.seqEntrega, chatId: ctx.chatId, userId: ctx.userId, nome: nomeDe(ctx),
@@ -100,7 +100,7 @@ function entregar(ctx) {
   reg.status = 'entregue';
   salvarEstado(estado);
   return `📸 Print recebido, *${nomeDe(ctx)}*! Entrega *#${entrega.id}* do desafio "${entrega.titulo}" ` +
-    `aguardando aprovação do líder 👑 (vale ${entrega.pontos} kamenis 🪙). Ele vê com *!aprovacoes*.`;
+    `aguardando aprovação do líder 👑 (vale ${entrega.pontos} kamenis 🪙). Ele vê com */aprovacoes*.`;
 }
 
 // "há 5 min" / "há 2h" / "há 1d" a partir do timestamp; sem timestamp, vazio.
@@ -115,9 +115,9 @@ function espera(iso) {
   return ` · há ${Math.floor(h / 24)}d`;
 }
 
-// !aprovacoes — lista ÚNICA de tudo que espera aprovação (entregas de
+// /aprovacoes — lista ÚNICA de tudo que espera aprovação (entregas de
 // desafio, resgates de prêmio e ajudas AlmaHero), só pro cargo de líder 👑.
-// !entregas é atalho pra mesma lista (também restrita).
+// /entregas é atalho pra mesma lista (também restrita).
 function fmtAprovacoes(ctx) {
   if (!temLider()) return SEM_LIDER;
   if (!ehLider(ctx)) return SO_LIDER;
@@ -132,7 +132,7 @@ function fmtAprovacoes(ctx) {
     let r = '📸 *Entregas de desafio*';
     for (const e of entregas) {
       r += `\n*${e.id}.* *${e.nome}* — "${e.titulo}" (${e.pontos} kamenis 🪙)${espera(e.criadoEm)}` +
-        `\n   ✅ !aprovar ${e.id}   ❌ !recusar ${e.id} <motivo>`;
+        `\n   ✅ /aprovar ${e.id}   ❌ /recusar ${e.id} <motivo>`;
     }
     secoes.push(r);
   }
@@ -140,7 +140,7 @@ function fmtAprovacoes(ctx) {
     let r = '🎁 *Resgates de prêmio*';
     for (const g of resgates) {
       r += `\n*${g.id}.* *${g.nome}* — ${g.premio} (${g.pontos} kamenis 🪙 já descontados)${espera(g.criadoEm)}` +
-        `\n   ✅ !aprovar resgate ${g.id}   ❌ !recusar resgate ${g.id} <motivo>`;
+        `\n   ✅ /aprovar resgate ${g.id}   ❌ /recusar resgate ${g.id} <motivo>`;
     }
     secoes.push(r);
   }
@@ -148,7 +148,7 @@ function fmtAprovacoes(ctx) {
     let r = '🤝 *Ajudas AlmaHero*';
     for (const a of ajudas) {
       r += `\n*${a.id}.* *${a.paraNome}* ajudou *${a.deNome}* — ${a.tipoNome} (${a.pontos} AlmaHero)${espera(a.data)}` +
-        `\n   ✅ !aprovar ajuda ${a.id}   ❌ !recusar ajuda ${a.id} <motivo>`;
+        `\n   ✅ /aprovar ajuda ${a.id}   ❌ /recusar ajuda ${a.id} <motivo>`;
     }
     secoes.push(r);
   }
@@ -168,7 +168,7 @@ function aprovar(resto, ctx, aprova) {
 
   if (ehResgate) {
     const g = estado.resgates.find((r) => r.chatId === ctx.chatId && r.id === id && r.status === 'pendente');
-    if (!g) return `Não achei resgate pendente #${id || '?'}. Vê com *!aprovacoes*.`;
+    if (!g) return `Não achei resgate pendente #${id || '?'}. Vê com */aprovacoes*.`;
     g.status = aprova ? 'aprovado' : 'recusado';
     if (!aprova) pontuar({ chatId: g.chatId, userId: g.userId, userName: g.nome }, g.pontos, false); // estorno
     salvarEstado(estado);
@@ -185,7 +185,7 @@ function aprovar(resto, ctx, aprova) {
     if (alvo) entrega = estado.entregas.find((e) => e.chatId === ctx.chatId && e.status === 'pendente' &&
       digitos(String(e.userId).split('@')[0]) === alvo);
   }
-  if (!entrega) return 'Não achei entrega pendente com esse número/pessoa. Vê com *!aprovacoes*.';
+  if (!entrega) return 'Não achei entrega pendente com esse número/pessoa. Vê com */aprovacoes*.';
   entrega.status = aprova ? 'aprovado' : 'recusado';
   const reg = ((estado.desafios[entrega.chatId] || {})[entrega.userId]);
   if (reg && reg.data === entrega.data) reg.status = aprova ? 'aprovado' : 'recusado';
@@ -193,7 +193,7 @@ function aprovar(resto, ctx, aprova) {
   salvarEstado(estado);
   return aprova
     ? `✅ Entrega *#${entrega.id}* aprovada! *${entrega.nome}* completou "${entrega.titulo}" e ganhou *+${entrega.pontos} kamenis 🪙*. 🏅`
-    : `❌ Entrega *#${entrega.id}* de *${entrega.nome}* recusada${motivo ? ': ' + motivo : ''}. Pode mandar outro print com *!entregar*.`;
+    : `❌ Entrega *#${entrega.id}* de *${entrega.nome}* recusada${motivo ? ': ' + motivo : ''}. Pode mandar outro print com */entregar*.`;
 }
 
 function premios() {
@@ -201,19 +201,19 @@ function premios() {
   if (!lista.length) return '🎁 Nenhum prêmio cadastrado ainda (data/premios.json).';
   return '🎁 *Tabela de prêmios* — troca teus kamenis por prêmio no Dofus!\n' +
     lista.map((p, i) => `\n*${i + 1}.* ${p.nome} — *${p.pontos} kamenis 🪙*${p.descricao ? '\n   ' + p.descricao : ''}`).join('\n') +
-    '\n\nResgata com *!resgatar <número>* (desconta na hora; o líder 👑 confirma a entrega no jogo).' +
-    '\nKamenis vêm de *!desafio* e dos jogos. Teu saldo aparece no *!placar*.';
+    '\n\nResgata com */resgatar <número>* (desconta na hora; o líder 👑 confirma a entrega no jogo).' +
+    '\nKamenis vêm de */desafio* e dos jogos. Teu saldo aparece no */placar*.';
 }
 
 function resgatar(resto, ctx) {
   const lista = (lerJSON(PREMIOS_PATH, { premios: [] }).premios || []);
   const n = parseInt(resto, 10);
-  if (!n || !lista[n - 1]) return 'Uso: *!resgatar <número do prêmio>* — vê a tabela com *!premios*.';
+  if (!n || !lista[n - 1]) return 'Uso: */resgatar <número do prêmio>* — vê a tabela com */premios*.';
   const premio = lista[n - 1];
   const saldo = saldoDe(ctx);
   if (saldo < premio.pontos) {
     return `💸 Saldo insuficiente, *${nomeDe(ctx)}*: tu tem *${saldo} kamenis 🪙* e "${premio.nome}" custa *${premio.pontos} kamenis 🪙*.\n` +
-      'Junta mais com *!desafio <nível>* e os jogos (!quiz, !forca...).';
+      'Junta mais com */desafio <nível>* e os jogos (/quiz, /forca...).';
   }
   pontuar(ctx, -premio.pontos, false); // desconta já; estorna se o líder recusar
   const estado = lerEstado();
@@ -231,9 +231,9 @@ function resgatar(resto, ctx) {
 // Retorna a resposta (string) ou null se não for comando de desafio.
 async function tratarDesafios(texto, ctx) {
   const t = (texto || '').trim();
-  // Print com legenda contendo !entregar (a legenda pode ter texto junto).
-  if (ctx && ctx.imagem && /(^|\s)!entregar\b/i.test(t)) return entregar(ctx);
-  if (!t.startsWith('!')) return null;
+  // Print com legenda contendo /entregar (a legenda pode ter texto junto).
+  if (ctx && ctx.imagem && /(^|\s)\/entregar\b/i.test(t)) return entregar(ctx);
+  if (!t.startsWith('/')) return null;
   const partes = t.slice(1).split(/\s+/);
   const cmd = norm(partes[0]);
   const resto = partes.slice(1).join(' ');

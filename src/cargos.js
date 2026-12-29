@@ -1,8 +1,8 @@
 'use strict';
 // Cargos do Fênix Bot 👑 — verificação centralizada (data/config.json):
-//   liderSupremo — acesso a TUDO: tudo que o líder pode (!aprovacoes,
-//     aprovar/recusar) E tudo que ADM de grupo pode (!jogos on/off,
-//     !conversa on/off), em qualquer grupo, mesmo sem ser ADM dele.
+//   liderSupremo — acesso a TUDO: tudo que o líder pode (/aprovacoes,
+//     aprovar/recusar) E tudo que ADM de grupo pode (/jogos on/off,
+//     /conversa on/off), em qualquer grupo, mesmo sem ser ADM dele.
 //   líder — dono, liderDesafios ou admins (cargo único de aprovação).
 // Números só dígitos com DDI+DDD. A comparação aceita a variação do 9º
 // dígito brasileiro: 556992655740 e 5569992655740 são a mesma pessoa.

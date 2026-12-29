@@ -76,7 +76,7 @@ async function iniciar() {
       console.log('\n📱 Escaneia este QR com o WhatsApp do NÚMERO SEPARADO do bot:\n');
       qrcode.generate(qr, { small: true });
     }
-    if (connection === 'open') console.log('✅ Fênix Bot conectado! Digita !menu num grupo pra testar.');
+    if (connection === 'open') console.log('✅ Fênix Bot conectado! Digita /menu num grupo pra testar.');
     if (connection === 'close') {
       const codigo = lastDisconnect && lastDisconnect.error && lastDisconnect.error.output
         ? lastDisconnect.error.output.statusCode : 0;
@@ -114,7 +114,7 @@ async function iniciar() {
             const meta = await sock.groupMetadata(msg.key.remoteJid);
             return meta.participants.map((p) => '@' + p.id.split('@')[0]);
           },
-          // Participantes com flag de ADM (pro !jogos on/off).
+          // Participantes com flag de ADM (pro /jogos on/off).
           participantesDetalhados: async () => {
             if (!msg.key.remoteJid.endsWith('@g.us')) return null;
             const meta = await sock.groupMetadata(msg.key.remoteJid);

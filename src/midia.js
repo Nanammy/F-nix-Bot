@@ -1,5 +1,5 @@
 'use strict';
-// Mídia: !musica <nome> (busca + confirmação) e !video <link>, via yt-dlp.
+// Mídia: /musica <nome> (busca + confirmação) e /video <link>, via yt-dlp.
 // Requer yt-dlp e ffmpeg instalados (ver README). Baixa só o que a pessoa
 // tem direito de baixar; alguns sites (Instagram) podem bloquear.
 const fs = require('fs');
@@ -58,7 +58,7 @@ function arquivoBaixado(dir) {
 
 async function baixarAudio(opcao, ctx) {
   if (opcao.duracao && opcao.duracao > MAX_DURACAO_MUSICA) {
-    return ctx.enviar({ text: `⏱️ Essa tem ${fmtDuracao(opcao.duracao)} e meu limite é 10 min. Escolhe outra com *!musica <nome>*.` });
+    return ctx.enviar({ text: `⏱️ Essa tem ${fmtDuracao(opcao.duracao)} e meu limite é 10 min. Escolhe outra com */musica <nome>*.` });
   }
   await ctx.enviar({ text: `⬇️ Baixando *${opcao.titulo}*...` });
   const dir = tmpDir();
@@ -92,7 +92,7 @@ async function baixarVideo(url, ctx) {
     if (!arquivo) throw new Error('arquivo não gerado');
     await ctx.enviar({ video: { url: arquivo }, mimetype: 'video/mp4', fileName: path.basename(arquivo) });
   } catch (e) {
-    await ctx.enviar({ text: '😕 Não consegui baixar esse vídeo. O site pode ter bloqueado (Instagram bloqueia bastante) ou ele passa de 60MB. Se for música, tenta *!musica <nome>* pra pegar só o áudio.' });
+    await ctx.enviar({ text: '😕 Não consegui baixar esse vídeo. O site pode ter bloqueado (Instagram bloqueia bastante) ou ele passa de 60MB. Se for música, tenta */musica <nome>* pra pegar só o áudio.' });
   } finally { limpar(dir); }
 }
 
@@ -103,7 +103,7 @@ async function tratarMidia(texto, ctx) {
 
   // Resposta de confirmação pendente (mensagem sem !)
   const pendente = pendentes.get(chave(ctx));
-  if (pendente && !t.startsWith('!')) {
+  if (pendente && !t.startsWith('/')) {
     if (Date.now() > pendente.expira) { pendentes.delete(chave(ctx)); return false; }
     if (norm === 'cancelar') {
       pendentes.delete(chave(ctx));
@@ -119,9 +119,9 @@ async function tratarMidia(texto, ctx) {
     return false; // outra conversa qualquer: ignora, pendente segue até expirar
   }
 
-  if (norm.startsWith('!musica')) {
-    const termo = t.slice('!musica'.length).trim();
-    if (!termo) { await ctx.enviar({ text: 'Uso: *!musica <nome>* — ex.: !musica tipo pain mhrap' }); return true; }
+  if (norm.startsWith('/musica')) {
+    const termo = t.slice('/musica'.length).trim();
+    if (!termo) { await ctx.enviar({ text: 'Uso: */musica <nome>* — ex.: /musica tipo pain mhrap' }); return true; }
     await ctx.enviar({ text: `🔎 Buscando *${termo}*...` });
     try {
       const opcoes = await buscarMusicas(termo);
@@ -136,10 +136,10 @@ async function tratarMidia(texto, ctx) {
     return true;
   }
 
-  if (norm.startsWith('!video')) {
-    const url = t.slice('!video'.length).trim();
+  if (norm.startsWith('/video')) {
+    const url = t.slice('/video'.length).trim();
     if (!/^https?:\/\/\S+$/.test(url)) {
-      await ctx.enviar({ text: 'Uso: *!video <link>* — cola o link do YouTube, Instagram ou TikTok.' });
+      await ctx.enviar({ text: 'Uso: */video <link>* — cola o link do YouTube, Instagram ou TikTok.' });
       return true;
     }
     await baixarVideo(url, ctx);
