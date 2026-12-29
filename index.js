@@ -159,4 +159,8 @@ async function iniciar() {
   });
 }
 
+// Erros internos do Baileys (ex.: bad-request ao reenviar mensagem) não derrubam o bot.
+process.on('unhandledRejection', (e) => console.error('Erro ignorado (bot continua):', e && e.message));
+process.on('uncaughtException', (e) => console.error('Erro ignorado (bot continua):', e && e.message));
+
 iniciar().catch((e) => { console.error('Erro fatal:', e); process.exit(1); });
