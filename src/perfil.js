@@ -282,7 +282,7 @@ function perfil(ctx) {
   const principalFicha = fichaPrincipal(p);
   const cargo = ehLiderSupremo(ctx) ? '👑 *LÍDER SUPREMO*\n'
     : ehLider(ctx) ? '👑 *Líder* do Fênix Bot\n' : '';
-  let r = `👤 *Perfil de ${principalFicha.nome}*\n` + cargo +
+  let r = `👤 Perfil de *${principalFicha.nome}*\n` + cargo +
     `👥 Personagens (${p.personagens.length}/${MAX_FICHAS}):\n${fmtFichas(p)}\n` +
     (totalKamas(p) != null ? `💰 Kamas total informado: *${fmtNum(totalKamas(p))} kamas*\n` : '') +
     `🪙 Kamenis: *${saldoDe(ctx)}*` +

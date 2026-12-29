@@ -32,65 +32,65 @@ const MENU = `╔═════════════════════
 Oi, aventureiro! Digita o comando:
 
 📅 *TODO DIA*
-!almanax → bônus e oferenda de hoje
-!almanax amanha → o de amanhã
-!evento → eventos ativos e prazos
+*!almanax* → bônus e oferenda de hoje
+*!almanax amanha* → o de amanhã
+*!evento* → eventos ativos e prazos
 
 👤 *PERFIL* (até 5 personagens)
-!registrar nome_classe_lvl → nova ficha, ex.: !registrar Hikary-Chan_osamodas_185
-!personagens → tuas fichas (!principal <nº> troca o principal ⭐)
-!atualizar perfil → guiado: nível, set, kamas 💰 e Almanax (+10 kamenis 🪙)
-!kamas 1 210393 / !set 1 Minotot → atalhos por ficha (kamas = total que a ficha tem)
-/perfil → consulta: fichas, kamenis 🪙, AlmaHero 🤝, desafio do dia
+*!registrar* nome_classe_lvl → nova ficha, ex.: *!registrar* Hikary-Chan_osamodas_185
+*!personagens* → tuas fichas (*!principal* <nº> troca o principal ⭐)
+*!atualizar perfil* → guiado: nível, set, kamas 💰 e Almanax (+10 kamenis 🪙)
+*!kamas* 1 210393 / *!set* 1 Minotot → atalhos por ficha (kamas = total que a ficha tem)
+*/perfil* → consulta: fichas, kamenis 🪙, AlmaHero 🤝, desafio do dia
 
 🗺️ *MISSÕES E ROTAS*
-!missao → lista TODAS as missões
-!missao <nome> → passo a passo
-!rota <nível> → o que fazer nesse nível
+*!missao* → lista TODAS as missões
+*!missao* <nome> → passo a passo
+*!rota* <nível> → o que fazer nesse nível
 
 🏰 *CALABOUÇOS*
-!calabouco <nome> → salas e mecânica
-!sucesso <nome> → sucessos da masmorra
+*!calabouco* <nome> → salas e mecânica
+*!sucesso* <nome> → sucessos da masmorra
 
 🛠️ *PROFISSÕES*
-!profissoes → lista todas
-!profissao <nome> → como pegar
-!upar <profissão> <nível> → plano da faixa de 10
+*!profissoes* → lista todas
+*!profissao* <nome> → como pegar
+*!upar* <profissão> <nível> → plano da faixa de 10
 
 🏅 *DESAFIOS DIÁRIOS*
-!desafio <teu nível> → desafio de masmorra do dia (vira às 19h)
-!entregar → manda junto com o print (legenda)
-!premios → tabela de prêmios no Dofus
-!resgatar <número> → troca kamenis 🪙 por prêmio
+*!desafio* <teu nível> → desafio de masmorra do dia (vira às 19h)
+*!entregar* → manda junto com o print (legenda)
+*!premios* → tabela de prêmios no Dofus
+*!resgatar* <número> → troca kamenis 🪙 por prêmio
 
 🤝 *ALMAHERO — quem ajuda ganha*
-!ajudou @pessoa <tipo> → registra quem te ajudou
-!almahero → teu saldo e título
-!almahero tabela → valores por tipo de ajuda
-!almahero top → ranking de quem mais ajuda
+*!ajudou* @pessoa <tipo> → registra quem te ajudou
+*!almahero* → teu saldo e título
+*!almahero tabela* → valores por tipo de ajuda
+*!almahero top* → ranking de quem mais ajuda
 
 💬 *CONVERSA*
-!conversa on/off → (só ADM do grupo) liga/desliga o papo comigo
+*!conversa on*/off → (só ADM do grupo) liga/desliga o papo comigo
 ligado: termina chamando *fênix?.* que eu respondo
 
 🎵 *MÍDIA*
-!musica <nome> → busca e confirma antes de baixar MP3
-!video <link> → baixa vídeo (YouTube/Instagram/TikTok)
+*!musica* <nome> → busca e confirma antes de baixar MP3
+*!video* <link> → baixa vídeo (YouTube/Instagram/TikTok)
 
 👑 *LÍDER* (só quem tem o cargo; líder supremo pode tudo)
-!aprovacoes → tudo que espera aprovação
+*!aprovacoes* → tudo que espera aprovação
 
 🎮 *JOGOS*
-!ppt pedra → desafia o grupo (!ppt bot pedra = contra mim)
-!sorteio a, b, c → sorteia (!sorteio grupo / numero 1 100)
-!forca → forca em grupo (!forca <letra>)
-!quiz → pergunta valendo kamenis 🪙
-!numero → adivinhe de 1 a 100
-!dado <aposta> → dado valendo kamenis 🪙
-!placar → ranking de kamenis 🪙
-!jogos on/off → (só ADM do grupo) liga/desliga os jogos
+*!ppt pedra* → desafia o grupo (*!ppt bot* pedra = contra mim)
+*!sorteio a*, b, c → sorteia (*!sorteio grupo* / numero 1 100)
+*!forca* → forca em grupo (*!forca* <letra>)
+*!quiz* → pergunta valendo kamenis 🪙
+*!numero* → adivinhe de 1 a 100
+*!dado* <aposta> → dado valendo kamenis 🪙
+*!placar* → ranking de kamenis 🪙
+*!jogos on*/off → (só ADM do grupo) liga/desliga os jogos
 
-ℹ️ !ajuda → como usar os comandos`;
+ℹ️ *!ajuda* → como usar os comandos`;
 
 const AJUDA = `ℹ️ *Como usar*
 • !menu — todos os comandos
