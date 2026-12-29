@@ -582,7 +582,7 @@ async function responder(texto) {
       return m ? fmtMissao(m) : `Não achei essa missão ainda (Fase 2 amplia). Digita *!missao* pra ver todas as que tenho.`;
     }
     case 'rota': return fmtRota(resto);
-    default: return `Não conheço */${cmd}* ainda. Digita *!menu* pra ver os comandos.`;
+    default: return `Não conheço *!${cmd}* ainda. Digita *!menu* pra ver os comandos.`;
   }
 }
 
