@@ -29,68 +29,87 @@ const lista = (d) => Object.values(d).map((i) => i.nome).join(', ');
 const MENU = `╔══════════════════════╗
    🦉 *FÊNIX BOT — DOFUS TOUCH*
 ╚══════════════════════╝
-Oi, aventureiro! Digita o comando:
 
 📅 *TODO DIA*
-*!almanax* → bônus e oferenda de hoje
-*!almanax amanha* → o de amanhã
-*!evento* → eventos ativos e prazos
+*!almanax*
+_!almanax amanha_
+*!evento*
 
-👤 *PERFIL* (até 5 personagens)
-*!registrar* nome_classe_lvl → nova ficha, ex.: *!registrar* Hikary-Chan_osamodas_185
-*!personagens* → tuas fichas (*!principal* <nº> troca o principal ⭐)
-*!atualizar perfil* → guiado: nível, set, kamas 💰 e Almanax (+10 kamenis 🪙)
-*!kamas* 1 210393 / *!set* 1 Minotot → atalhos por ficha (kamas = total que a ficha tem)
-*/perfil* → consulta: fichas, kamenis 🪙, AlmaHero 🤝, desafio do dia
+👤 *PERFIL*
+*!registrar*
+_!registrar Hikary-Chan_osamodas_185_
+*!personagens*
+_!principal 1_
+*!atualizar perfil*
+*!kamas*
+_!kamas 1 210393_
+*!set*
+_!set 1 Minotot_
+*/perfil*
 
 🗺️ *MISSÕES E ROTAS*
-*!missao* → lista TODAS as missões
-*!missao* <nome> → passo a passo
-*!rota* <nível> → o que fazer nesse nível
+*!missao*
+_!missao serrando para bambeli_
+*!rota*
+_!rota 120_
 
 🏰 *CALABOUÇOS*
-*!calabouco* <nome> → salas e mecânica
-*!sucesso* <nome> → sucessos da masmorra
+*!calabouco*
+_!calabouco skeunk_
+*!sucesso*
+_!sucesso skeunk_
 
 🛠️ *PROFISSÕES*
-*!profissoes* → lista todas
-*!profissao* <nome> → como pegar
-*!upar* <profissão> <nível> → plano da faixa de 10
+*!profissoes*
+*!profissao*
+_!profissao caçador_
+*!upar*
+_!upar caçador 50_
 
 🏅 *DESAFIOS DIÁRIOS*
-*!desafio* <teu nível> → desafio de masmorra do dia (vira às 19h)
-*!entregar* → manda junto com o print (legenda)
-*!premios* → tabela de prêmios no Dofus
-*!resgatar* <número> → troca kamenis 🪙 por prêmio
+*!desafio*
+_!desafio 184_
+*!entregar*
+*!premios*
+*!resgatar*
+_!resgatar 1_
 
-🤝 *ALMAHERO — quem ajuda ganha*
-*!ajudou* @pessoa <tipo> → registra quem te ajudou
-*!almahero* → teu saldo e título
-*!almahero tabela* → valores por tipo de ajuda
-*!almahero top* → ranking de quem mais ajuda
+🤝 *ALMAHERO*
+*!ajudou*
+_!ajudou @pessoa masmorra_
+*!almahero*
+_!almahero tabela_
+_!almahero top_
 
 💬 *CONVERSA*
-*!conversa on*/off → (só ADM do grupo) liga/desliga o papo comigo
-ligado: termina chamando *fênix?.* que eu respondo
+*!conversa on*
+*!conversa off*
+_como consigo asas de scarafolhas fênix?._
 
 🎵 *MÍDIA*
-*!musica* <nome> → busca e confirma antes de baixar MP3
-*!video* <link> → baixa vídeo (YouTube/Instagram/TikTok)
+*!musica*
+_!musica nome da música_
+*!video*
+_!video link do vídeo_
 
-👑 *LÍDER* (só quem tem o cargo; líder supremo pode tudo)
-*!aprovacoes* → tudo que espera aprovação
+👑 *LÍDER*
+*!aprovacoes*
 
 🎮 *JOGOS*
-*!ppt pedra* → desafia o grupo (*!ppt bot* pedra = contra mim)
-*!sorteio a*, b, c → sorteia (*!sorteio grupo* / numero 1 100)
-*!forca* → forca em grupo (*!forca* <letra>)
-*!quiz* → pergunta valendo kamenis 🪙
-*!numero* → adivinhe de 1 a 100
-*!dado* <aposta> → dado valendo kamenis 🪙
-*!placar* → ranking de kamenis 🪙
-*!jogos on*/off → (só ADM do grupo) liga/desliga os jogos
+*!ppt*
+_!ppt pedra_
+*!sorteio*
+_!sorteio pizza, lanche, sushi_
+*!forca*
+*!quiz*
+*!numero*
+*!dado*
+_!dado 50_
+*!placar*
+*!jogos on*
+*!jogos off*
 
-ℹ️ *!ajuda* → como usar os comandos`;
+ℹ️ *!ajuda*`;
 
 const AJUDA = `ℹ️ *Como usar*
 • !menu — todos os comandos
