@@ -31,11 +31,46 @@ const MENU = `╔═════════════════════
 ╚══════════════════════╝
 
 📅 *TODO DIA*
-*!almanax*
-_!almanax amanha_
-*!evento*
+*!menudia*
 
 👤 *PERFIL*
+*!menuperfil*
+
+🗺️ *MISSÕES E ROTAS*
+*!menumissoes*
+
+🏰 *CALABOUÇOS*
+*!menucalaboucos*
+
+🛠️ *PROFISSÕES*
+*!menuprofissoes*
+
+🏅 *DESAFIOS DIÁRIOS*
+*!menudesafios*
+
+🤝 *ALMAHERO*
+*!menualmahero*
+
+💬 *CONVERSA*
+*!menuconversa*
+
+🎵 *MÍDIA*
+*!menumidia*
+
+👑 *LÍDER*
+*!menulider*
+
+🎮 *JOGOS*
+*!menujogos*
+
+ℹ️ *!ajuda*`;
+
+const SUBMENUS = {
+  menudia: `📅 *TODO DIA*
+*!almanax*
+_!almanax amanha_
+*!evento*`,
+  menuperfil: `👤 *PERFIL*
 *!registrar*
 _!registrar Hikary-Chan_osamodas_185_
 *!personagens*
@@ -45,57 +80,48 @@ _!principal 1_
 _!kamas 1 210393_
 *!set*
 _!set 1 Minotot_
-*/perfil*
-
-🗺️ *MISSÕES E ROTAS*
+*/perfil*`,
+  menumissoes: `🗺️ *MISSÕES E ROTAS*
 *!missao*
 _!missao serrando para bambeli_
 *!rota*
-_!rota 120_
-
-🏰 *CALABOUÇOS*
+_!rota 120_`,
+  menucalaboucos: `🏰 *CALABOUÇOS*
 *!calabouco*
 _!calabouco skeunk_
 *!sucesso*
-_!sucesso skeunk_
-
-🛠️ *PROFISSÕES*
+_!sucesso skeunk_`,
+  menuprofissoes: `🛠️ *PROFISSÕES*
 *!profissoes*
 *!profissao*
 _!profissao caçador_
 *!upar*
-_!upar caçador 50_
-
-🏅 *DESAFIOS DIÁRIOS*
+_!upar caçador 50_`,
+  menudesafios: `🏅 *DESAFIOS DIÁRIOS*
 *!desafio*
 _!desafio 184_
 *!entregar*
 *!premios*
 *!resgatar*
-_!resgatar 1_
-
-🤝 *ALMAHERO*
+_!resgatar 1_`,
+  menualmahero: `🤝 *ALMAHERO*
 *!ajudou*
 _!ajudou @pessoa masmorra_
 *!almahero*
 _!almahero tabela_
-_!almahero top_
-
-💬 *CONVERSA*
+_!almahero top_`,
+  menuconversa: `💬 *CONVERSA*
 *!conversa on*
 *!conversa off*
-_como consigo asas de scarafolhas fênix?._
-
-🎵 *MÍDIA*
+_como consigo asas de scarafolhas fênix?._`,
+  menumidia: `🎵 *MÍDIA*
 *!musica*
 _!musica nome da música_
 *!video*
-_!video link do vídeo_
-
-👑 *LÍDER*
-*!aprovacoes*
-
-🎮 *JOGOS*
+_!video link do vídeo_`,
+  menulider: `👑 *LÍDER*
+*!aprovacoes*`,
+  menujogos: `🎮 *JOGOS*
 *!ppt*
 _!ppt pedra_
 *!sorteio*
@@ -107,9 +133,8 @@ _!sorteio pizza, lanche, sushi_
 _!dado 50_
 *!placar*
 *!jogos on*
-*!jogos off*
-
-ℹ️ *!ajuda*`;
+*!jogos off*`
+};
 
 const AJUDA = `ℹ️ *Como usar*
 • !menu — todos os comandos
@@ -245,6 +270,17 @@ async function responder(texto) {
   const resto = partes.slice(1).join(' ');
   switch (cmd) {
     case 'menu': return MENU;
+    case 'menudia': return SUBMENUS.menudia;
+    case 'menuperfil': return SUBMENUS.menuperfil;
+    case 'menumissoes': return SUBMENUS.menumissoes;
+    case 'menucalaboucos': return SUBMENUS.menucalaboucos;
+    case 'menuprofissoes': return SUBMENUS.menuprofissoes;
+    case 'menudesafios': return SUBMENUS.menudesafios;
+    case 'menualmahero': return SUBMENUS.menualmahero;
+    case 'menuconversa': return SUBMENUS.menuconversa;
+    case 'menumidia': return SUBMENUS.menumidia;
+    case 'menulider': return SUBMENUS.menulider;
+    case 'menujogos': return SUBMENUS.menujogos;
     case 'ajuda': case 'help': return AJUDA;
     case 'almanax': return fmtAlmanax(norm(resto).startsWith('amanha'));
     case 'evento': case 'eventos': return EVENTOS;
