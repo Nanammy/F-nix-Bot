@@ -59,6 +59,9 @@ _Dofus Touch_
 🌷 *CONVERSA*
 *!menuconversa*
 
+🌼 *MECÂNICAS DOFUS*
+*!menumecanicas*
+
 🌻 *MÍDIA*
 *!menumidia*
 
@@ -159,6 +162,11 @@ _!almahero top_
 
 *!conversa off*
 _como consigo asas de scarafolhas fênix?._
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menumecanicas: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *MECÂNICAS DOFUS*
+*!bonusexp*
+_!bonusexp_
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
   menumidia: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *MÍDIA*
@@ -365,6 +373,22 @@ function fmtMontarias() {
   return r;
 }
 
+const BONUSEXP = `⭐ *Bônus de XP — como funciona*
+
+Itens como o Dofus Cenowa dão *bônus de XP de potência 1*: somam *+25% do XP base* da luta no teu ganho.
+
+O XP base é o valor "limpo" da luta, antes de qualquer bônus. O item pega esse valor, calcula 25% dele e adiciona por cima.
+
+*Exemplo:* luta valendo *100.000 de XP base*
+• Sem o Cenowa: 100.000
+• Com o Cenowa: 100.000 + 25.000 = *125.000 de XP*
+
+A cada 4 lutas com ele, tu ganha o equivalente a 5 sem ele.
+
+*Detalhe:* o bônus é sobre o XP base, não sobre o total final. Ele não multiplica os outros bônus, só soma a parte dele.
+
+De quebra, o Cenowa dá *+25 em Força, Sorte, Inteligência e Agilidade*.`;
+
 const GUIA = `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🔥 *FÊNIX BOT — guia de Dofus Touch*
 
@@ -475,6 +499,8 @@ async function responder(texto) {
     case 'menudesafios': return SUBMENUS.menudesafios;
     case 'menualmahero': return SUBMENUS.menualmahero;
     case 'menuconversa': return SUBMENUS.menuconversa;
+    case 'menumecanicas': case 'mecanicas': return SUBMENUS.menumecanicas;
+    case 'bonusexp': case 'bonusxp': return BONUSEXP;
     case 'menumidia': return SUBMENUS.menumidia;
     case 'menulider': return SUBMENUS.menulider;
     case 'menujogos': return SUBMENUS.menujogos;
