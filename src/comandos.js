@@ -290,6 +290,26 @@ function fmtMenuMissoes() {
   return r;
 }
 
+function fmtMenuCalaboucos() {
+  const ordenados = Object.values(calaboucos).slice().sort((a, b) =>
+    (typeof a.nivel === 'number' ? a.nivel : 999) - (typeof b.nivel === 'number' ? b.nivel : 999) ||
+    a.nome.localeCompare(b.nome, 'pt-BR'));
+  let r = `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*\n🌷 *CALABOUÇOS* (${ordenados.length})\n` +
+    `Toca no comando pra abrir. Sucessos: */sucesso <nome>*\n`;
+  let faixaAtual = null;
+  for (const c of ordenados) {
+    const faixa = typeof c.nivel === 'number' ? Math.floor(c.nivel / 50) * 50 : null;
+    if (faixa !== faixaAtual) {
+      faixaAtual = faixa;
+      r += `\n📍 *Nível ${faixa === null ? '?' : faixa + '–' + (faixa + 49)}*\n`;
+    }
+    const chamada = norm(c.nome).replace(/^calabouco d[aeo]s? /, '').split(' ').slice(0, 3).join(' ');
+    r += `• nv.${c.nivel} *${c.nome}* → /calabouco ${chamada}\n`;
+  }
+  r += `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`;
+  return r;
+}
+
 function fmtRota(nivel) {
   const n = parseInt(nivel, 10);
   if (!n) return 'Uso: /rota <nível> — ex.: /rota 120';
@@ -330,7 +350,7 @@ async function responder(texto) {
     case 'menudia': return SUBMENUS.menudia;
     case 'menuperfil': return SUBMENUS.menuperfil;
     case 'menumissoes': return SUBMENUS.menumissoes;
-    case 'menucalaboucos': return SUBMENUS.menucalaboucos;
+    case 'menucalaboucos': case 'calaboucos': return fmtMenuCalaboucos();
     case 'menuprofissoes': return SUBMENUS.menuprofissoes;
     case 'menudesafios': return SUBMENUS.menudesafios;
     case 'menualmahero': return SUBMENUS.menualmahero;
@@ -354,8 +374,9 @@ async function responder(texto) {
       return p ? fmtUpar(p, nivel) : `Uso: /upar <profissão> <nível> — ex.: /upar cacador 40\nTenho: ${lista(profissoes)}`;
     }
     case 'calabouco': case 'masmorra': case 'dg': {
+      if (!resto.trim()) return fmtMenuCalaboucos();
       const c = buscar(calaboucos, resto);
-      return c ? fmtCalabouco(c) : `Não achei esse calabouço. Tenho: ${lista(calaboucos)}`;
+      return c ? fmtCalabouco(c) : `Não achei esse calabouço. Lista completa: */menucalaboucos*`;
     }
     case 'sucesso': case 'sucessos': {
       const c = buscar(calaboucos, resto);
