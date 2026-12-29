@@ -13,6 +13,15 @@ const {
   downloadMediaMessage,
 } = require('@whiskeysockets/baileys');
 const { tratarMensagem } = require('./src/comandos');
+
+// Silencia o spam de "Failed to decrypt" do libsignal (sessões antigas);
+// o bot continua funcionando normalmente.
+const _log = console.log.bind(console);
+const _err = console.error.bind(console);
+const ehSpamDecrypt = (args) => args.some((a) => typeof a === 'string' &&
+  (a.includes('Failed to decrypt') || a.includes('Session error') || a.includes('MessageCounterError')));
+console.log = (...args) => { if (!ehSpamDecrypt(args)) _log(...args); };
+console.error = (...args) => { if (!ehSpamDecrypt(args)) _err(...args); };
 const { escolherMetodo, pedirCodigoPareamento } = require('./src/login');
 
 // Método escolhido na primeira vez (vale pras reconexões, sem perguntar de novo).
