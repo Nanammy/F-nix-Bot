@@ -314,8 +314,12 @@ function fmtRota(nivel) {
   const n = parseInt(nivel, 10);
   if (!n) return 'Uso: /rota <nível> — ex.: /rota 120';
   const faixa = rotas.faixas.find((f) => n >= f.de && n <= f.ate) || rotas.faixas[rotas.faixas.length - 1];
-  return `🗺️ *Rota nível ${n}* (${faixa.de}–${faixa.ate})\n` +
-    faixa.dicas.map((d) => `• ${d}`).join('\n') + `\n_${rotas.nota}_`;
+  let r = `🗺️ *Rota nível ${n}* (${faixa.de}–${faixa.ate})`;
+  if (faixa.xp) r += `\n\n⭐ *XP:* ${faixa.xp}`;
+  if (faixa.kamas) r += `\n\n💰 *Kamas:* ${faixa.kamas}`;
+  if (faixa.dicas && faixa.dicas.length) r += `\n\n💡 *Dicas:*\n` + faixa.dicas.map((d) => `• ${d}`).join('\n');
+  if (rotas.nota) r += `\n_${rotas.nota}_`;
+  return r;
 }
 
 const EVENTOS = `🎉 *Eventos ativos* (confere as datas no jogo)

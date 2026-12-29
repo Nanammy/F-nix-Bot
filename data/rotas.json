@@ -1,1 +1,113 @@
-{"faixas":[{"ate":50,"de":1,"dicas":["Missões de Astrub e arredores; diárias leves.","Masmorras do teu nível com chave barata; sucesso fácil rende XP.","Profissão de coleta cedo paga as chaves."]},{"ate":100,"de":50,"dicas":["Ilha dos Wabbit e Pandala introdutória rumo ao Dofus Cenowa.","Casa Assombrada [-13,-41] e Ninho do Kwakwa [-4,-7] pra farm/XP.","Almanax todo dia: oferenda + bônus (!almanax)."]},{"ate":140,"de":100,"dicas":["Koulosse e Moon (nível 100) pra treinar mecânica.","Skeunk (120) pelo Dofus Kaliptus (+40 Prospecção).","Frigost: missões em ordem, sem pular etapa."]},{"ate":180,"de":140,"dicas":["Fecha set do nível e troféus Maior do teu elemento.","Missões rápidas pendentes primeiro (!missao <nome>).","Farm de masmorra fácil com chave própria."]},{"ate":200,"de":180,"dicas":["Conteúdo em grupo rende mais que solar travado.","Eventos ativos (!evento) e Almanax de XP/drop nos dias bons.","Dofus de fim de jogo um por vez, com mecânica estudada (!calabouco <nome>)."]}],"nota":"Rota simples da Fase 1; detalhe por nível entra na Fase 2."}
+{
+ "faixas": [
+  {
+   "de": 1,
+   "ate": 20,
+   "xp": "1-15: missões do arquipélago de Albuera (início do Touch, não Incarnam) até sair por volta do 15; faça o calabouço da Belladone e seus sucessos. 15-20: missões principais de Astrub rumo ao Dofus Prateado + sucessos de exploração; lutas curtas nas Calanques de Astrub contra Pichons (confere no jogo a coordenada) e sucessos de monstros do nível. Priorize grupos perto do seu nível e luta rápida, sem procurar estrelas (grupos não têm mais estrelas no Touch atual).",
+   "kamas": "Kamas e equipamentos das missões de Albuera (primeiros dois conjuntos) e de Astrub; sucessos de exploração/monstros pagam XP e kamas. Não gaste comprando set: use o de Albuera e, em Astrub, aprenda uma profissão de coleta numa oficina para vender o que colher no caminho (confere preço no HdV, sem preço fixo aqui).",
+   "dicas": [
+    "Não monte set de Sabedoria para XP: no Touch atual luta rápida com set de combate rende mais.",
+    "Até o nível 40 dá para trocar de classe no Kanojedo de Albuera ou no Templo de Astrub (confere no jogo) — teste antes de investir.",
+    "Comece as séries de missões de calabouços (Volta ao Mundo / Heróis de araque) antes de entrar num calabouço, para a mesma luta valer em dobro."
+   ]
+  },
+  {
+   "de": 20,
+   "ate": 40,
+   "xp": "Sucessos de exploração de Bonta e Brakmar (poções de cidade no HdV) levam fácil rumo ao 25; Calanques de Astrub (Pichons) e calabouço Arenoso; Tocas: Piu nv.25 e Ploup nv.35; Calabouço dos Campos nv.30 no caminho para Tainela (Papatudos). Alterne Pius/Papatudos conforme o elemento da classe e faça sucessos de monstros: Pius, Papatudos, Cogumelos. Coordenadas: confere no jogo.",
+   "kamas": "Profissões de coleta no personagem principal (Papycha sugere 3 de coleta) vendendo os recursos colhidos que você não for usar; sucessos de monstros/calabouços; drops de Piu/Papatudo para montar/vender peças do nível (confere preço no HdV). Missões diárias a partir do nv.30 dão XP e recompensas variadas (confere no jogo).",
+   "dicas": [
+    "Faça as 4 Tocas dos arredores na missão de endurecer para liberar teleporte entre tocas; repita validando os sucessos.",
+    "Dica do Hikary: no HdV, compre item 'verdinho' abaixo da metade do preço médio e revenda perto do preço normal — confira sempre o preço médio antes, sem inventar valor.",
+    "Arco de raiz de Abraknyde dá +1 PA a partir do nv.30 (confere no jogo se ainda compensa para sua classe)."
+   ]
+  },
+  {
+   "de": 40,
+   "ate": 60,
+   "xp": "Toca Tofu nv.45 e Toca Papatudo nv.55; calabouços nv.40 Escarafolhas, Bworks e Tofus, nv.50 Larvas, Esqueletos, Kwakwa, Casa Assombrada e Gruta Hesque/Otomai (confere no jogo nomes/coordenadas); Tainela contra Papatudos até o Papatudo Real nv.55. Aos 50, praias da Ilha de Otomai: monstros fáceis, boa XP. Feche sucessos de calabouços 1-50 e sucessos de monstros da zona antes de repetir sala.",
+   "kamas": "Recursos das praias de Otomai vendem bem (confere preço no HdV); venda chaves recebidas do mestre de chaves usando o molho de chaves nos calabouços; capture chefes de calabouço e arquimonstros só depois de conferir o preço da pedra de alma no HdV. Almanax diário: entregue a oferenda do dia e avance rumo ao Dolamanax (confere a oferenda no jogo).",
+   "dicas": [
+    "Dica do Hikary: levas de 12 chaves do Papatudo (nv.55) e da Gruta de Otomai são farm fácil — compare o líquido das duas no seu servidor antes de escolher.",
+    "Antes da Volta ao Mundo, passe em [-1,2] na oficina dos Ferreiros de Amakna e fale com Hanniboul Smisse: as missões dele validam durante a progressão.",
+    "Ninho do Kwakwa nv.50 libera a magia de captura de almas (confere no jogo) — é o que permite vender pedras depois."
+   ]
+  },
+  {
+   "de": 60,
+   "ate": 80,
+   "xp": "Calabouços nv.60 Blops Reais (Coco, Índigo, Griotte, Reinette), Kanniboul e Castelo do Wa Wabbit; Tocas Sanglier Celeste nv.65 e Arakne Celeste nv.75 (confere nomes em português no jogo); nv.70 Calabouço dos Craqueleurs, Arca de Otomai e Laboratório de Brumen Tinctorias (Sidimote). A partir de ~65 alterne praia de Otomai com grupos pequenos de Esqueletos nos cemitérios de Bonta/Brakmar e monstros das Terras de Sidimote. Coordenadas: confere no jogo.",
+   "kamas": "Kolizeu a partir dessa faixa: XP + kolizetons trocáveis por itens vendáveis (confere no jogo o que vale no seu servidor, sem preço inventado); recursos de Otomai/Sidimote e drops dos Blops/Kanniboul para o HdV; continue Almanax diário, missões diárias e venda de pedras de alma conferindo preço antes de capturar.",
+   "dicas": [
+    "Faça os sucessos de monstros da zona (tartarugas, plantas, Kannibouls) antes do calabouço Kanniboul.",
+    "Mantenha o set atualizado: luta curta rende mais que grupo forte e lento; se o calabouço travar, melhore o set ou leve ajuda em vez de repetir sem sucesso.",
+    "Dica do Hikary: siga de olho no HdV — verdinho abaixo da metade do preço médio, revenda perto do normal."
+   ]
+  },
+  {
+   "de": 80,
+   "ate": 100,
+   "xp": "Alterna praias da Ilha de Otomai (monstros fáceis, boa XP — Papycha, faixa 50-120), grupos pequenos de Chafers nos cemitérios de Bonta e Brakmar e Landes de Sidimote procurando grupos com muitas estrelas; completa sucessos da faixa. Em grupo, Árvore Hakam (Otomai) com grupo que tenha ao menos um Kaskargo. Fecha a rota Wabbit/Cenowa (~80, contexto do bot; acesso Wabbit pela missão com o Assistente de Otomai em [-2,-4]) e prepara o 100: missões dos Nimbos antes do calabouço da zona e Koulosse (100) ao chegar. Coordenadas das zonas de farm: confere no jogo (guia de XP do Papycha é antigo, sem coordenadas).",
+   "kamas": "Recursos das praias de Otomai, que o Papycha indica que vendem bem (confere o preço no HdV do teu servidor, sem preço fixo). Usa o molho de chaves nos calabouços e vende as chaves recebidas do mestre de chaves; captura alma de chefes e arquimonstros só depois de conferir o preço da pedra no HdV. Profissões de coleta no personagem principal e revende o que colher sem uso definido.",
+   "dicas": [
+    "Dica do Hikary: levas de 12 chaves do Papatudo e da Gruta de Otomai para farm de calabouço fácil, comparando o líquido no fim.",
+    "Dica do Hikary: flip no HdV — compra item 'verdinho' abaixo da metade do preço médio e revende perto do preço normal.",
+    "Grupo de monstros perto do nível total do teu grupo rende melhor que grupo muito acima; confere estrelas e desafio antes de entrar."
+   ]
+  },
+  {
+   "de": 100,
+   "ate": 120,
+   "xp": "Ao bater 100, abre Frigost: missão 'La terre banquise' com o Capitão Ardier em [-34,-16] (Baía de Cania, nível 100 mínimo) e memoriza o zaap da Bourgade; 'Bienvenue à Frigost' começa com a Prefeita Cantile em [-77,-42]. Alterna missões de Frigost, Pandala e Cania ficando em zona do teu nível, sem largar Otomai/Sidimote/Árvore Hakam, que o Papycha mantém até 120. Faz o Koulosse (100, libera a magia de domesticar montaria) e, em grupo, testa a Ilha da Ascensão (conteúdo 100-200, modo Clássico com monstros 100-200). Prepara Royalmouth e Skeunk, ambos 120. Coordenadas de entrada dos calabouços: confere no jogo.",
+   "kamas": "Recursos de Frigost usados em receitas e chaves: Pluma do Timansot (nv.115, entra na Chave Mansot e em itens 120-151), Pele de Mansobèse (nv.120, Chave Mansot e set Frigostine) e Perce-neige (nv.100, receitas de Alquimista nv.100) — confere demanda e preço no HdV antes de farmar em massa. Na Ilha da Ascensão, Shushetons (ligados à conta) trocam por recursos não ligados no PNJ da ilha, revendáveis se houver demanda (confere no jogo).",
+   "dicas": [
+    "Dica do Hikary: mantém as levas de 12 chaves (Papatudo/Gruta de Otomai) enquanto Frigost ainda está pesado, e compara o líquido com o farm novo.",
+    "Dica do Hikary: flip no HdV — item 'verdinho' abaixo da metade do preço médio, revenda perto do normal.",
+    "Antes de farmar drop, abre o bestiário no jogo: ele mostra se a Prospecção afeta aquele item; nem todo recurso de monstro é afetado."
+   ]
+  },
+  {
+   "de": 120,
+   "ate": 140,
+   "xp": "Frigost vira a base: missões da ilha, Mansots e monstros da Floresta dos Pins Perdus em grupo, Estufa do Royalmouth (120) e Skeunk (120, Dofus Kaliptus de Prospecção para melhorar o butim). Perto do 140, atualiza o set e prepara Escavação do Mansot Real (140), Kanigroula (140), Carvalho Mole (140, contexto do bot) e Tynril (140); Lac Gelé e Berceau d'Alma entram na transição do 140. Ilha da Ascensão continua como alternativa em grupo. Coordenadas de entrada: confere no jogo.",
+   "kamas": "Farm de recursos de Mansot e da Floresta dos Pins Perdus com uso em chave e set: Pluma do Timansot (115), Pele de Mansobèse (120), Duvet de Mamansot (125) e Óleo de Mansot (135), ingredientes da Chave Mansot (140) e do set Frigostine; Essência de Mansot Real (140) é de craft de Alquimista a partir de drops do chefe. Carne de Mansot conservada (Caçador nv.120) para quem tem a profissão. Tudo sem preço inventado: confere o HdV e o bestiário (Prospecção só afeta parte dos drops; desafio de butim e Bonus Pack ajudam conforme o tipo de item).",
+   "dicas": [
+    "Dica do Hikary: flip no HdV continua valendo — 'verdinho' abaixo da metade do preço médio, revenda perto do normal; não trava kamas em item sem giro.",
+    "Skeunk/Kaliptus antes de sessão longa de drop: Prospecção extra só ajuda nos itens que o bestiário marca como afetados.",
+    "Não força calabouço 140 mal equipado: Royalmouth/Skeunk e missões de Frigost rendem XP e recursos enquanto monta o set do 140."
+   ]
+  },
+  {
+   "de": 140,
+   "ate": 160,
+   "xp": "Frigost: Berço de Alma, Floresta dos Pinheiros Perdidos e Lago Gelado em grupos de nível perto do grupo; calabouços Excavação do Mansot Real (140), Tynril (140, Árvore Hakam/Otomai) e, aos 150, Ben o Ripate para abrir Lágrimas de Ouronigride (zona pesada: não insistir se a luta arrastar). Sucessos de calabouço/monstro antes de repetir sala. Coordenadas das entradas: confere no jogo.",
+   "kamas": "Recursos e essências dos chefes 140-150 e drops das zonas de Frigost/Kaliptus para vender ou craftar; conferir no bestiário em jogo se o drop é afetado por Prospecção e fazer desafios de saque. Sem preço fixo: conferir o HdV do servidor antes de farmar.",
+   "dicas": [
+    "Luta curta em grupo de nível próximo rende mais que grupo forte e lento; sem estrelas nos grupos no Touch atual.",
+    "Dica do Hikary: flip no HdV — comprar item 'verdinho' abaixo da metade do preço médio e revender perto do preço normal."
+   ]
+  },
+  {
+   "de": 160,
+   "ate": 180,
+   "xp": "Calabouços 160 Kimbo, Obsidemon (abre Crevasse Perge/Fenda, boa zona de XP até ~170) e Minotot; depois Tengu Givrefoux/Snowfoux (~170), Floresta Petrificada/Korriandre e início de Pandala (zonas 160-200; missões da região a partir de 170, Akwadala na faixa). Alternar com Ilha da Ascensão em trio (100-200, entrada [-73,-17]) e missões de Frigost/Pandala. Coordenadas das demais entradas: confere no jogo.",
+   "kamas": "Essências e recursos de Kimbo/Obsidemon/Minotot e drops de Pandala/Frigost para craft dos sets da faixa ou venda; sucessos e missões pagam XP+kamas. Conferir demanda/preço no HdV antes; nenhum preço garantido.",
+   "dicas": [
+    "Variar zona/calabouço/missão para não travar em luta longa; sucesso pendente primeiro.",
+    "Dica do Hikary: flip no HdV — comprar 'verdinho' abaixo da metade do preço médio e revender perto do normal, inclusive montando dezena."
+   ]
+  },
+  {
+   "de": 180,
+   "ate": 200,
+   "xp": "Pandala continuação (Terrdala ~180, Feudala ~190, Aerdala/Plantala/Grobe ~200 — níveis por zona confere no jogo) + Frigost: Givrefoux, Cavernas do Kolosso (190), Mina de Sakaï (190), Antichambre dos Gloursons (fontes divergem 190/200: confere no jogo) e, perto do 200, Frigost 3 (Missiz Frizz, Sylargh, Klime, Nileza, Conde Harebourg). Ilha da Ascensão em trio [-73,-17] como alternativa; Dédalo/Labirinto é só nível 200. Coordenadas das demais entradas: confere no jogo.",
+   "kamas": "Recursos/essências dos chefes 190-200 e de Pandala para craft/venda, recompensas de missões/sucessos de Frigost e Pandala (Dofus de Gelo/Domakuro pelas missões); Ascensão dá recompensas por andar/ranking. Conferir HdV do servidor; sem inventar preço nem prometer drop raro.",
+   "dicas": [
+    "170-200 é lento: variar atividades e fechar sucessos/missões em vez de repetir uma sala só.",
+    "Dica do Hikary: flip no HdV — 'verdinho' abaixo da metade do preço médio, revender perto do normal.",
+    "Dimensões Divinas não existem no Touch: não usar rota de PC/3."
+   ]
+  }
+ ],
+ "nota": "Rotas verificadas no Dofus Touch (Papycha, Ankama Touch, Atlas Touch); preco de HdV e do servidor, conferir antes de farmar."
+}
