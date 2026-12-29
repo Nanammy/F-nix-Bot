@@ -26,114 +26,161 @@ function buscar(dicionario, termo) {
 }
 const lista = (d) => Object.values(d).map((i) => i.nome).join(', ');
 
-const MENU = `╔══════════════════════╗
-   🦉 *FÊNIX BOT — DOFUS TOUCH*
-╚══════════════════════╝
+const MENU = `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+   🦉 *FÊNIX BOT*
+_Dofus Touch_
 
-📅 *TODO DIA*
+🌷 *TODO DIA*
 */menudia*
 
-👤 *PERFIL*
+🌻 *PERFIL*
 */menuperfil*
 
-🗺️ *MISSÕES E ROTAS*
+🌺 *MISSÕES E ROTAS*
 */menumissoes*
 
-🏰 *CALABOUÇOS*
+🌹 *CALABOUÇOS*
 */menucalaboucos*
 
-🛠️ *PROFISSÕES*
+🌼 *PROFISSÕES*
 */menuprofissoes*
 
-🏅 *DESAFIOS DIÁRIOS*
+💐 *DESAFIOS DIÁRIOS*
 */menudesafios*
 
-🤝 *ALMAHERO*
+🌸 *ALMAHERO*
 */menualmahero*
 
-💬 *CONVERSA*
+🌷 *CONVERSA*
 */menuconversa*
 
-🎵 *MÍDIA*
+🌻 *MÍDIA*
 */menumidia*
 
-👑 *LÍDER*
+🌺 *LÍDER*
 */menulider*
 
-🎮 *JOGOS*
+🌹 *JOGOS*
 */menujogos*
 
-ℹ️ */ajuda*`;
+🌼 */ajuda*
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`;
 
 const SUBMENUS = {
-  menudia: `📅 *TODO DIA*
+  menudia: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *TODO DIA*
 */almanax*
 _/almanax amanha_
-*/evento*`,
-  menuperfil: `👤 *PERFIL*
+
+*/evento*
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menuperfil: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *PERFIL*
 */registrar*
 _/registrar Hikary-Chan_osamodas_185_
+
 */personagens*
 _/principal 1_
+
 */atualizar perfil*
+
 */kamas*
 _/kamas 1 210393_
+
 */set*
 _/set 1 Minotot_
-*/perfil*`,
-  menumissoes: `🗺️ *MISSÕES E ROTAS*
+
+*/perfil*
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menumissoes: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *MISSÕES E ROTAS*
 */missao*
 _/missao serrando para bambeli_
+
 */rota*
-_/rota 120_`,
-  menucalaboucos: `🏰 *CALABOUÇOS*
+_/rota 120_
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menucalaboucos: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *CALABOUÇOS*
 */calabouco*
 _/calabouco skeunk_
+
 */sucesso*
-_/sucesso skeunk_`,
-  menuprofissoes: `🛠️ *PROFISSÕES*
+_/sucesso skeunk_
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menuprofissoes: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *PROFISSÕES*
 */profissoes*
+
 */profissao*
 _/profissao caçador_
+
 */upar*
-_/upar caçador 50_`,
-  menudesafios: `🏅 *DESAFIOS DIÁRIOS*
+_/upar caçador 50_
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menudesafios: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *DESAFIOS DIÁRIOS*
 */desafio*
 _/desafio 184_
+
 */entregar*
+
 */premios*
+
 */resgatar*
-_/resgatar 1_`,
-  menualmahero: `🤝 *ALMAHERO*
+_/resgatar 1_
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menualmahero: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *ALMAHERO*
 */ajudou*
 _/ajudou @pessoa masmorra_
+
 */almahero*
 _/almahero tabela_
-_/almahero top_`,
-  menuconversa: `💬 *CONVERSA*
+_/almahero top_
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menuconversa: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *CONVERSA*
 */conversa on*
+
 */conversa off*
-_como consigo asas de scarafolhas fênix?._`,
-  menumidia: `🎵 *MÍDIA*
+_como consigo asas de scarafolhas fênix?._
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menumidia: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *MÍDIA*
 */musica*
 _/musica nome da música_
+
 */video*
-_/video link do vídeo_`,
-  menulider: `👑 *LÍDER*
-*/aprovacoes*`,
-  menujogos: `🎮 *JOGOS*
+_/video link do vídeo_
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menulider: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *LÍDER*
+*/aprovacoes*
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menujogos: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+🌷 *JOGOS*
 */ppt*
 _/ppt pedra_
+
 */sorteio*
 _/sorteio pizza, lanche, sushi_
+
 */forca*
+
 */quiz*
+
 */numero*
+
 */dado*
 _/dado 50_
+
 */placar*
+
 */jogos on*
-*/jogos off*`
+
+*/jogos off*
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`
 };
 
 const AJUDA = `ℹ️ *Como usar*
