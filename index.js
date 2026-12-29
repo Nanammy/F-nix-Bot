@@ -61,7 +61,8 @@ async function iniciar() {
   // Login por código: pede o código de pareamento logo após conectar.
   // (O QR continua sendo gerado por baixo, mas não é mostrado nesse modo.)
   if (!sock.authState.creds.registered && metodoLogin && metodoLogin.tipo === 'codigo') {
-    setTimeout(() => pedirCodigoPareamento(sock, metodoLogin.numero), 3000);
+    const numeroPareamento = metodoLogin.numero;
+    setTimeout(() => pedirCodigoPareamento(sock, numeroPareamento), 3000);
   }
 
   sock.ev.on('connection.update', (update) => {
