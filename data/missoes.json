@@ -2061,5 +2061,1809 @@
    "Aceitar trabalhar para o Capitão Amakna."
   ],
   "nota": "fonte: https://papycha.fr/quete-bienvenue-a-la-foire-du-trool/"
+ },
+ "a-colheita-eterna-dofus-ocre": {
+  "aliases": [
+   "L'éternelle moisson",
+   "colheita eterna",
+   "Dofus Ocre",
+   "Ochre Dofus Touch"
+  ],
+  "nivel": 180,
+  "nivelNota": "mínimo 40 verificado na fonte Touch; 180 é faixa estimada de conclusão, confere no jogo — item +1 PA, ligado à conta por 3 meses ao obter",
+  "nome": "A colheita eterna (Dofus Ocre)",
+  "nota": "fonte: https://papycha.fr/quete-leternelle-moisson/ e https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "Pré-requisito: ter a magia Captura de Alma (comprar no HdV ou pegar no calabouço do Kwakwa). Começa com Otomaï em [-55,15], tronco da Árvore Hakam, Selva Obscura; oferecer ajuda.",
+   "Capturar as almas pedidas nas 32 etapas com as pedras que Otomaï entrega. Dica da fonte: reunir primeiro arquimonstros, depois chefes de calabouço e por último monstros normais.",
+   "Alma do Dark Vlad: só na etapa dela, ligada ao personagem, sem precisar de pedra equipada e não comprável.",
+   "No fim, com a pedra de alma perfeita equipada, capturar a alma do Kralamouro Gigante no antro dele (aberto só do dia 1 ao 7 de cada mês; precisa da chave) e entregar a Otomaï para receber o Dofus Ocre."
+  ]
+ },
+ "a-geada-das-revelacoes": {
+  "aliases": [
+   "Le givre des révélations",
+   "geada das revelacoes",
+   "Conde Harebourg revelacoes"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — inclui o calabouço do Conde Harebourg",
+  "nome": "A geada das revelações",
+  "nota": "fonte: https://papycha.fr/quete-le-givre-des-revelations/",
+  "passos": [
+   "Pré-requisito: Quente e frio. Começa com Nileza no Laboratório de Nileza [-61,-74].",
+   "Medir temperaturas na Torre da Clepsidra (último andar, diante do calabouço do Conde, e subsolo) e voltar a Nileza; falar com Hazieff nos Geofomos.",
+   "Com a picareta vibrante, descer com Waldos nas profundezas do Lago Gelado [-64,-55] (exige Luz sobre a sombra), interagir com o bloco de Taroudium e voltar a Hazieff e Nileza.",
+   "Falar com as três Nordes na Fenda Perge [-76,-80] (Atroskulda, Clothurde, Lachandi).",
+   "Vencer o Conde Harebourg no calabouço dele, entregar o relógio, interagir com o pedestal do Dofus Gelado e falar com Djaul e Jiva; ao terminar abre Mil e um dias, um destino e O Dofus Gelado."
+  ]
+ },
+ "a-maquina-de-desmontar-o-tempo": {
+  "aliases": [
+   "La machine à démonter le temps",
+   "maquina de desmontar o tempo",
+   "estabilizador temporal"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — sala das lajes exige vários personagens (fonte Touch diz 6)",
+  "nome": "A máquina de desmontar o tempo",
+  "nota": "fonte: https://papycha.fr/quete-la-machine-a-demonter-le-temps/",
+  "passos": [
+   "Começa com Hazieff Taroun no pé da Torre da Clepsidra [-62,-79].",
+   "Falar com o Doutor Hou em Sufokia [20,25] e depois com o Vigilante/Henual em [2,1] — só 5 min antes da hora cheia e com vários personagens para as salas de lajes.",
+   "Reunir os ingredientes do estabilizador pedidos por Henual (engrenagens de ouro dropam 10% nos monstros indicados na fonte) e voltar a ele a qualquer hora.",
+   "Colocar o estabilizador temporal no 1º andar da Clepsidra e vencer as 3 cronoanomalias na torre.",
+   "Ativar o estabilizador e voltar a Hazieff para terminar."
+  ]
+ },
+ "a-melodia-de-um-sonho-dofus-ebano": {
+  "aliases": [
+   "La mélopée d'un songe",
+   "melodia de um sonho"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — 2ª parte da cadeia do Ébano (sucesso Tormento decisivo)",
+  "nome": "A melodia de um sonho (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: sucesso Na sombra há tempo demais concluído (Ankama Touch).",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "a-sombra-que-escorre-dofus-ebano": {
+  "aliases": [
+   "L'ombre qui coule",
+   "sombra que escorre"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — cadeia do Ébano",
+  "nome": "A sombra que escorre (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: A melodia de um sonho.",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "a-ultima-carta": {
+  "aliases": [
+   "La dernière carte",
+   "a ultima carta Missiz Frizz"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — inclui a Forjafria de Missiz Frizz",
+  "nome": "A última carta",
+  "nota": "fonte: https://papycha.fr/quete-la-derniere-carte/",
+  "passos": [
+   "Pré-requisito: Pediu pele lisa?. Começa com o Barão d'Ouillard [-68,-76].",
+   "Fazer a Forjafria de Missiz Frizz e vencer Missiz Frizz para obter o plano de invasão da Vila Soterrada.",
+   "Levar o plano ao Barão; recebe o título Guarda do Dia Sem Fim e conclui Vida de castelo. Dica: abrir junto com Quente e frio."
+  ]
+ },
+ "abismos-infinitos-dofus-ebano": {
+  "aliases": [
+   "Abysses infinis",
+   "abismos infinitos"
+  ],
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — cadeia do Ébano, pré-requisito 180 (Ankama Touch)",
+  "nome": "Abismos infinitos (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: O fio de Adrian.",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "acabar-com-os-mestres": {
+  "aliases": [
+   "Il faut mettre un terme aux maîtres",
+   "acabar com os mestres frigost",
+   "quatro mestres artesãos"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — 4 calabouços de Frigost 3",
+  "nome": "É preciso acabar com os mestres",
+  "nota": "fonte: https://papycha.fr/quete-il-faut-mettre-un-terme-aux-maitres/",
+  "passos": [
+   "Começa falando com o NPC de um dos calabouços envolvidos (ex.: André Vauld no Laboratório de Nileza).",
+   "Completar o Laboratório de Nileza.",
+   "Completar o Transportador de Sylargh e os Salões Privados de Klime.",
+   "Completar a Forjafria de Missiz Frizz. Dica: fazendo Quente e frio, esta avança junto, sem repetir calabouços."
+  ]
+ },
+ "alem-do-muro": {
+  "aliases": [
+   "Au-delà du mur",
+   "alem do muro frigost",
+   "Nileza Jean Neige"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — inclui o Laboratório de Nileza",
+  "nome": "Além do muro",
+  "nota": "fonte: https://papycha.fr/quete-au-dela-des-murs/",
+  "passos": [
+   "Pré-requisito: avançar em Quente e frio até falar com Nileza e concluir as 4 primeiras missões de Os últimos sobreviventes. Começa com Mina Spirite [-68,-76]; falar com Hazieff nos Geofomos e com o Barão d'Ouillard.",
+   "No Laboratório de Nileza, acionar a máquina na sala final, vencer Nileza e falar com ele.",
+   "Buscar ferramentas no depósito perto do Transportador de Sylargh (via Hiroze), falar com Domie Natrix [-63,-86], Barão d'Ouillard, Hazieff [-62,-79] e de novo Domie Natrix.",
+   "Falar com Noo [-70,-81], combater o Stalak Errante e o Krakal Fantasmagórico (evitar corpo a corpo no Krakal), falar com o espírito de Jean Neige e com ele junto à fênix [-60,-79].",
+   "Terminar com Hazieff [-62,-79]; atualiza Os últimos sobreviventes."
+  ]
+ },
+ "corpo-a-corpo-dofus-ebano": {
+  "aliases": [
+   "Coeur à corps",
+   "corpo a corpo ebano"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — cadeia do Ébano",
+  "nome": "Coração a corpo (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: A sombra que escorre.",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "dedalo-no-plural-dofus-ebano": {
+  "aliases": [
+   "Dédale au pluriel",
+   "dedalo no plural"
+  ],
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — cadeia do Ébano, pré-requisito 180 (Ankama Touch)",
+  "nome": "Dédalo no plural (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: Primeiro passo nas trevas (abre automaticamente ao terminar, na Fazenda de Jerael).",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "dofus-carmesim-drop": {
+  "aliases": [
+   "Dofus Pourpre",
+   "dofus carmesim",
+   "dofus purpura",
+   "Crimson Dofus Touch"
+  ],
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — item equipa no 6 (+100 de potência, fonte Touch); NÃO é missão no Touch",
+  "nome": "Dofus Carmesim (drop, sem missão no Touch)",
+  "nota": "fonte: https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "⚠️ No Dofus Touch o Carmesim/Púrpura é drop, não cadeia de missões (a cadeia é do Dofus PC/3).",
+   "Guardado pelo Minotoror: drop 0,01% base sem Bonus Pack e 0,02% com Bonus Pack, segundo a fonte Touch.",
+   "Prospecção, desafios e Bonus Pack afetam a chance."
+  ]
+ },
+ "dofus-esmeralda-drop": {
+  "aliases": [
+   "Dofus Emeraude",
+   "dofus esmeralda",
+   "Emerald Dofus Touch"
+  ],
+  "nivel": 140,
+  "nivelNota": "item equipa no 140 verificado na fonte Touch (+300 de vitalidade); NÃO é missão no Touch",
+  "nome": "Dofus Esmeralda (drop, sem missão no Touch)",
+  "nota": "fonte: https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "⚠️ No Dofus Touch o Esmeralda é drop, não cadeia de missões (a cadeia é do Dofus PC/3).",
+   "Dropa da Hell Mina a 0,01% base sem Bonus Pack e 0,025% com Bonus Pack, segundo a fonte Touch.",
+   "Prospecção, desafios e Bonus Pack afetam a chance."
+  ]
+ },
+ "dofus-magmatico-drop": {
+  "aliases": [
+   "Dofus Magmatique",
+   "dofus magmatico",
+   "Dark Vlad raid"
+  ],
+  "nivel": 180,
+  "nivelNota": "item equipa no 180 verificado na fonte Touch (91 a 120 de resistência a empurrão, jato aleatório)",
+  "nome": "Dofus Magmático (drop, sem missão no Touch)",
+  "nota": "fonte: https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "⚠️ Drop, não missão: cai no raid Dark Vlad.",
+   "Chance 0,05% base sem Bonus Pack e 0,125% com Bonus Pack, segundo a fonte Touch."
+  ]
+ },
+ "dofus-turquesa-drop": {
+  "aliases": [
+   "Dofus Turquoise",
+   "dofus turquesa",
+   "Turquoise Dofus Touch"
+  ],
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — item equipa no 6 (+11 a 20% de golpes críticos, fonte Touch); NÃO é missão no Touch",
+  "nome": "Dofus Turquesa (drop, sem missão no Touch)",
+  "nota": "fonte: https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "⚠️ No Dofus Touch o Turquesa é drop, não cadeia de missões (a cadeia é do Dofus PC/3).",
+   "Dropa do Dragão Porco e do Carvalho Mole (Chêne Mou) a 0,01% base sem Bonus Pack e 0,025% com Bonus Pack, segundo a fonte Touch.",
+   "Prospecção, desafios e Bonus Pack afetam a chance; preparar grupo para esses calabouços."
+  ]
+ },
+ "dofus-vulbis-drop": {
+  "aliases": [
+   "Dofus Vulbis",
+   "dofus vulbis",
+   "Vulbis Touch"
+  ],
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — item equipa no 6 (+1 PM, fonte Touch); NÃO é missão no Touch",
+  "nome": "Dofus Vulbis (drop, sem missão no Touch)",
+  "nota": "fonte: https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "⚠️ No Dofus Touch o Vulbis é drop raríssimo, não cadeia de missões (a cadeia é do Dofus PC/3).",
+   "Protegido pela Crocabulia no Santuário dos Dragoovos: drop 0,001% base sem Bonus Pack e 0,003% com Bonus Pack, segundo a fonte Touch.",
+   "Prospecção, desafios e Bonus Pack afetam a chance."
+  ]
+ },
+ "la-em-cima-na-montanha": {
+  "aliases": [
+   "Là-haut sur la montagne",
+   "la em cima na montanha",
+   "Kolosso Frigost"
+  ],
+  "nivel": 190,
+  "nivelNota": "faixa estimada, confere no jogo — Cavernas do Kolosso (190 no guia XP Touch)",
+  "nome": "Lá em cima na montanha",
+  "nota": "fonte: https://papycha.fr/quete-la-haut-sur-la-montagne/",
+  "passos": [
+   "Pré-requisito: Sem minha barba, que barba. Começa com o Professor Xa em [-61,-69], Dentes de Vidro, na entrada das Cavernas do Kolosso.",
+   "Fazer o calabouço Cavernas do Kolosso até a sala do chefe.",
+   "Vencer o Kolosso e terminar o calabouço.",
+   "Falar com o Professor Xa para sair e validar; libera o acesso ao Monte Torrideau."
+  ]
+ },
+ "maldicao-frigost": {
+  "aliases": [
+   "Malédiction !",
+   "maldicao frigost",
+   "alma de gelo"
+  ],
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — exige acesso ao Berço de Alma",
+  "nome": "Maldição! (Frigost)",
+  "nota": "fonte: https://papycha.fr/quete-malediction/",
+  "passos": [
+   "Começa automaticamente após O destino / A fatalidade / A rivalidade (conforme alinhamento); entregar a carta ao mestre de ordem e falar com a Prefeita Cantile em [-77,-42].",
+   "Visitar Hel Munster [-5,-13], Mage Ax [5,-18], Bworknroll no calabouço Bwork [-5,10] (combate) e Doutor Hou em Sufokia [20,25]; interagir com a placa em [1,19] e voltar à Cantile.",
+   "Invocar Badmorva no barril em [-54,-76]; pegar 5 Bavas de Kaniglou para Albert Paisse [-80,-45] e mostrar o remédio ao espectro.",
+   "Reunir as oferendas do Guardião do Destino [-76,-80] (presente da Feira do Trool [-12,-40], Eco do Passado no Berço de Alma, Pedaço do futuro nos Atomísticos das Lágrimas de Ouronigride), vencê-lo em duelo e falar com as três Nordes.",
+   "Relatar à Cantile sem revelar detalhes, rever o mestre de ordem e terminar com a Cantile."
+  ]
+ },
+ "missao-solucao": {
+  "aliases": [
+   "Mission Solution",
+   "missao solucao frigost"
+  ],
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — algumas pré-missões só em faixas de horário (ex.: Quente do SLIP 10h-18h)",
+  "nome": "Missão Solução",
+  "nota": "fonte: https://papycha.fr/quete-mission-solution/",
+  "passos": [
+   "Começa com a Prefeita Cantile em [-77,-42], Bourgade. Exige outras missões antes para concluir.",
+   "Hugo Frais [-78,-43] e estante da direita no 1º andar; Grobidet [-77,-72], interagir com a carroça e vencer 2 assassinos; mestre de ordem; Raymond Santho em Astrub [4,-20].",
+   "Ed Othnas [-82,-73]: vencer o Espantalho de Frostiz (evitar Neutro, 50% de resistência) e pegar o livro sobre Klime.",
+   "Judas Sticau [-68,-85]: reunir Gelo eterno (Dentes de Vidro), Mel líquido dourado (Antecâmara dos Gloursons, sala 3) e Garra de geada (duelo com Djauliano perdido via [-74,-66]).",
+   "Com o Slip Iholo de Quente do SLIP equipado, falar com Surlah Taite; reunir 10 Corações de Blérice e óleo via Ernest Laye [-77,-45] / Joey Skro [-77,-38] (20h-8h), vencer o SLOP e relatar à Cantile; continuar abre Quente e frio."
+  ]
+ },
+ "nao-resta-de-sombra-senao-a-sua-dofus-ebano": {
+  "aliases": [
+   "Ne reste d'Ombre que la vôtre",
+   "nao resta de sombra senao a sua",
+   "Dofus Ébano final"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — item equipa no 180 (+10% de danos indiretos, fonte Touch), ligado à conta por 3 meses",
+  "nome": "Não resta de Sombra senão a sua (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quete-ne-reste-dombre-que-la-votre/ e https://papycha.fr/les-dofus-sur-dofus-touch/",
+  "passos": [
+   "Pré-requisito: Nosso mundo, sem cores. Falar com Petra Leonhart no Bastião da Guilda dos Caçadores [-23,-14].",
+   "Ir à Fazenda de Jerael [-30,-35], falar com Kelerog e entrar na fazenda.",
+   "Conversar com Ereziah e Clematys alternadamente até o fim da cena.",
+   "Clematys entrega o Dofus Ébano; conclui os sucessos Tormento decisivo e Ovo de senciente."
+  ]
+ },
+ "no-fundo-do-buraco": {
+  "aliases": [
+   "Au fion du trou",
+   "no fundo do buraco",
+   "Mina de Sakaï Grolloum"
+  ],
+  "nivel": 190,
+  "nivelNota": "faixa estimada, confere no jogo — Mina de Sakaï (190 no guia XP Touch)",
+  "nome": "No fundo do buraco",
+  "nota": "fonte: https://papycha.fr/quete-au-fion-du-trou/",
+  "passos": [
+   "Pré-requisito: marco Calabouços e trouxas (Donjons et trouffions). Começa com Lucette Brifian em [-77,-42], Bourgade de Frigost.",
+   "Fazer o calabouço Mina de Sakaï e matar o Grolloum.",
+   "Voltar à Lucette [-77,-42].",
+   "Falar com Justin Dwa na Loja de Esqui em [-82,-46] para terminar."
+  ]
+ },
+ "nosso-mundo-sem-cores-dofus-ebano": {
+  "aliases": [
+   "Notre monde, sans couleurs",
+   "nosso mundo sem cores"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — cadeia do Ébano",
+  "nome": "Nosso mundo, sem cores (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: Coração a corpo.",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "o-dofus-gelado": {
+  "aliases": [
+   "Le Dofus des Glaces",
+   "dofus gelado",
+   "dofus das geleiras",
+   "Ice Dofus Touch"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — item equipa no 180 (+20 de dano em cada elemento, fonte Touch); exige as 72 missões de Frigost 1/2/3 do sucesso Ovo na neve",
+  "nome": "O Dofus Gelado",
+  "nota": "fonte: https://papycha.fr/quete-le-dofus-des-glaces/ e https://papycha.fr/tutoriel-le-dofus-des-glaces/",
+  "passos": [
+   "Pré-requisito: A geada das revelações (abre junto com Mil e um dias, um destino).",
+   "Falar de novo com Jiva na sala do Dofus e dizer que o inverno sempre foi sua estação preferida.",
+   "Se faltarem missões do sucesso Ovo na neve, não conclui — mas dá para voltar à sala sem refazer o calabouço do Conde quando estiver pronto.",
+   "Ao terminar, recebe o Dofus Gelado (cópia entregue por Jiva)."
+  ]
+ },
+ "o-fio-de-adrian-dofus-ebano": {
+  "aliases": [
+   "Le Fil d'Adrian",
+   "fio de adrian"
+  ],
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — cadeia do Ébano, pré-requisito 180 (Ankama Touch)",
+  "nome": "O fio de Adrian (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-du-dedale/",
+  "passos": [
+   "Pré-requisito: Dédalo no plural.",
+   "⚠️ Passos detalhados não verificados nesta frente — confere no jogo e no guia do Dédalo do Papycha antes de seguir."
+  ]
+ },
+ "o-pico-que-gela": {
+  "aliases": [
+   "Le pic qui glace",
+   "o pico que gela",
+   "Glourso Celeste",
+   "Glourséleste"
+  ],
+  "nivel": 190,
+  "nivelNota": "faixa estimada, confere no jogo — Antecâmara dos Gloursons (190 no guia XP Touch)",
+  "nome": "O pico que gela",
+  "nota": "fonte: https://papycha.fr/quete-le-pic-qui-glace/",
+  "passos": [
+   "Começa com Willy La Bille em [-63,-75], Colmeia dos Gloursons.",
+   "Fazer o calabouço Antecâmara dos Gloursons até a sala do chefe.",
+   "Vencer o Glourso Celeste (Glourséleste) e terminar o calabouço.",
+   "Falar com Willy La Bille para sair e validar; é necessária para acessar a entrada do Castelo do Conde Harebourg (Frigost 3)."
+  ]
+ },
+ "os-designios-de-sylargh": {
+  "aliases": [
+   "Les desseins de Sylargh",
+   "designios de sylargh"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — inclui o Transportador de Sylargh",
+  "nome": "Os desígnios de Sylargh",
+  "nota": "fonte: https://papycha.fr/quete-les-desseisn-de-sylargh/",
+  "passos": [
+   "Começa com o Barão d'Ouillard [-68,-76]; abrir a mensagem ilegível de Sylargh no inventário.",
+   "Traduzir com Gobiling na Planície de Sakaï [-53,-41] por 3.000 kamas, abrir a tradução e levar ao Barão.",
+   "Fazer o Transportador de Sylargh: na sala 2, interagir com o mapa sobre a caixa para pegar o mapa aéreo inacabado; terminar o calabouço e confrontar Sylargh.",
+   "Relatar os planos dos Mestres Artesãos ao Barão; continuar abre Pediu pele lisa?. Dica: abrir junto com Quente e frio."
+  ]
+ },
+ "os-sobreviventes-da-vila-soterrada": {
+  "aliases": [
+   "Les rescapés du Village Enseveli",
+   "sobreviventes vila soterrada Frigost"
+  ],
+  "nivel": 170,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os sobreviventes da Vila Soterrada",
+  "nota": "fonte: https://papycha.fr/quete-les-rescapes-du-village-enseveli/",
+  "passos": [
+   "Pré-requisitos: É fresco, mas não é grave e o marco Os sobreviventes de Frigost. Começa com Grobidet em [-77,-72], Vila Soterrada (Frigost 2).",
+   "Completar as 3 missões dos habitantes: Depósito de abastecimento, Um amigo que não te quer só bem e Maya, a bela (nomes traduzidos; confere no jogo).",
+   "Voltar ao Grobidet [-77,-72] para terminar."
+  ]
+ },
+ "os-ultimos-sobreviventes": {
+  "aliases": [
+   "Les derniers rescapés",
+   "ultimos sobreviventes frigost"
+  ],
+  "nivel": 190,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os últimos sobreviventes",
+  "nota": "fonte: https://papycha.fr/quete-les-derniers-rescapes/",
+  "passos": [
+   "Começa com Mina Spirite em [-68,-76], entrada do Castelo de Harebourg.",
+   "Completar 4 missões da Guarda do Dia Sem Fim: Filhinha do papai, Motim entre os Armutins, Chamada à vida e Motor a explosão (nomes traduzidos; confere no jogo).",
+   "Depois completar Além do muro e Crise de ex-Emma.",
+   "Voltar a Mina Spirite [-68,-76] para terminar."
+  ]
+ },
+ "pediu-pele-lisa": {
+  "aliases": [
+   "Vous avez demandé la peau lisse ?",
+   "pediu pele lisa Klime"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — inclui os Salões Privados de Klime",
+  "nome": "Pediu pele lisa?",
+  "nota": "fonte: https://papycha.fr/quete-vous-avez-demande-la-peau-lisse/",
+  "passos": [
+   "Pré-requisito: Os desígnios de Sylargh. Começa com o Barão d'Ouillard [-68,-76].",
+   "Fazer os Salões Privados de Klime: na sala 1, interagir com a cômoda amarela para pegar a pele mágica.",
+   "Terminar o calabouço e mostrar a pele a Klime (ele revela o ataque de Missiz Frizz à Vila Soterrada).",
+   "Entregar a pele e o mapa inacabado ao Barão. Dica: abrir junto com Quente e frio."
+  ]
+ },
+ "primeiro-passo-nas-trevas-dofus-ebano": {
+  "aliases": [
+   "Premier pas dans les ténèbres",
+   "primeiro passo nas trevas",
+   "Dofus Ébano Dédale"
+  ],
+  "nivel": 180,
+  "nivelNota": "pré-requisito 180 verificado no Ankama Touch (1.73); confere no jogo",
+  "nome": "Primeiro passo nas trevas (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quete-premier-pas-dans-les-tenebres/ e https://www.dofus-touch.com/fr/mmorpg/actualites/news/1769758-beta-1-73-dedale",
+  "passos": [
+   "Começa com Clematys na Guilda dos Caçadores [-23,-14]; seguir para a biblioteca e depois Kelerog na Baixa Forja [-24,-23] (arrumar os pertences dele).",
+   "Investigar o anel: Sinus Viruis [-25,-19], Ellah Bohome [-26,-19] e Ninstradamus [-22,-20] (anel de Melkewel, há ~640 anos); ler as notas.",
+   "Mériana na Floresta de Cania [-19,-40] explica os Multimen; exige o sucesso A capa não faz o herói concluído.",
+   "No QG dos Heróis [-10,-40], preparar o remédio de Lumino (50x Vísceras de Scarafeuille, Sangue infectado, Seiva de Abraknyde e Escama pegajosa; 20x Tecido de Firefoux; 1x Resíduo sombrio em [-23,-16]) com Ninstradamus e entregar a Lumino.",
+   "Relatar a Clematys e ir à Maga Upichu no Pântano de Orado [-70,-9]; usar a bensina e viver a visão do nascimento de Sombra; a próxima missão abre automaticamente."
+  ]
+ },
+ "pulsacoes-em-contratempo-dofus-ebano": {
+  "aliases": [
+   "Pulsations à contretemps",
+   "pulsacoes em contratempo",
+   "relógio do Conde Harebourg"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — exige acesso à Torre da Clepsidra (já ter vencido Missiz Frizz, Nileza, Klime e Sylargh)",
+  "nome": "Pulsações em contratempo (Dofus Ébano)",
+  "nota": "fonte: https://papycha.fr/quete-pulsations-a-contretemps/",
+  "passos": [
+   "Começa automaticamente após Abismos infinitos. Fazer o calabouço do Conde Harebourg e, antes de sair, falar com o Conde.",
+   "Buscar Lumino no QG dos Heróis [-10,-40] e voltar ao Conde via Dorléans; combater o Conde acompanhado de Lumino (confusões de horário, sem invulnerabilidade; cuidado com o glifo que mata e com teleportes para parede).",
+   "Reunir 20x Couro de Empalhado, 40x Prata, 10x Fragmento temporal (100% nos monstros da Torre da Clepsidra) e o correio do Conde na caixa [-67,-75]; entregar ao Conde para ele fazer o relógio de bolso.",
+   "Falar com Lumino diante da Torre [-61,-79] e relatar a Clematys [-23,-14]; conclui o sucesso Na sombra há tempo demais."
+  ]
+ },
+ "quente-e-frio": {
+  "aliases": [
+   "Chaud et Froid",
+   "quente e frio frigost",
+   "Nileza Sylargh Klime Missiz"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — exige os 4 calabouços de Frigost 3",
+  "nome": "Quente e frio",
+  "nota": "fonte: https://papycha.fr/quete-chaud-et-froid/",
+  "passos": [
+   "Pré-requisito: Missão Solução. Começa com a Prefeita Cantile [-77,-42]; falar com Mina Spirite nos baluartes do Castelo Harebourg [-68,-76].",
+   "Nos Geofomos (pé da Torre da Clepsidra [-62,-79]), pegar o Escafandro Amassado no baú e consertar com Liymenske [-61,-78] com os drops de monstros de Frigost; equipar o Escafandro Magmático (ligado ao personagem) e falar com Hazieff Taroun.",
+   "Ajudar Hazieff: espírito no cemitério [-60,-80], Glourson Friolento nos Jardins de Inverno [-65,-73], entregar as bolas anti-assombração e relatar a Mina.",
+   "Falar com Atroskulda na gruta [-76,-80] e tecer o Véu de Tristeza (3x Pena de Dodox, Sangue de Karkanik, Couro de Empalhado, Couro de Givrefoux e Volva de Mérulor); voltar a Mina.",
+   "Fazer o Laboratório de Nileza e falar com Nileza; depois Transportador de Sylargh, Salões Privados de Klime e Forjafria de Missiz Frizz para os 3 ingredientes; entregar a Nileza via André Vauld na entrada do Laboratório. Dica: abrir ao mesmo tempo Além do muro, Os desígnios de Sylargh, Pediu pele lisa? e A última carta."
+  ]
+ },
+ "sem-minha-barba-que-barba": {
+  "aliases": [
+   "Sans ma barbe, quelle barbe",
+   "sem minha barba",
+   "Korriandre Frigost"
+  ],
+  "nivel": 170,
+  "nivelNota": "faixa estimada, confere no jogo — calabouço do Korriandre (170 no guia XP Touch do Papycha)",
+  "nome": "Sem minha barba, que barba",
+  "nota": "fonte: https://papycha.fr/quete-sans-ma-barbe-quelle-barbe/",
+  "passos": [
+   "Pré-requisito: É fresco, mas não é grave (C'est frais mais c'est pas grave). Começa com Sylvie Barbe em [-73,-69], Floresta Petrificada, na entrada do Antro do Korriandre.",
+   "Fazer o calabouço Antro do Korriandre até a sala do chefe.",
+   "Vencer o Korriandre e terminar o calabouço.",
+   "Falar com Sylvie Barbe para sair e validar; libera o acesso aos Dentes de Vidro (Crocs de Verre)."
+  ]
+ },
+ "um-conde-de-fatos-diversos": {
+  "aliases": [
+   "Un comte de faits divers",
+   "um conde de fatos diversos",
+   "calabouço Conde Harebourg"
+  ],
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Um conde de fatos diversos",
+  "nota": "fonte: https://papycha.fr/quete-un-comte-de-faits-divers/",
+  "passos": [
+   "Pré-requisito: marco Vida de castelo. Começa automaticamente após É preciso acabar com os mestres.",
+   "Fazer o calabouço do Conde Harebourg (Torre da Clepsidra) até o fim.",
+   "A missão termina ao concluir o calabouço."
+  ]
+ },
+ "vida-de-castelo": {
+  "aliases": [
+   "La vie de château",
+   "vida de castelo frigost",
+   "Barão d'Ouillard"
+  ],
+  "nivel": 190,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Vida de castelo",
+  "nota": "fonte: https://papycha.fr/quete-la-vie-de-chateau/",
+  "passos": [
+   "Começa com o Barão d'Ouillard em [-68,-76], entrada do Castelo de Harebourg.",
+   "Completar as missões da Guarda do Dia Sem Fim: A ronda da guarda, Guerra fria, Os desígnios de Sylargh, Pediu pele lisa? e A última carta (nomes traduzidos; confere no jogo).",
+   "Ao concluir todas, a missão termina automaticamente."
+  ]
+ },
+ "a-pandassembleia": {
+  "aliases": [
+   "La Pandassemblée",
+   "a pandassembleia"
+  ],
+  "nome": "A Pandassembleia",
+  "nivel": 140,
+  "nivelNota": "nível mínimo 140 no Papycha (Touch); introdução continuação de Pandala",
+  "passos": [
+   "Pré-requisito: O despertar de Pandala (cadeia nv.50). Começa automaticamente ao terminar a anterior.",
+   "Falar com o Pandarim Sudopong e depois com a Daimya Hikomi na assembleia.",
+   "Ouvir Sukako, Buka Mutsa e o Grandapan nas falas da assembleia.",
+   "Sair pela porta da direita, clicar no afresco e falar com o Grandapan para terminar."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-pandassemblee/"
+ },
+ "a-caligrafia": {
+  "aliases": [
+   "La Calligraphie",
+   "a caligrafia"
+  ],
+  "nome": "A Caligrafia",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — guia Papycha coloca a introdução continuação no nv.140",
+  "passos": [
+   "Pré-requisito: A Pandassembleia. Começa automaticamente.",
+   "Ir a [18,-29], entrar no prédio e falar com Hoku Sensei.",
+   "Clicar na mesa de caligrafia e usar o kit de caligrafia do inventário.",
+   "Desenhar o Panji pedido respeitando traços/mapa e falar de novo com Hoku Sensei."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-calligraphie/"
+ },
+ "a-caligrafia-astral": {
+  "aliases": [
+   "La Calligraphie Astrale",
+   "a caligrafia astral"
+  ],
+  "nome": "A Caligrafia Astral",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — abre no 140, mas só fecha depois dos 4 espíritos do Domakuro",
+  "passos": [
+   "Pré-requisito: A Caligrafia. Começa automaticamente; o guia manda abrir e NÃO fechar de imediato.",
+   "Fazer A forma da Água até o Espírito da Água para obter a Ô-mizu sagrada.",
+   "Fazer A cena do Mecenas até o Espírito do Rochedo (Suzuri) e Tudo foux, tudo chama até o porta-voz do Espírito do Fogo (tinta Sumi).",
+   "Fazer Sangue de tinta até o Espírito do Vento (fios de vento) e mostrar tudo ao Hoku Sensei em [18,-29]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-calligraphie-astrale/"
+ },
+ "a-caminho-de-akwadala": {
+  "aliases": [
+   "En route pour Akwadala",
+   "a caminho de akwadala"
+  ],
+  "nome": "A caminho de Akwadala",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Akwadala, cuja missão final é nível mínimo 140 no Papycha",
+  "passos": [
+   "Pré-requisito: A Caligrafia. Começa automaticamente.",
+   "Ir a [20,-17] e entrar na casa da direita.",
+   "Falar com Anaki Nawa para terminar e abrir a cadeia de Akwadala (Água)."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-en-route-pour-akwadala/"
+ },
+ "akwadala-fonte-de-problemas": {
+  "aliases": [
+   "Akwadala, source de problèmes",
+   "akwadala fonte de problemas"
+  ],
+  "nome": "Akwadala, fonte de problemas",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Akwadala (140)",
+  "passos": [
+   "Pré-requisito: A caminho de Akwadala. Começa com Anaki Nawa no Porto de Osakwa [20,-17].",
+   "Falar com Anaki em [19,-17], com o Lenald irritado e de novo com Anaki.",
+   "Em [18,-18], apresentar-se ao Capitão Tanaka e vencer 4 monstros da zona (pode ser em grupo).",
+   "Na taverna Shinsekwa [19,-19], falar com Sakwaba, desenhar o Panji da reparação e terminar com Anaki Nawa."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-akwadala-source-de-problemes/"
+ },
+ "sobretudo-nao-fazer-ondas": {
+  "aliases": [
+   "Surtout, ne pas faire de vagues",
+   "sobretudo nao fazer ondas"
+  ],
+  "nome": "Sobretudo, não fazer ondas",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Akwadala (140); NPC/coordenada inicial não verificados nesta pesquisa",
+  "passos": [
+   "Pré-requisito: Akwadala, fonte de problemas (submissão da cadeia de Akwadala).",
+   "Seguir os objetivos da cadeia de Akwadala na ordem do guia Papycha.",
+   "Concluir o objetivo da missão e entregar ao NPC indicado no jogo — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "os-filhos-da-mae": {
+  "aliases": [
+   "Les enfants de la mère",
+   "os filhos da mae"
+  ],
+  "nome": "Os filhos da mãe",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Akwadala (140), marcada como calabouço no guia",
+  "passos": [
+   "Pré-requisito: cadeia de Akwadala. Levar 50 Arroz e 20 Pepino.",
+   "Encontrar a Generala Tiliwan em [22,-25]; buscar o Samurai em repouso nos Onsens [20,-26].",
+   "Vencer o combate com o Samurai aliado (não deixar o Samurai morrer).",
+   "Polir o arroz na destilaria, investigar as fontes de Akwadala, escoltar o Kwapa e defender-se dos guardas em [20,-20].",
+   "Voltar a Anaki Nawa/Tiliwan para fechar a parte do calabouço da cadeia."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-les-enfants-de-la-mere/"
+ },
+ "a-forma-da-agua": {
+  "aliases": [
+   "La forme de l'Eau",
+   "a forma da agua"
+  ],
+  "nome": "A forma da Água",
+  "nivel": 140,
+  "nivelNota": "nível mínimo 140 no Papycha (Touch)",
+  "passos": [
+   "Pré-requisito: cadeia de Akwadala. Começa com Anaki Nawa no Porto de Osakwa [20,-17].",
+   "Pegar o Panji da Água na parede antes de sair.",
+   "Dropar 1 Água de Kwapa pura (100% nos monstros da zona, segundo o Papycha) e desenhar o Panji da Água com o kit.",
+   "Encontrar o Espírito da Água (artefato da Caligrafia Astral) e terminar com o Grandapan no Palácio do Bambu [20,-27]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-forme-de-leau/"
+ },
+ "a-caminho-de-terrdala": {
+  "aliases": [
+   "En route pour Terrdala",
+   "a caminho de terrdala"
+  ],
+  "nome": "A caminho de Terrdala",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Terrdala, entre Akwadala 140 e Feudala/Aerdala endgame",
+  "passos": [
+   "Pré-requisito: cadeia do Domakuro aberta (Caligrafia Astral aberta).",
+   "Seguir para Terrdala (Terra/Rochedo) na ordem do guia Papycha.",
+   "Falar com o NPC indicado no jogo para abrir a cadeia de Terrdala — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "desvio-de-minerios": {
+  "aliases": [
+   "Détournement de minerais",
+   "desvio de minerios"
+  ],
+  "nome": "Desvio de minérios",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Terrdala, entre Akwadala 140 e Feudala/Aerdala endgame",
+  "passos": [
+   "Pré-requisito: A caminho de Terrdala.",
+   "Investigar o desvio/roubo de minérios em Terrdala seguindo os objetivos no jogo.",
+   "Concluir e entregar ao NPC da cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "a-arte-da-guerra": {
+  "aliases": [
+   "L'Art de la guerre",
+   "a arte da guerra"
+  ],
+  "nome": "A arte da guerra",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Terrdala, entre Akwadala 140 e Feudala/Aerdala endgame",
+  "passos": [
+   "Pré-requisito: Desvio de minérios. Missão marcada como calabouço no guia (Terrdala).",
+   "Fazer o calabouço de Terrdala indicado pela missão.",
+   "Voltar ao NPC da cadeia para validar — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "a-cena-do-mecenas": {
+  "aliases": [
+   "La scène du Mécène",
+   "a cena do mecenas"
+  ],
+  "nome": "A cena do Mecenas",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Terrdala, entre Akwadala 140 e Feudala/Aerdala endgame",
+  "passos": [
+   "Pré-requisito: A arte da guerra.",
+   "Avançar até encontrar o Espírito do Rochedo e obter o Suzuri (artefato da Caligrafia Astral).",
+   "Terminar com o NPC da cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "a-caminho-de-feudala": {
+  "aliases": [
+   "En route pour Feudala",
+   "a caminho de feudala"
+  ],
+  "nome": "A caminho de Feudala",
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Feudala, após Terrdala",
+  "passos": [
+   "Pré-requisito: cadeia do Domakuro aberta.",
+   "Seguir para Feudala (Fogo) na ordem do guia Papycha.",
+   "Falar com o NPC indicado no jogo para abrir a cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "sua-luz-nas-trevas": {
+  "aliases": [
+   "Sa lumière dans les ténèbres",
+   "sua luz nas trevas"
+  ],
+  "nome": "Sua luz nas trevas",
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Feudala",
+  "passos": [
+   "Pré-requisito: A caminho de Feudala.",
+   "Avançar na cadeia de Feudala até o Templo da Lanterna.",
+   "Terminar com Ozulan no Templo da Lanterna [17,-36] (a seguinte começa falando com ele, segundo o Papycha)."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "parasitas-de-luz": {
+  "aliases": [
+   "Parasites de lumière",
+   "parasitas de luz"
+  ],
+  "nome": "Parasitas de luz",
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Feudala",
+  "passos": [
+   "Pré-requisito: Sua luz nas trevas. Começa automaticamente falando com Ozulan no Templo da Lanterna [17,-36].",
+   "Falar com Pandako Shazaki na Fábrica de papel [15,-34] e combater Parasitas de luz em [16,-34], [16,-33], [15,-32] e [17,-32].",
+   "Ir a Toko Hyto [16,-31], entrar na gruta e vencer a Rainha-mãe parasitária (matar o parasita que sai do casulo para torná-la vulnerável).",
+   "Depositar o incenso na Lanterna Primordial [17,-33], falar com Uru-san e terminar com Pandako Shazaki [15,-34]."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-parasite-de-lumiere/"
+ },
+ "sob-os-holofotes-foux": {
+  "aliases": [
+   "Sous le foux des projecteurs",
+   "sob os holofotes foux"
+  ],
+  "nome": "Sob os holofotes foux",
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Feudala; NPC/coordenada inicial não verificados",
+  "passos": [
+   "Pré-requisito: Parasitas de luz.",
+   "Seguir os objetivos de Feudala na ordem do guia Papycha.",
+   "Concluir e entregar ao NPC indicado no jogo — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "tudo-foux-tudo-chama": {
+  "aliases": [
+   "Tout foux tout flamme",
+   "tudo foux tudo chama"
+  ],
+  "nome": "Tudo foux, tudo chama",
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Feudala, marcada como calabouço no guia",
+  "passos": [
+   "Pré-requisito: Sob os holofotes foux.",
+   "Fazer o calabouço de Feudala indicado pela missão.",
+   "Avançar até o porta-voz do Espírito do Fogo e obter a tinta Sumi (artefato da Caligrafia Astral).",
+   "Terminar com o NPC da cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "a-caminho-de-aerdala": {
+  "aliases": [
+   "En route pour Aerdala",
+   "a caminho de aerdala"
+  ],
+  "nome": "A caminho de Aerdala",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Aerdala (Vento), endgame de Pandala",
+  "passos": [
+   "Pré-requisito: cadeia do Domakuro aberta.",
+   "Seguir para Aerdala na ordem do guia Papycha.",
+   "Falar com o NPC indicado no jogo para abrir a cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "a-montanha-tem-olhos": {
+  "aliases": [
+   "La montagne a des yeux",
+   "a montanha tem olhos"
+  ],
+  "nome": "A montanha tem olhos",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Aerdala",
+  "passos": [
+   "Pré-requisito: cadeia de Aerdala. Começa com o Pandarim Sudopong no Palácio do Bambu [20,-27].",
+   "Falar com Sokeri e com Sora em [20,-32]; vencer 5 Fangshu, 5 Ino-Naru, 5 Lichangoro e 5 Uchiwang.",
+   "Entrar na caverna [21,-36], falar com o Kozaru em [23,-35] e voltar à Caverna do macaco gritante [21,-36].",
+   "Levar 10 Bananagrumes de Aerdala ao altar [20,-37], falar com Yokaikido, meditar no Templo do Vento [21,-37] e terminar com Sokeri."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-montagne-a-des-yeux/"
+ },
+ "os-filhos-do-vento": {
+  "aliases": [
+   "Les enfants du vent",
+   "os filhos do vento"
+  ],
+  "nome": "Os filhos do vento",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Aerdala, marcada como calabouço no guia (Dojo do Vento é nv.200 na lista de calabouços do Papycha)",
+  "passos": [
+   "Pré-requisito: A montanha tem olhos.",
+   "Fazer o calabouço de Aerdala indicado pela missão (Dojo do Vento).",
+   "Voltar ao NPC da cadeia para validar — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "o-vento-se-levanta": {
+  "aliases": [
+   "Le vent se lève",
+   "o vento se levanta"
+  ],
+  "nome": "O vento se levanta",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Aerdala; NPC/coordenada inicial não verificados",
+  "passos": [
+   "Pré-requisito: Os filhos do vento.",
+   "Seguir os objetivos de Aerdala na ordem do guia Papycha.",
+   "Concluir e entregar ao NPC indicado no jogo — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "sangue-de-tinta": {
+  "aliases": [
+   "Sang d'encre",
+   "sangue de tinta"
+  ],
+  "nome": "Sangue de tinta",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — fim da cadeia de Aerdala/Domakuro",
+  "passos": [
+   "Pré-requisito: O vento se levanta. Começa com Sokeri em Aerdala [19,-36].",
+   "No Palácio do Bambu [20,-27], falar com Pandassisse Tan; pegar a carta comprometedora e levá-la à Daimya Hikomi.",
+   "Dar a senha indicada ao Pandawa suspeito e vencer 2 Conspiradores Kozaru (pode ser em grupo).",
+   "Questionar Yokaikido na Caverna do macaco gritante [21,-36], vencer 3 Pandikazes com Sokeri e enfrentar o Mestre Pandore sozinho (baú só morre com dano de empurrão).",
+   "Falar com o Espírito do Vento e levar o Dofus de tinta ao dragão Orukam em [19,-36] para fechar o Domakuro."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-sang-dencre/"
+ },
+ "a-caminho-de-plantala": {
+  "aliases": [
+   "En route pour Plantala",
+   "a caminho de plantala"
+  ],
+  "nome": "A caminho de Plantala",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia do Dorigami, após o Domakuro",
+  "passos": [
+   "Pré-requisito: Domakuro obtido e Caligrafia Astral terminada. Começa com Hoku Sensei no ateliê de caligrafia [18,-29].",
+   "Ouvir que é preciso madeira sagrada de Plantala para o cabo do pincel astral.",
+   "Falar com Bettie Rahv no ateliê dos alquimistas [23,-28] sobre os sobreviventes de Plantala."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-en-route-pour-plantala/"
+ },
+ "problema-espinhoso": {
+  "aliases": [
+   "Problème épineux",
+   "problema espinhoso"
+  ],
+  "nome": "Problema espinhoso",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Plantala (Madeira, 5º espírito)",
+  "passos": [
+   "Pré-requisito: A caminho de Plantala. Começa com Bettie Rahv [23,-28]. Levar se puder: 1 Olho de Mortefleur, 1 Tronco de Tromplosion, 1 Haste de Bambouto, 1 Pistilo de Floristile.",
+   "Ver os sobreviventes infectados pelo cogumelo Konoki e procurar a mentora Gine Berreau em [25,-31].",
+   "Na pousada degradada [24,-30], enfrentar o combate tático contra Nekomi Isakiwa (invisível).",
+   "Coletar 10 amostras de Konoki (100% nos monstros da zona) e os ingredientes do remédio; voltar a Gine Berreau."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-probleme-epineux/"
+ },
+ "o-coracao-fervilhante-da-floresta": {
+  "aliases": [
+   "Le coeur grouillant de la forêt",
+   "o coracao fervilhante da floresta"
+  ],
+  "nome": "O coração fervilhante da floresta",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Plantala; NPC/coordenada inicial não verificados",
+  "passos": [
+   "Pré-requisito: Problema espinhoso.",
+   "Avançar pelo coração de Plantala seguindo os objetivos no jogo.",
+   "Concluir e entregar ao NPC da cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "a-bela-do-bosque-vivo": {
+  "aliases": [
+   "La belle au bois vivant",
+   "a bela do bosque vivo"
+  ],
+  "nome": "A bela do bosque vivo",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Plantala, marcada como calabouço no guia (Bambusaie de Damadrya é nv.200 na lista do Papycha)",
+  "passos": [
+   "Pré-requisito: O coração fervilhante da floresta.",
+   "Fazer o calabouço de Plantala indicado pela missão (Damadrya).",
+   "Encontrar Wapishikami, Espírito da Madeira, na clareira [26,-32] para abrir a trama principal do Dorigami."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "o-despertar-caligrafico": {
+  "aliases": [
+   "L'éveil calligraphique",
+   "o despertar caligrafico"
+  ],
+  "nome": "O despertar caligráfico",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — trama principal do Dorigami",
+  "passos": [
+   "Pré-requisito: cadeia de Plantala. Começa com Wapishikami, Espírito da Madeira, em [26,-32], com os 5 artefatos do pincel astral.",
+   "Apresentar os artefatos a Hoku Sensei [18,-29] e ir a Yang Jing no Templo do Despertar [22,-31].",
+   "Reunir os mestres calígrafos: Maba Kadabra em Osakwa [20,-18], Hizoko via Ozulan no Templo da Lanterna [17,-36] e Migouze em Aerdala [22,-35].",
+   "Vencer sozinho o Chtigre de Papel no Templo do Despertar e fazer a oferenda de 5 kamas na sala de oração."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-leveil-calligraphique/"
+ },
+ "a-viagem-astral": {
+  "aliases": [
+   "Le voyage Astral",
+   "a viagem astral"
+  ],
+  "nome": "A viagem astral",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — trama principal do Dorigami",
+  "passos": [
+   "Pré-requisito: O despertar caligráfico. Começa com Yang Jing no Templo do Despertar [22,-31].",
+   "Recuperar o pincel astral roubado: combater Wukirigi e 2 Shinobi na sala da esquerda.",
+   "Receber o kit de caligrafia astral de Yang Jing e meditar para contatar o Grandapan.",
+   "No templo antigo de Plantala [25,-33], desenhar os Panjis do Vento, Água, Fogo, Madeira e Construção nas estelas.",
+   "Vencer a chefe da Palma do Chtigre (pode levar um amigo) e usar o portal para o plano astral."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-voyage-astral/"
+ },
+ "o-dragao-branco-de-olhos-negros": {
+  "aliases": [
+   "Le dragon blanc aux yeux noirs",
+   "o dragao branco de olhos negros"
+  ],
+  "nome": "O dragão branco de olhos negros",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — fim da trama do Dorigami",
+  "passos": [
+   "Pré-requisito: A viagem astral. Começa com Daoh em [25,-33] (Bambusaie de Damadrya).",
+   "Descer e constatar a tinta vazando da ferida de Imagiro; o Grandapan pede para estancar o Wukin.",
+   "Entrar no imaginário de Imagiro e jogar o Go astral sozinho: peça branca ao lado de peça negra converte e causa dano.",
+   "Vencer a partida para o Wukang curar Imagiro e fechar o Dorigami."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-le-dragon-blanc-aux-yeux-noirs/"
+ },
+ "fundir-para-melhor-reinar": {
+  "aliases": [
+   "Fusionner pour mieux régner",
+   "fundir para melhor reinar"
+  ],
+  "nome": "Fundir para melhor reinar",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — fio condutor do Dofus Manchado, validado ao longo de Grobe",
+  "passos": [
+   "Pré-requisito: Dorigami obtido. Começa com o Grandapan em [20,-27]; os dragões chamam em [19,-36].",
+   "Pegar o barco para Grobe no porto de Osakwa [18,-18].",
+   "Avançar nas 3 missões de Grobe falando várias vezes com o Kitsou misterioso.",
+   "Após Um rosto velado no Esquecimento, falar com o Kitsou em [30,-39] e confrontar Yamagi — a escolha define Wukin ou Wukang."
+  ],
+  "nota": "fonte: https://papycha.fr/fusionner-pour-mieux-regner/"
+ },
+ "viver-alem-da-morte": {
+  "aliases": [
+   "Vivre au-delà de la mort",
+   "viver alem da morte"
+  ],
+  "nome": "Viver além da morte",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Grobe (Dofus Manchado)",
+  "passos": [
+   "Pré-requisito: Fundir para melhor reinar aberta. Começa com o Kitsou misterioso em Grobe — plano material (coordenada da fonte tem sinal ambíguo, confere no jogo).",
+   "Voltar a Pandala para o xamã revelar o Panji dos Espíritos.",
+   "No zaap de Grobe, traçar o Panji dos Espíritos e pedir a Kitako a passagem ao plano astral.",
+   "Entregar 1 amuleto de cada região de Pandala (Aerdala, Akwadala, Feudala, Terrdala) e 10 Silicatos; pegar a sineta no Monte O'sore [31,-43]."
+  ],
+  "nota": "fonte: https://papycha.fr/vivre-au-dela-de-la-mort/"
+ },
+ "as-almas-e-as-criancas-primeiro": {
+  "aliases": [
+   "Les âmes et les enfants d'abord",
+   "as almas e as criancas primeiro"
+  ],
+  "nome": "As almas e as crianças primeiro",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Grobe; NPC/coordenada inicial não verificados",
+  "passos": [
+   "Pré-requisito: Viver além da morte.",
+   "No plano astral, encontrar o Kitsou e a alma vagante Yamagi; Fundir para melhor reinar atualiza.",
+   "Ir a [30,-41] e tocar no frasco, seguindo os objetivos sobre Kushadokuro, o yokai que julga as almas.",
+   "Concluir e seguir para Um rosto velado no Esquecimento — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/les-ames-et-les-enfants-dabord/"
+ },
+ "um-rosto-velado-no-esquecimento": {
+  "aliases": [
+   "Un visage voilé dans l'Oubli",
+   "um rosto velado no esquecimento"
+  ],
+  "nome": "Um rosto velado no Esquecimento",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia de Grobe",
+  "passos": [
+   "Pré-requisito: As almas e as crianças primeiro. Começa com o Kitsou misterioso em Grobe [31,-43].",
+   "Vencer Katamashii no calabouço dele e falar com ele.",
+   "Usar o Panji dos Espíritos na beira do penhasco no plano astral com Jizonawa.",
+   "No combate de proteção, segurar até o turno 11 sem nenhuma alma tocar nos glifos vermelhos (empurrar/atrair/transpor e apaziguar almas sensíveis).",
+   "Voltar a Grobe e continuar em Fundir para melhor reinar."
+  ],
+  "nota": "fonte: https://papycha.fr/un-visage-voile-dans-loubli/"
+ },
+ "o-caminho-do-wukin": {
+  "aliases": [
+   "La voie du Wukin",
+   "o caminho do wukin"
+  ],
+  "nome": "O caminho do Wukin",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — escolha final do Dofus Manchado (alternativa ao Wukang)",
+  "passos": [
+   "Pré-requisito: Fundir para melhor reinar, escolhendo AJUDAR Yamagi. Atenção: a escolha muda a narrativa.",
+   "Seguir a via do Wukin até o fim da trama de Grobe.",
+   "Obter o Dofus Manchado ao fechar a cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "o-caminho-do-wukang": {
+  "aliases": [
+   "La voie du Wukang",
+   "o caminho do wukang"
+  ],
+  "nome": "O caminho do Wukang",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — escolha final do Dofus Manchado (alternativa ao Wukin)",
+  "passos": [
+   "Pré-requisito: Fundir para melhor reinar, escolhendo DETER Yamagi. Atenção: a escolha muda a narrativa.",
+   "Seguir a via do Wukang até o fim da trama de Grobe.",
+   "Obter o Dofus Manchado ao fechar a cadeia — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "volta-a-ilha": {
+  "aliases": [
+   "Tour de l'île",
+   "volta a ilha"
+  ],
+  "nome": "Volta à ilha",
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — volta aos calabouços de Pandala, nível sobe a cada calabouço",
+  "passos": [
+   "Começa com Bossawa no zaap da Vila de Pandala [22,-27].",
+   "Visitar Nagate e fazer o calabouço do Vale da Dama das Águas; mostrar a relíquia a Bossawa [22,-27].",
+   "Bossawa entrega a chave do ateliê do Tanukouï San para a etapa seguinte."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-de-lile-pandala/"
+ },
+ "terra-a-terra": {
+  "aliases": [
+   "Terre à terre",
+   "terra a terra"
+  ],
+  "nome": "Terra a terra",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — volta aos calabouços de Pandala, nível sobe a cada calabouço",
+  "passos": [
+   "Pré-requisito: Volta à ilha, com Bossawa [22,-27].",
+   "Fazer o calabouço de Terrdala indicado (Tanukouï San) e mostrar a relíquia a Bossawa.",
+   "Seguir para a próxima visita da volta aos calabouços de Pandala."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-de-lile-pandala/"
+ },
+ "e-a-bomba": {
+  "aliases": [
+   "C'est de la bombe",
+   "e a bomba"
+  ],
+  "nome": "É a bomba",
+  "nivel": 180,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — volta aos calabouços de Pandala, nível sobe a cada calabouço",
+  "passos": [
+   "Pré-requisito: Terra a terra, com Bossawa [22,-27].",
+   "Fazer o calabouço de Feudala indicado pela missão e mostrar a relíquia a Bossawa.",
+   "Seguir para a visita de Aerdala."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-de-lile-pandala/"
+ },
+ "o-vento-o-levara": {
+  "aliases": [
+   "Le vent l'emportera",
+   "o vento o levara"
+  ],
+  "nome": "O vento o levará",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — volta aos calabouços de Pandala, nível sobe a cada calabouço",
+  "passos": [
+   "Pré-requisito: É a bomba, com Bossawa [22,-27].",
+   "Fazer o calabouço de Aerdala indicado (Dojo do Vento) e mostrar a relíquia a Bossawa.",
+   "A seguinte, Não ficar plantado aí, começa com Bossawa no zaap [22,-27]."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-de-lile-pandala/"
+ },
+ "nao-ficar-plantado-ai": {
+  "aliases": [
+   "Ne pas rester planter là",
+   "nao ficar plantado ai"
+  ],
+  "nome": "Não ficar plantado aí",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — volta aos calabouços de Pandala, nível sobe a cada calabouço",
+  "passos": [
+   "Pré-requisito: O vento o levará. Começa com Bossawa no zaap da Vila de Pandala [22,-27].",
+   "Visitar Damadrya na Bambusaie dela e fazer o calabouço; descobrir o mapa de saída após o boss.",
+   "Mostrar a relíquia de Damadrya a Bossawa [22,-27]; ele entrega a chave do Santuário de Katamashii."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-de-lile-pandala/"
+ },
+ "volta-de-espirito": {
+  "aliases": [
+   "Tour d'esprit",
+   "volta de espirito"
+  ],
+  "nome": "Volta de espírito",
+  "nivel": 200,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — volta aos calabouços de Pandala, nível sobe a cada calabouço",
+  "passos": [
+   "Pré-requisito: Não ficar plantado aí, com Bossawa [22,-27].",
+   "Visitar Katamashii no Santuário das Almas Perdidas e fazer o calabouço.",
+   "Mostrar a relíquia a Bossawa para fechar a volta aos calabouços de Pandala."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-de-lile-pandala/"
+ },
+ "a-cidade-dorme": {
+  "aliases": [
+   "La Cité dort",
+   "a cidade dorme"
+  ],
+  "nome": "A Cidade dorme",
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado, após o Bayou (acesso a Orado/Ascensão)",
+  "passos": [
+   "Pré-requisito: cadeia de Orado até o Bayou (Linguagem Paztek e Illumina Nui). Começa com Araknas no Bayou de Orado [-73,-8].",
+   "Acompanhar Araknas até o Templo de Huascaraknas [-75,-10] na Cidade de Orado.",
+   "Reacender dez fogueiras pela cidade e voltar a Araknas.",
+   "Buscar Talok [-76,-9], conhecer Tia, e reencontrá-los no templo de Araknas; abre Chaklaplok."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-la-cite-dort/"
+ },
+ "cuidado-com-o-kailleu": {
+  "aliases": [
+   "Gare au Kailleu",
+   "cuidado com o kailleu"
+  ],
+  "nome": "Cuidado com o Kailleu",
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: cadeia da Cidade de Ouro de Orado.",
+   "Seguir os objetivos da cadeia na ordem do Papycha.",
+   "Concluir e entregar ao NPC indicado no jogo — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/"
+ },
+ "chaklaplok-a-agua-que-morde": {
+  "aliases": [
+   "Chaklaplok, l'Eau-qui-mord",
+   "chaklaplok a agua que morde"
+  ],
+  "nome": "Chaklaplok, a Água-que-morde",
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: A Cidade dorme (abre automaticamente ao terminar).",
+   "No Templo de Chaklaplok [-71,-10], interagir com a bolha de sangue perto do pedestal central para obter um Medalhão de Zao.",
+   "Despertar Chaklaplok seguindo os objetivos e voltar à cadeia da Cidade de Ouro."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/"
+ },
+ "ixchelonia-a-tartaruga-lua": {
+  "aliases": [
+   "Ixchelonia, la tortue-lune",
+   "ixchelonia a tartaruga lua"
+  ],
+  "nome": "Ixchelonia, a Tartaruga-Lua",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: Chaklaplok. Começa com Araknas na Cidade de Orado [-75,-10].",
+   "Resolver o picross (nonograma) da sala do templo e interagir com o monolito diante da bacia.",
+   "Falar com Ixchelonia, depois com Tia e com Marc Azin para voltar a Orado.",
+   "No subsolo do templo principal [-73,-10], interagir com a lua no pedestal, vencer o shushu que aparece e falar de novo com Ixchelonia."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-ixchelonia-la-tortue-lune/"
+ },
+ "kinichinti-o-lagarto-sol": {
+  "aliases": [
+   "Kinichinti, le Lézard-Soleil",
+   "kinichinti o lagarto sol"
+  ],
+  "nome": "Kinichinti, o Lagarto-Sol",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: Ixchelonia (abre ao terminar).",
+   "Despertar Kinichinti seguindo os objetivos da cadeia da Cidade de Ouro.",
+   "Concluir e seguir para O despertar pela força — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/"
+ },
+ "o-despertar-pela-forca": {
+  "aliases": [
+   "Le réveil par la force",
+   "o despertar pela forca"
+  ],
+  "nome": "O despertar pela força",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: Kinichinti.",
+   "Seguir os objetivos da cadeia da Cidade de Ouro na ordem do Papycha.",
+   "Concluir e entregar ao NPC indicado no jogo — confere NPC/coordenada no jogo."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/"
+ },
+ "cada-um-suas-correntes": {
+  "aliases": [
+   "A chacun ses chaînes",
+   "cada um suas correntes"
+  ],
+  "nome": "Cada um suas correntes",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: O despertar pela força.",
+   "Seguir os objetivos da cadeia da Cidade de Ouro na ordem do Papycha.",
+   "Ao terminar, abre Dos Douziens e dos Deuses automaticamente."
+  ],
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/"
+ },
+ "dos-douziens-e-dos-deuses": {
+  "aliases": [
+   "Des Douziens et des Dieux",
+   "dos douziens e dos deuses"
+  ],
+  "nome": "Dos Douziens e dos Deuses",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: Cada um suas correntes. Começa automaticamente.",
+   "Falar com Araknas e subir ao topo da pirâmide principal da Cidade de Orado.",
+   "Combater Mazin Lyn (mapa dividida em 4 glifos com efeitos diferentes) e persegui-la até o topo.",
+   "Combater Mazin de novo com o serpipluma gigante, prender o retalho de Ul'khan e acordar na praia da Ascensão com Mucane."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-des-douziens-et-des-dieux/"
+ },
+ "um-despertar-doloroso": {
+  "aliases": [
+   "Un réveil douloureux",
+   "um despertar doloroso"
+  ],
+  "nome": "Um despertar doloroso",
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado desta missão — cadeia da Cidade de Ouro de Orado (fim da faixa de Orado)",
+  "passos": [
+   "Pré-requisito: Dos Douziens e dos Deuses. Começa automaticamente.",
+   "Seguir Mucane para homenagear Talok, que não sobreviveu.",
+   "Falar com Araknas para fechar a longa cadeia de Orado."
+  ],
+  "nota": "fonte: https://papycha.fr/quete-un-reveil-douloureux/"
+ },
+ "aprendizado-adepto-das-dores": {
+  "aliases": [
+   "Apprentissage : Adepte des Douleurs",
+   "ordem espirito maligno"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo — 3ª missão de ordem, após alinhamento 60",
+  "nome": "Aprendizado: Adepto das Dores (Ordem do Espírito Maligno)",
+  "nota": "fonte (existência/patamar): https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: alinhamento Brakmar 60+ e ser da Ordem do Espírito Maligno.",
+   "NPC da ordem: Divad Dleifrepok, 2º andar da Torre de Brakmar [-26,34] (NPC das missões anteriores da ordem; confere no jogo).",
+   "AVISO: passos detalhados não verificados nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "aprendizado-adepto-das-escrituras": {
+  "aliases": [
+   "Apprentissage : Adepte des Écrits",
+   "ordem espirito salvador"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo — 3ª missão de ordem, após alinhamento 60",
+  "nome": "Aprendizado: Adepto das Escrituras (Ordem do Espírito Salvador)",
+  "nota": "fonte (existência/patamar): https://papycha.fr/quetes-dalignement-bonta/",
+  "passos": [
+   "Pré-requisito: alinhamento Bonta 60+ e ser da Ordem do Espírito Salvador.",
+   "NPC da ordem: Elviana Tirips, 2º andar da Torre das Ordens de Bonta [-34,-57] (NPC das missões anteriores da ordem; confere no jogo).",
+   "AVISO: passos detalhados não verificados nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "aprendizado-cacador-de-almas": {
+  "aliases": [
+   "Apprentissage : Chasseur d'Âmes",
+   "ordem olho putrido"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo — 3ª missão de ordem, após alinhamento 60",
+  "nome": "Aprendizado: Caçador de Almas (Ordem do Olho Pútrido)",
+  "nota": "fonte (existência/patamar): https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: alinhamento Brakmar 60+ e ser da Ordem do Olho Pútrido.",
+   "NPC da ordem: Ledrob Terceséc, subsolo da Torre de Brakmar [-26,34] (NPC das missões anteriores da ordem; confere no jogo).",
+   "AVISO: passos detalhados não verificados nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "aprendizado-cacador-de-renegados": {
+  "aliases": [
+   "Apprentissage : Chasseur de Renégats",
+   "ordem olho atento"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo — 3ª missão de ordem, liberada após alinhamento 60 (mesmo patamar do Cavaleiro da Esperança)",
+  "nome": "Aprendizado: Caçador de Renegados (Ordem do Olho Atento)",
+  "nota": "fonte (existência/patamar): https://papycha.fr/quetes-dalignement-bonta/ e https://papycha.fr/quete-attaque-a-retardement-bontarien-60/",
+  "passos": [
+   "Pré-requisito: alinhamento Bonta 60+ e ser da Ordem do Olho Atento.",
+   "NPC da ordem: Ebru Of El, subsolo da Torre das Ordens de Bonta [-34,-57] (NPC das missões anteriores da ordem; confere no jogo).",
+   "AVISO: passos detalhados não verificados nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "aprendizado-cavaleiro-da-esperanca": {
+  "aliases": [
+   "Apprentissage : Chevalier de l'Espoir",
+   "ordem coracao valente"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo — pré-requisito verificado: alinhamento Bonta 60+",
+  "nome": "Aprendizado: Cavaleiro da Esperança (Ordem do Coração Valente)",
+  "nota": "fonte: https://papycha.fr/quete-apprentissage-chevalier-de-lespoir/",
+  "passos": [
+   "Pré-requisito: alinhamento Bonta 60+ e ser da Ordem do Coração Valente. Começa com Jerhyn Gholein na Torre das Ordens de Bonta [-34,-57], 1º andar à direita; pedir para virar Cavaleiro da Esperança. Levar 5 Lingotes de Ouro.",
+   "Falar com Setag no Templo Enutrof [-1,-4] e entregar os 5 Lingotes de Ouro.",
+   "Procurar Terra Cogita no acampamento Bwork [-7,7], falar duas vezes para libertá-la; combate contra 3 Bworks, 2 Bworks Arqueiros e 2 Bworks Magos.",
+   "Escoltar Terra Cogita até o Templo Enutrof [-1,-4] e depois até o túmulo de Terra Tibya [3,-2]; clicar no túmulo.",
+   "Vencer 1 Espião Sombrio e 1 Espiã Sombria e levar Terra Cogita de volta ao Jerhyn Gholein [-34,-57]."
+  ]
+ },
+ "aprendizado-cavaleiro-do-desespero": {
+  "aliases": [
+   "Apprentissage : Chevalier du Désespoir",
+   "ordem coracao sangrento"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo — 3ª missão de ordem, após alinhamento 60",
+  "nome": "Aprendizado: Cavaleiro do Desespero (Ordem do Coração Sangrento)",
+  "nota": "fonte (existência/patamar): https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: alinhamento Brakmar 60+ e ser da Ordem do Coração Sangrento.",
+   "NPC da ordem: Kaffra Kyper, 1º andar da Torre de Brakmar [-26,34] (NPC das missões anteriores da ordem; confere no jogo).",
+   "AVISO: passos detalhados não verificados nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "atras-do-octolliard-vermelho-bonta-67": {
+  "aliases": [
+   "A la poursuite d'Octolliard rouge",
+   "bontarien 67"
+  ],
+  "nivel": 157,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Atrás do Octolliard vermelho (Bonta 67)",
+  "nota": "fonte: https://papycha.fr/quete-a-la-poursuite-doctolliard-rouge-bontarien-67/",
+  "passos": [
+   "Pré-requisito: Perseguição. Começa com Amayiro [-33,-56].",
+   "Ir a [-25,13] e falar com o Espião em fuga; combate contra 3 Perseguidores brakmarianos.",
+   "Falar de novo com o Espião em fuga.",
+   "Entregar documentos falsos ao guarda Seci Ves ao pé da Torre de Brakmar [-26,34].",
+   "Levar os documentos secretos brakmarianos ao Amayiro para terminar."
+  ]
+ },
+ "bandanarquia-bonta-65": {
+  "aliases": [
+   "Bandanarchie",
+   "Bandanarthrie",
+   "bontarien 65"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Bandanarquia (Bonta 65)",
+  "nota": "fonte: https://papycha.fr/quete-bandanarthrie-bontarien-65/",
+  "passos": [
+   "Pré-requisito: Histórias de tartarugas. Começa com Amayiro [-33,-56].",
+   "Recuperar a bandana da Turorte com os Wobots: fazer só a primeira sala do Calabouço do Wa Wabbit para pegar a Bandana Furada.",
+   "Voltar ao Amayiro, depois falar com Paro Cabanne no Ateliê dos Alfaiates [-29,-56].",
+   "Falar com Sosh no Ateliê dos Alfaiates de Amakna [2,2]; levar 1 Tintura Laranja Sanguínea (1 Tintura Mágica de Vermelhidão + 1 Tintura Mágica Laranja + 10 Sangues de Oni + 5 Sardinhas brilhantes, alquimista).",
+   "Entregar a tintura ao Sosh para terminar."
+  ]
+ },
+ "confronto-brakmar-69": {
+  "aliases": [
+   "Affrontement !",
+   "brâkmarien 69"
+  ],
+  "nivel": 159,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Confronto! (Brakmar 69)",
+  "nota": "fonte: https://papycha.fr/category/alignement-brakmarien/page/3/ (resumo) e https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: Histórias de salaces.",
+   "Levar caixas de equipamento a vários guerreiros; o primeiro fica diante da Milícia, Jack Rottance.",
+   "Depois ir a [-27,34], no mapa do Hotel de Vendas (resumo da fonte corta aqui).",
+   "AVISO: restante não verificado nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "contra-espiao-brakmar-67": {
+  "aliases": [
+   "Contre-espion",
+   "brâkmarien 67"
+  ],
+  "nivel": 157,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Contra-espião (Brakmar 67)",
+  "nota": "fonte: https://papycha.fr/category/alignement-brakmarien/page/3/ (resumo da categoria) e https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: Os documentos primeiro. Começa com Oto Mustam [-26,36]. Levar 2 Farinhas Fumegantes, 5 Águas, 2 Fermentos de Padeiro, 5 Saladas de Focinho **, 10 Raízes de Abraknyde, 2 Pétalas de Blop (lista pode continuar na fonte).",
+   "Ir a [-25,13] e falar com o Espião em fuga.",
+   "AVISO: restante dos passos não verificado nesta pesquisa — consultar o guia da fonte."
+  ]
+ },
+ "corno-edfrit-sem-sal-bonta-68": {
+  "aliases": [
+   "Une Corne Edfrit sans sel",
+   "bontarien 68"
+  ],
+  "nivel": 158,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Um Corno Edfrit sem sal (Bonta 68)",
+  "nota": "fonte: https://papycha.fr/quete-une-corne-edfrit-sans-sel-bontarien-68/",
+  "passos": [
+   "Pré-requisito: Atrás do Octolliard vermelho. Começa com Amayiro [-33,-56]. Levar Fourbacoiffe, Gloutoburg e 12 Nozes de Kokoko.",
+   "Voltar à Turorte na selva profunda de Moon, pelo caminho a partir de [34,5].",
+   "Ela revela que o Corno Edfrit está em [36,5]; falar com o Iop de capa brakmariano no mapa e vencê-lo.",
+   "Clicar na folhagem para pegar o Corno Edfrit.",
+   "Levar o corno ao Amayiro para terminar."
+  ]
+ },
+ "historias-de-salaces-brakmar-68": {
+  "aliases": [
+   "Histoires de salaces",
+   "brâkmarien 68"
+  ],
+  "nivel": 158,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Histórias de salaces (Brakmar 68)",
+  "nota": "fonte: https://papycha.fr/category/alignement-brakmarien/page/3/ (resumo) e https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: Contra-espião. Começa com Oto Mustam [-26,36]. Levar 1 Fourbacoiffe, 1 Garrafa de Gloutoburg e 12 Nozes de Kokoko.",
+   "AVISO: passos seguintes não verificados nesta pesquisa (os itens indicam volta à Turorte em Moon, como nas missões 62/63, mas isso é inferência — confere no jogo).",
+   "Consultar o guia da fonte antes de fazer."
+  ]
+ },
+ "historias-de-tartarugas-bonta-64": {
+  "aliases": [
+   "Histoires de tortues",
+   "bontarien 64"
+  ],
+  "nivel": 154,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Histórias de tartarugas (Bonta 64)",
+  "nota": "fonte: https://papycha.fr/quete-histoires-de-tortues-bontarien-64/",
+  "passos": [
+   "Pré-requisito: Jeito suave. Começa com Amayiro [-33,-56]. Levar 1 Corda de escalada.",
+   "Falar com Oshimo em [9,21] para saber mais da Turorte.",
+   "Salvar o Bwak de fogo ao norte do canil em [11,19] com a corda; combate contra 2 Bandidos do clã dos Ladinos.",
+   "Voltar ao Oshimo.",
+   "Terminar com o Lenald dos Tempos Antigos no Zaap da Ilha dos Wabbit [25,-4]."
+  ]
+ },
+ "investigacao-em-moon-brakmar-62": {
+  "aliases": [
+   "Enquête à Moon",
+   "brâkmarien 62"
+  ],
+  "nivel": 152,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Investigação em Moon (Brakmar 62)",
+  "nota": "fonte: https://papycha.fr/quete-enquete-a-moon-brakmarien-62/",
+  "passos": [
+   "Pré-requisito: Um boato apetitoso. Começa com Oto Mustam [-26,36]. Levar 1 Fourbacoiffe, Garrafa de Gloutoburg (leve 3) e 12 Nozes de Kokoko.",
+   "Gloutoburg: 1 Flor de Gloutovore + 5 Frascos de Pandaburg + 10 Folhas de Salace.",
+   "Ir a Moon [34,5], entrar na selva até [32,6], equipar a Fourbacoiffe, beber o Gloutoburg e clicar na casa indicada.",
+   "Falar com Turorte (qualquer resposta serve).",
+   "Voltar ao Oto Mustam."
+  ]
+ },
+ "investigacoes-em-moon-bonta-62": {
+  "aliases": [
+   "Investigations à Moon",
+   "bontarien 62"
+  ],
+  "nivel": 152,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Investigações em Moon (Bonta 62)",
+  "nota": "fonte: https://papycha.fr/quete-investigations-a-moon-bontarien-62/",
+  "passos": [
+   "Pré-requisito: Um boato interessante (Bonta 61). Começa com Amayiro [-33,-56]. Levar 1 Fourbacoiffe, 1 Garrafa de Gloutoburg (leve 3, serve depois) e 12 Nozes de Kokoko.",
+   "Garrafa de Gloutoburg (alquimista): 1 Flor de Gloutovore + 5 Frascos de Pandaburg + 10 Folhas de Salace.",
+   "Ir a Moon [34,5], entrar na selva e seguir até [32,6].",
+   "Equipar a Fourbacoiffe, beber o Gloutoburg, clicar na casa indicada e falar com Turorte.",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "jeito-forte-brakmar-63": {
+  "aliases": [
+   "Manière forte",
+   "brâkmarien 63"
+  ],
+  "nivel": 153,
+  "nivelNota": "faixa estimada, confere no jogo — ATENÇÃO: a fonte Touch marca nível mínimo 50, então o 153 é só faixa recomendada estimada pela cadeia",
+  "nome": "Jeito forte (Brakmar 63)",
+  "nota": "fonte: https://papycha.fr/quete-maniere-forte-brakmarien-63/",
+  "passos": [
+   "Pré-requisito: Investigação em Moon. Começa com Oto Mustam [-26,36]. Levar Fourbacoiffe, Gloutoburg e 24 Nozes de Kokoko.",
+   "Falar com Turorte pelo mesmo caminho (Fourbacoiffe + efeito do Gloutoburg).",
+   "Falar com Gropinson Cruaulé na entrada da Selva de Moon [34,5] para pegar a receita da Salace de peixes envenenada (peixeiro nível 50+).",
+   "Receita: 2 Bar Rikain + 3 Bastões de caranguejo *** + 2 Limões + 4 Folhas de Salace + 1 Blopisier envenenado.",
+   "Entregar a salada envenenada à Turorte e voltar ao Oto Mustam."
+  ]
+ },
+ "jeito-suave-bonta-63": {
+  "aliases": [
+   "Manière douce",
+   "bontarien 63"
+  ],
+  "nivel": 153,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Jeito suave (Bonta 63)",
+  "nota": "fonte: https://papycha.fr/quete-maniere-douce-bontarien-63/",
+  "passos": [
+   "Pré-requisito: Investigações em Moon. Começa com Amayiro [-33,-56]. Levar Fourbacoiffe, Gloutoburg e 12 Nozes de Kokoko.",
+   "Falar com Gropinson Cruaulé em Moon [34,5] sobre a alimentação das tartarugas; ele dá a receita da Salace de peixes.",
+   "Salace de peixes (peixeiro): 2 Bar Rikain + 3 Bastões de caranguejo *** + 2 Limões + 4 Folhas de Salace + 2 Vertgely.",
+   "Voltar à Turorte pelo mesmo caminho da missão anterior (Fourbacoiffe + efeito do Gloutoburg) e entregar a salada.",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "legitima-defesa-brakmar-70": {
+  "aliases": [
+   "Légitime défense",
+   "brâkmarien 70"
+  ],
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — última missão de alinhamento de Brakmar no Touch (70/70)",
+  "nome": "Legítima defesa (Brakmar 70)",
+  "nota": "fonte (existência e posição final da cadeia): https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: Confronto! (missão 69/70).",
+   "AVISO: passos detalhados NÃO verificados nesta pesquisa; não inventamos o roteiro.",
+   "Padrão da cadeia: missões 61-68 começam com Oto Mustam [-26,36] — confere no jogo.",
+   "Consultar o guia da fonte antes de fazer."
+  ]
+ },
+ "o-caminho-do-guerreiro": {
+  "aliases": [
+   "La voie du guerrier",
+   "tour du monde 27 donjons",
+   "volta ao mundo calaboucos"
+  ],
+  "nivel": 170,
+  "nivelNota": "faixa estimada, confere no jogo — série de calabouços altos: Minotot nv.160 e Bworker nv.180 na fonte Touch",
+  "nome": "O caminho do guerreiro (Volta ao mundo em 27 calabouços)",
+  "nota": "fonte: https://papycha.fr/quete-la-voie-du-guerrier/ e níveis dos calabouços em https://papycha.fr/donjons/",
+  "passos": [
+   "Pré-requisito: missões anteriores da série Volta ao mundo em 27 calabouços (etapa 12/14). Começa com Kakolak em [-20,-10], Rota de Brakmar.",
+   "Fazer, com as chaves que o Mestre das Chaves [-7,-38] entrega: Refúgio do Skeunk, Santuário Mineroc (Kal Kère [-19,-44]), Refúgio da Kanigroula (Kanish [-21,-50]) e Calabouço do Carvalho Mole (Josette Taplane [-9,-14]).",
+   "Labirinto do Minotoror e depois Sala do Minotot com Lorkos em [-42,-17] (Ilha do Minotoror; Minotoror nv.120, Minotot nv.160).",
+   "Voltar ao Mestre das Chaves, pegar a chave e fazer o Calabouço do Bworker (Bworkie, coordenadas na fonte com possível erro de sinal: [-15-14]).",
+   "Terminar com Metag Robill na taverna de Astrub [3,-17]; falar de novo abre O tormento do guerreiro."
+  ]
+ },
+ "o-subterfugio-do-corno-bonta-70": {
+  "aliases": [
+   "Le subterfuge de la corne",
+   "bontarien 70"
+  ],
+  "nivel": 160,
+  "nivelNota": "faixa estimada, confere no jogo — última missão de alinhamento de Bonta no Touch (70/70)",
+  "nome": "O subterfúgio do corno (Bonta 70)",
+  "nota": "fonte: https://papycha.fr/quete-le-subterfuge-de-la-corne-bontarien-70/",
+  "passos": [
+   "Pré-requisito: Um poder sombrio. Começa com Amayiro [-33,-56].",
+   "Falar com Ture Inge na Milícia, depois com o Capitão Koda, também na Milícia.",
+   "Falar com Marge Gondersun no Ateliê dos Joalheiros [-34,-61].",
+   "Falar com Niamuh Boulkier na saída sul de Bonta [-29,-48] e voltar ao Amayiro.",
+   "Entregar ao Amayiro 3 Miteters (drop em Craqueleurs) e 1 Gordura de Gelatina Real (qualquer Gelatina Real, Dimensão Gelaxiana) para terminar a cadeia."
+  ]
+ },
+ "o-tormento-do-guerreiro": {
+  "aliases": [
+   "Le tracas du guerrier",
+   "tour du monde 27 donjons final"
+  ],
+  "nivel": 170,
+  "nivelNota": "faixa estimada, confere no jogo — fecho da série após calabouços nv.160-180",
+  "nome": "O tormento do guerreiro (final da Volta ao mundo)",
+  "nota": "fonte: https://papycha.fr/quete-le-tracas-du-guerrier/",
+  "passos": [
+   "Pré-requisito: O caminho do guerreiro. Começa com Metag Robill em [3,-17] (Esgotos de Astrub, segundo a fonte).",
+   "Voltar a [-7,-38] e falar uma última vez com o Mestre das Chaves.",
+   "Receber 1 Capacete Mastigado e desbloquear o sucesso Volta ao mundo em 27 calabouços."
+  ]
+ },
+ "os-documentos-primeiro-brakmar-66": {
+  "aliases": [
+   "Les documents avant tout",
+   "brâkmarien 66"
+  ],
+  "nivel": 156,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os documentos primeiro (Brakmar 66)",
+  "nota": "fonte (existência e posição na cadeia): https://papycha.fr/quetes-dalignement-brakmar/",
+  "passos": [
+   "Pré-requisito: Uma falha na carapaça (missão 65/70 da cadeia de Brakmar).",
+   "AVISO: passos detalhados NÃO verificados nesta pesquisa (limite de leitura da fonte); não inventamos o roteiro.",
+   "Padrão da cadeia: as missões 61-65 começam com Oto Mustam em [-26,36], Milícia de Brakmar — confere no jogo se esta também começa lá.",
+   "Consultar o guia da fonte antes de fazer."
+  ]
+ },
+ "perseguicao-bonta-66": {
+  "aliases": [
+   "Course-poursuite",
+   "bontarien 66"
+  ],
+  "nivel": 156,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Perseguição (Bonta 66)",
+  "nota": "fonte: https://papycha.fr/quete-course-poursuite-bontarien-66/",
+  "passos": [
+   "Pré-requisito: Bandanarquia. Começa com Amayiro [-33,-56].",
+   "Ir a [-27,-31] e falar com um dos dois brakmarianos para iniciar o combate.",
+   "Vencer 1 Agente de Brakmar e 1 Espião ferido.",
+   "Entregar os Documentos secretos de Bonta ao Amayiro (ou ao Danathor) para terminar."
+  ]
+ },
+ "um-boato-apetitoso-brakmar-61": {
+  "aliases": [
+   "Une rumeur alléchante",
+   "brâkmarien 61",
+   "alinhamento brakmar 61"
+  ],
+  "nivel": 151,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado; posição 61/70 da cadeia",
+  "nome": "Um boato apetitoso (Brakmar 61)",
+  "nota": "fonte: https://papycha.fr/quete-une-rumeur-allechante-brakmarien-61/",
+  "passos": [
+   "Pré-requisito: alinhamento Brakmar, missão 60 concluída. Começa com Oto Mustam em [-26,36], Milícia de Brakmar. Levar 50 Nozes de Kokoko.",
+   "Falar com o Taverneiro do Ripate em Sufokia [12,24]; falar de novo ameaçando para não precisar das carapaças de tartaruga.",
+   "Falar com Harry Stote na Biblioteca de Amakna [4,1].",
+   "Falar com Laura Soho na taverna [2,-1], sala embaixo à direita.",
+   "Voltar ao Oto Mustam com as 50 Nozes de Kokoko."
+  ]
+ },
+ "um-boato-interessante-bonta-61": {
+  "aliases": [
+   "Une rumeur intéressante",
+   "bontarien 61",
+   "alinhamento bonta 61"
+  ],
+  "nivel": 151,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch não informa nível recomendado; posição 61/70 da cadeia de alinhamento",
+  "nome": "Um boato interessante (Bonta 61)",
+  "nota": "fonte: https://papycha.fr/quete-une-rumeur-interessante-bontarien-61/",
+  "passos": [
+   "Pré-requisito: alinhamento Bonta, missão 60 concluída. Começa com Amayiro em [-33,-56], Milícia de Bonta.",
+   "Levar 50 Nozes de Kokoko; falar com o Taverneiro do Ripate em Sufokia [12,24] e entregar 10.000 kamas ou 1 Carapaça vazia de cada cor (vermelha, azul, verde, amarela).",
+   "Falar com Harry Stote na Biblioteca de Amakna [4,1].",
+   "Falar com Laura Soho na Taverna de Amakna [2,-1], sala da direita.",
+   "Voltar ao Amayiro com as 50 Nozes de Kokoko para terminar."
+  ]
+ },
+ "um-poder-sombrio-bonta-69": {
+  "aliases": [
+   "Un sombre pouvoir",
+   "bontarien 69"
+  ],
+  "nivel": 159,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Um poder sombrio (Bonta 69)",
+  "nota": "fonte: https://papycha.fr/quete-un-sombre-pouvoir-bontarien-69/",
+  "passos": [
+   "Pré-requisito: Um Corno Edfrit sem sal. Começa com Amayiro [-33,-56].",
+   "Mostrar o Corno Edfrit ao Mago Ax no Ateliê dos Alquimistas de Astrub [5,-18].",
+   "Descer ao subsolo com 2 amigos, posicionar-se diante da parede para abrir o acesso secreto e falar com o Mago Ax.",
+   "Ritual: 5 Poções de Garoa + 10 Águas + 10 Sementes de Pandouille + 4 Pós de Perlinpainpain + 4 Poções de Corrente de Ar + 2 Madeiras de Charme (sem enxofre); posicionar-se com os amigos e falar de novo com o Mago Ax.",
+   "Ao sair, vencer 2 Caçadores de almas e 2 Caçadoras de almas; voltar ao Amayiro."
+  ]
+ },
+ "uma-falha-na-carapaca-brakmar-65": {
+  "aliases": [
+   "Une faille dans sa carapace",
+   "brâkmarien 65"
+  ],
+  "nivel": 155,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Uma falha na carapaça (Brakmar 65)",
+  "nota": "fonte: https://papycha.fr/quete-une-faille-dans-sa-carapace-brakmarien-65/ — lista de itens pode estar incompleta no resumo consultado, confere na fonte",
+  "passos": [
+   "Pré-requisito: Volta às origens. Começa com Oto Mustam [-26,36]. Levar 1 Martelo de Forjador de Coçador, 1 Martelo do Artesão e 2 Aluminitas (lista completa na fonte).",
+   "Falar com Mulic Bere no Ateliê dos Ferreiros de Brakmar [-21,34].",
+   "Pegar as chaves do Mulic com Fidji Merline no Ateliê dos Artesãos [-30,35] e acionar a alavanca da forja especial (só você aciona).",
+   "Forjar a ponta do coçador posicionando-se na laje diante do Mulic e montar as duas partes, criando o coçador de costas inacabado.",
+   "Posicionar-se na laje diante do ateliê com o coçador inacabado e falar com o Mulic para obter o coçador de costas Spentox e terminar."
+  ]
+ },
+ "volta-as-origens-brakmar-64": {
+  "aliases": [
+   "Retour aux origines",
+   "brâkmarien 64"
+  ],
+  "nivel": 154,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Volta às origens (Brakmar 64)",
+  "nota": "fonte: https://papycha.fr/quete-retour-aux-origines-brakmarien-64/",
+  "passos": [
+   "Pré-requisito: Jeito forte. Começa com Oto Mustam [-26,36]. Levar 1 Corda de escalada.",
+   "Falar com Oshimo na Floresta de Amakna [9,21].",
+   "Salvar o Bwak de Fogo em [11,19] com a corda; combate contra 2 Bandidos do clã dos Ladinos.",
+   "Voltar ao Oshimo [9,21].",
+   "Terminar com Lelievwe Pâle Pitane no Ilhote dos Túmulos da Ilha dos Wabbit [21,-12]."
+  ]
  }
 }
