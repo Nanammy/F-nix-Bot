@@ -272,7 +272,24 @@ function executarApagar(ctx, perfis, p, indice) {
 }
 
 // ---------- /perfil e !perfil (só consulta) ----------
-function perfil(ctx) {
+const FOTOS_DIR = process.env.FENIX_FOTOS || path.join(__dirname, '..', 'data', 'fotos-perfil');
+function caminhoFoto(ctx) {
+  const id = String(ctx.userId || '').replace(/[^0-9]/g, '');
+  return id ? path.join(FOTOS_DIR, id + '.jpg') : null;
+}
+async function png(ctx) {
+  const perfis = lerPerfis();
+  const p = perfilDe(perfis, ctx);
+  if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
+  if (!ctx.baixarImagem) return '📸 Manda a imagem com a legenda */png* ou responde uma imagem com */png*.';
+  const buf = await ctx.baixarImagem();
+  if (!buf) return '📸 Não achei imagem aí. Manda a imagem com a legenda */png* ou responde (marca) uma imagem com */png*.';
+  const destino = caminhoFoto(ctx);
+  fs.mkdirSync(FOTOS_DIR, { recursive: true });
+  fs.writeFileSync(destino, buf);
+  return `🖼️ Foto do perfil de *${fichaPrincipal(p).nome}* atualizada! Manda */perfil* pra ver.`;
+}
+async function perfil(ctx) {
   const p = perfilDe(lerPerfis(), ctx);
   if (!p || !p.personagens.length) return SEM_PERFIL(ctx);
   const hoje = diaHoje();
@@ -306,6 +323,11 @@ function perfil(ctx) {
   }
   if (p.bonusDia !== hoje) {
     r += `\n🎁 Usa */atualizar perfil* pra pegar teus +${BONUS_DIARIO} kamenis 🪙 de hoje!`;
+  }
+  const foto = caminhoFoto(ctx);
+  if (ctx.enviar && foto && fs.existsSync(foto)) {
+    await ctx.enviar({ image: fs.readFileSync(foto), caption: r });
+    return null;
   }
   return r;
 }
@@ -602,6 +624,7 @@ async function tratarPerfil(texto, ctx) {
     case 'kamas': return atalhoKamas(resto, ctx);
     case 'set': return atalhoSet(resto, ctx);
     case 'perfil': return perfil(ctx);
+    case 'png': case 'foto': return png(ctx);
     default: return null;
   }
 }

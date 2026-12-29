@@ -10,6 +10,7 @@ const {
   useMultiFileAuthState,
   DisconnectReason,
   fetchLatestBaileysVersion,
+  downloadMediaMessage,
 } = require('@whiskeysockets/baileys');
 const { tratarMensagem } = require('./src/comandos');
 const { escolherMetodo, pedirCodigoPareamento } = require('./src/login');
@@ -133,6 +134,17 @@ async function iniciar() {
               p.id === remetente || (alt && p.id === alt) ||
               (p.lid && (p.lid === remetente || p.lid === alt)));
             return Boolean(eu && (eu.admin === 'admin' || eu.admin === 'superadmin'));
+          },
+          baixarImagem: async () => {
+            const ext = msg.message.extendedTextMessage;
+            const citada = ext && ext.contextInfo && ext.contextInfo.quotedMessage;
+            const alvo = imagem ? msg
+              : (citada && citada.imageMessage)
+                ? { key: { remoteJid: msg.key.remoteJid, id: ext.contextInfo.stanzaId, participant: ext.contextInfo.participant }, message: citada }
+                : null;
+            if (!alvo) return null;
+            try { return await downloadMediaMessage(alvo, 'buffer', {}); }
+            catch (e) { return null; }
           },
           enviar: (payload) => sock.sendMessage(msg.key.remoteJid, payload, { quoted: msg }),
         };
