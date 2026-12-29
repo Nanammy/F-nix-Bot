@@ -53,17 +53,22 @@ async function iniciar() {
     version,
     auth: state,
     logger: pino({ level: 'silent' }),
-    browser: ['Fenix Bot', 'Chrome', '1.0'],
+    browser: ['Mac OS', 'Chrome', '14.4.1'],
   });
 
   sock.ev.on('creds.update', saveCreds);
 
   // Login por código: pede o código de pareamento logo após conectar.
   // (O QR continua sendo gerado por baixo, mas não é mostrado nesse modo.)
-  if (!sock.authState.creds.registered && metodoLogin && metodoLogin.tipo === 'codigo') {
-    const numeroPareamento = metodoLogin.numero;
-    setTimeout(() => pedirCodigoPareamento(sock, numeroPareamento), 3000);
-  }
+  let codigoPedido = false;
+  sock.ev.on('connection.update', async ({ qr }) => {
+    if (!qr || codigoPedido) return;
+    if (sock.authState.creds.registered) return;
+    if (!metodoLogin || metodoLogin.tipo !== 'codigo') return;
+    codigoPedido = true;
+    try { await pedirCodigoPareamento(sock, metodoLogin.numero); }
+    catch (e) { codigoPedido = false; console.log('⚠️ Não consegui pedir o código, tentando de novo...'); }
+  });
 
   sock.ev.on('connection.update', (update) => {
     const { connection, lastDisconnect, qr } = update;
