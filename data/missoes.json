@@ -3865,5 +3865,2331 @@
    "Voltar ao Oshimo [9,21].",
    "Terminar com Lelievwe Pâle Pitane no Ilhote dos Túmulos da Ilha dos Wabbit [21,-12]."
   ]
+ },
+ "a-fonte-dos-gelos": {
+  "aliases": [
+   "La fonte des glaces",
+   "fonte dos gelos frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha)",
+  "nome": "A Fonte dos Gelos",
+  "nota": "fonte: https://papycha.fr/quete-la-fonte-des-glaces/",
+  "passos": [
+   "Começa com Mac Givré [-60,-57], Lago Gelado (depois de Hotel de Gelo).",
+   "Cantile [-77,-42], depois voluntários: Clarisse Tosha [-82,-42] (falar 2 vezes), Zobie [-84,-40], Chefe Rhonté [-76,-33] e Valy Domidat [-75,-38].",
+   "Valy pede 4 protótipos frigostianos de Charme (bebedouro, manjedoura, fulminador e batedor), craftados por Faz-Tudo nv.100 a partir dos itens de Charme + recursos de Frigost 1.",
+   "Entregar os protótipos à Valy, ir ao Mac Givré com a Zobie, pegar 30 vacinas com Albert Paisse [-80,-45] e levá-las ao Mac Givré."
+  ]
+ },
+ "a-marcha-da-imperatriz": {
+  "aliases": [
+   "La marche de l'impératrice",
+   "marcha da imperatriz frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (lutar contra Mamansots do Lago Gelado)",
+  "nome": "A Marcha da Imperatriz",
+  "nota": "fonte: https://papycha.fr/quete-la-marche-de-limperatrice/",
+  "passos": [
+   "Começa com Ken Tucky [-80,-46], Vila.",
+   "Lutar contra uma Mamansot e escoltá-la como seguidora até o Ken; repetir 6 vezes no total.",
+   "No fim escolher: não denunciar ganha 25.000 kamas; denunciar ao Clyde Parker na milícia [-76,-42] ganha 2 Kamas de Gelo."
+  ]
+ },
+ "a-morte-te-cai-tao-bem": {
+  "aliases": [
+   "La mort vous va si bien",
+   "morte te cai bem frigost"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (diária de caça; exige acesso ao Berço de Alma)",
+  "nome": "A Morte Te Cai Tão Bem",
+  "nota": "fonte: https://papycha.fr/quete-la-mort-vous-va-si-bien/",
+  "passos": [
+   "Diária de caça aleatória do Clyde Parker [-76,-42]; pré-requisito: acesso ao Berço de Alma.",
+   "Coletar 50 Crânios Etéreos no Berço de Alma (100% base).",
+   "Apresentar os troféus ao Clyde Parker."
+  ]
+ },
+ "a-pescaria-da-mel": {
+  "aliases": [
+   "La pêche à Mel",
+   "pescaria da mel"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Pescaria da Mel",
+  "nota": "fonte: https://papycha.fr/quete-la-peche-a-mel/",
+  "passos": [
+   "Começa com Mel [-64,-55], Lago Gelado.",
+   "Vencer os batedores mansots no mesmo mapa: 3 Timansots e 2 Mansobèses.",
+   "Falar de novo com a Mel."
+  ]
+ },
+ "a-quem-beneficia-o-boufmouth": {
+  "aliases": [
+   "À qui profite le boufmouth",
+   "quem beneficia boufmouth"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (passa pela Crevasse Perge, zona pós-Obsidemon; resto é investigação na Vila)",
+  "nome": "A Quem Beneficia o Boufmouth",
+  "nota": "fonte: https://papycha.fr/quete-a-qui-profite-le-boufmouth/",
+  "passos": [
+   "Começa com Jozébo Vez [-69,-42], Campos de Gelo.",
+   "Na Crevasse Perge [-75,-83] clicar na grade; voltar ao Jozébo, pegar um barril de pólvora com Laurent Gebleuh na taverna [-77,-44] e explodir a grade.",
+   "Entrar na gruta, falar com Richard Cutier e vencer 3 Boufmouths Adestrados.",
+   "Investigação longa na Vila: Diana Jaune [-81,-46], Mamie Rexpress [-77,-45], Quentin Flush [-81,-41] e na milícia [-76,-42] (Bonnie Barrow), Clarisse Tosha [-82,-42], Agnès Péha [-63,-58], Richard [-70,-45], Gormor [-65,-50], Bambelle [-64,-51], Ken Tucky [-80,-46], Groméo [-82,-43] e Ernest Laye [-77,-45].",
+   "Denunciar os agressores ao Richard Cutier para terminar."
+  ]
+ },
+ "a-sombra-e-o-gelo": {
+  "aliases": [
+   "L'ombre et la glace",
+   "sombra e gelo frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Sombra e o Gelo",
+  "nota": "fonte: https://papycha.fr/quete-lombre-et-la-glace/",
+  "passos": [
+   "Começa com Mac Givré [-60,-57] (depois de A Fonte dos Gelos). Levar 5 Orelhas de Kaniglou e 5 Pelos de Barba de Shamansot.",
+   "Fabricar o Gelo Translúcido no bloco de gelo [-58,-62] (impuro e puro) e pegar a Pelagem Gelada no monte de pelagens [-65,-59].",
+   "Dropar 4 de cada item de missão nos monstros do Lago Gelado e da Floresta dos Pinheiros Perdidos (100%): leite de Mamansot, gordura de Mansobèse, gordura de Fricochère, pelo de Sanglacier e garra de Smilomouth.",
+   "Entregar ao Mac Givré, falar com Mel [-64,-55] e terminar com Waldos no mesmo mapa."
+  ]
+ },
+ "adocao-efemera": {
+  "aliases": [
+   "Adoption éphémère",
+   "adocao efemera frigost",
+   "timansot orfao"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (repetível; periodicidade confere no jogo)",
+  "nome": "Adoção Efêmera",
+  "nota": "fonte: https://papycha.fr/quete-adoption-ephemere/",
+  "passos": [
+   "Começa com Agnès Péha [-63,-58], Lago Gelado.",
+   "Entregar 1 Poisskaille para ela."
+  ]
+ },
+ "antirrealista": {
+  "aliases": [
+   "Antiroyaliste",
+   "antirrealista",
+   "royalmouth frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Royalmouth nv.120)",
+  "nome": "Antirrealista",
+  "nota": "fonte: https://papycha.fr/quete-antiroyaliste/",
+  "passos": [
+   "Começa com Truffo [-84,-49], Campos de Gelo; abre ao fazer a Estufa do Royalmouth pela 1ª vez.",
+   "Chegar à sala final e vencer o Royalmouth.",
+   "Falar com Truffo para sair e validar. Junto com Os Alegres da Coroa libera o transporte frigostiano."
+  ]
+ },
+ "aquecimento-a-baixo-custo": {
+  "aliases": [
+   "Chauffage à moindre frais",
+   "aquecimento baixo custo frigost"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (passa pelas Lágrimas de Ouronigride, zona pós-Ben)",
+  "nome": "Aquecimento a Baixo Custo",
+  "nota": "fonte: https://papycha.fr/quete-chauffage-a-moindre-frais/",
+  "passos": [
+   "Começa com Hyppolite Tairmy [-79,-42], biblioteca. Levar 1 Frasco de Pandaburg ou de Pandapils (taverna de Pandala [19,-29]).",
+   "Falar com Pleni, o Ancião [-68,-85]; depois com o Capitão Gneux no farol [-85,-36] e entregar a bebida.",
+   "Dropar 1 Atomístico Intrigante lutando contra atomísticos (10% base) e levá-lo ao Pleni [-68,-85].",
+   "Éric Azaraille [-81,-44] pede 10 Rosas de Lysa (monstros das Lágrimas; 100% nos atomísticos) e 3 Rosas Ejoséphine (colhidas na zona, repop ~10 min).",
+   "O atomístico vira Judas Sticau: escoltar até Pleni [-68,-85], negociar a libertação (qualquer escolha serve) e voltar ao Hyppolite."
+  ]
+ },
+ "caca-perigosa-frigost": {
+  "aliases": [
+   "Chasse dangereuse",
+   "caca perigosa frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (NPC só aparece em faixas de dia/hora; tabela não extraída — confere no jogo)",
+  "nome": "Caça Perigosa",
+  "nota": "fonte: https://papycha.fr/quete-chasse-dangereuse/",
+  "passos": [
+   "Falar com o Caçador Ferido [-65,-63], Floresta dos Pinheiros Perdidos, na faixa de dia/hora em que ele aparece.",
+   "Escoltar o seguidor até Albert Paisse [-80,-45] para terminar."
+  ]
+ },
+ "cento-e-vinte-e-tres-flores": {
+  "aliases": [
+   "Cent vingt-trois fleurs, point comme les autres",
+   "123 flores frigost"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha)",
+  "nome": "Cento e Vinte e Três Flores, Nada Como as Outras",
+  "nota": "fonte: https://papycha.fr/quete-cent-vingt-trois-fleurs-point-comme-les-autres/",
+  "passos": [
+   "Série dos alquimistas. Começa com Bisale Vinlenta [-72,-31], Campos de Gelo.",
+   "Coletar 20 Yucca Lélé (100% nos monstros dos Campos de Gelo), 10 Campainhas-de-inverno (Alquimista nv.100 ou HdV) e 3 Tulipas Ossucion colhidas na zona (repop 5 min; posições confere no jogo).",
+   "Voltar à Bisale Vinlenta."
+  ]
+ },
+ "clube-da-luta-frigost": {
+  "aliases": [
+   "Fight club",
+   "clube da luta frigost",
+   "savon frigost",
+   "sabao de frigost"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo (semanal; aposta de até 5.000 kamas)",
+  "nome": "Clube da Luta",
+  "nota": "fonte: https://papycha.fr/quete-fight-club/",
+  "passos": [
+   "Semanal. Começa com Chuck 'Niouke' Pala [-77,-38], taverna da Vila; pedir para lutar e apostar (até 5.000 kamas; quanto maior a aposta, maior o ganho).",
+   "Vencer a criatura sorteada pelo Chuck, um pouco mais forte que as comuns.",
+   "Devolver o tufo de pelo e receber kamas, XP, um Frigrokwa e 1 Sabão de Frigost.",
+   "Sabões acumulam títulos e a cada 10 abrem uma missão de Postagem (1ª aos 10, até a 14ª aos 140)."
+  ]
+ },
+ "desenvolvimento-sustentavel": {
+  "aliases": [
+   "Développement durable",
+   "desenvolvimento sustentavel frigost"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha; guarda-chuva: as séries de camponeses/alquimistas avançam até Frigost 2/3, então fechar tudo exige bem mais que 150)",
+  "nome": "Desenvolvimento Sustentável",
+  "nota": "fonte: https://papycha.fr/quete-developpement-durable/",
+  "passos": [
+   "Começa com Lucette Brifian [-77,-42].",
+   "Escolher UMA série de 10 missões: camponeses (começa com Semeando, Se Mente) ou alquimistas (começa com Cento e Vinte e Três Flores).",
+   "Terminar a série escolhida e voltar à Lucette. As missões finais das séries ficam fora da faixa 101-150."
+  ]
+ },
+ "dorme-que-tem-bolo": {
+  "aliases": [
+   "Fais dodo, t'auras du gâteau",
+   "dorme que tem bolo",
+   "ben frigost"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Ben nv.150)",
+  "nome": "Dorme, que Tem Bolo",
+  "nota": "fonte: https://papycha.fr/quete-fais-dodo-tauras-du-gateau/",
+  "passos": [
+   "Pré-requisitos: Antirrealista e Os Alegres da Coroa.",
+   "Começa automaticamente com Fantômahawk [-60,-84], na entrada do Naufrágio do Grolandais Violento (Berço de Alma).",
+   "Chegar à sala do chefe e vencer Ben, o Pirata.",
+   "Falar com Fantômahawk para sair e validar; abre as Lágrimas de Ouronigride."
+  ]
+ },
+ "ele-esta-fresco-meu-pichon": {
+  "aliases": [
+   "Il est frais mon pichon",
+   "pichon frigost",
+   "mansobese entrega"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Ele Está Fresco, Meu Pichon",
+  "nota": "fonte: https://papycha.fr/quete-il-est-frais-mon-pichon/",
+  "passos": [
+   "Começa com Mel [-64,-55] (depois de Mel no Drama).",
+   "Avisar Damar [-67,-54] e Ordralfabétist [-66,-54], que entrega um Mansobèse domesticado seguidor por entrega.",
+   "Entregar a Bambelle [-64,-51]: ao chegar, agressão de 2 Kaniglous e 2 Smilomouths. Não ter As Espigas da Emi em curso para falar com ela (confere no jogo).",
+   "Buscar outro Mansobèse com o Ordralfabétist e entregar a Aurore Boréale [-61,-58]; repetir e entregar a Clarisse Tosha [-82,-42].",
+   "Voltar ao Ordralfabétist [-66,-54] para terminar."
+  ]
+ },
+ "em-busca-de-dan-lavy": {
+  "aliases": [
+   "À la recherche de Dan Lavy",
+   "dan lavy"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (entra no Hipogeu do Obsidemon nv.160 só até a 2ª sala)",
+  "nome": "Em Busca de Dan Lavy",
+  "nota": "fonte: https://papycha.fr/quete-a-la-recherche-de-dan-lavy/",
+  "passos": [
+   "Começa com Annette Daimpeau [-72,-40], Vila.",
+   "Falar com Ogivol Victor [-71,-87] e com Lave Azza [-71,-83], entrada do Hipogeu do Obsidemon.",
+   "Entrar no calabouço até a 2ª sala, entregar a carta ao Dan Lavy e SAIR sem terminar (poção); voltar à Annette.",
+   "Reentrar até a 2ª sala, falar com Dan Lavy e vencer o Gros Med (pode ir acompanhado; não desloca nem tira PM dele, senão ele cura 1000 PV e ganha +100 de dano).",
+   "Voltar à Annette [-72,-40]."
+  ]
+ },
+ "especie-ameacada-frigost": {
+  "aliases": [
+   "Espèce menacée",
+   "especie ameacada frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha; diária de caça aleatória)",
+  "nome": "Espécie Ameaçada",
+  "nota": "fonte: https://papycha.fr/quete-espece-menacee/",
+  "passos": [
+   "Diária de caça aleatória do Clyde Parker [-76,-42].",
+   "Coletar 50 Vísceras Congeladas na Floresta dos Pinheiros Perdidos (100% base).",
+   "Apresentar os troféus ao Clyde Parker."
+  ]
+ },
+ "falta-de-pele": {
+  "aliases": [
+   "Manque de re-peau",
+   "falta de pele frigost"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo (luta contra Srams nv.100)",
+  "nome": "Falta de Pele",
+  "nota": "fonte: https://papycha.fr/quete-manque-de-re-peau/",
+  "passos": [
+   "Começa com o Espírito Zonier [-67,-43], Campos de Gelo.",
+   "Ir e voltar entre Ghislaine [-81,-40] e o Espírito Zonier duas vezes.",
+   "Depois das 19h ir a [-85,-42]: luta contra Srams nv.100 ao chegar.",
+   "Falar com a Ghislaine: aceitar 20.000 kamas termina; recusar e denunciar à Cantile [-77,-42] e ao Espírito Zonier ganha 2 Kamas de Gelo."
+  ]
+ },
+ "faz-tudo-genio": {
+  "aliases": [
+   "Bricoleur de génie",
+   "faz tudo genio frigost",
+   "goma de mascar frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (diária; item de início dropa 0,1% base)",
+  "nome": "Faz-Tudo Gênio",
+  "nota": "fonte: https://papycha.fr/quete-bricoleur-de-genie/",
+  "passos": [
+   "Diária. Dropa a Goma de Mascar nos monstros da Floresta dos Pinheiros Perdidos (0,1% base) e usa o item para começar.",
+   "Entregar a goma ao Mac Givré [-60,-57], Lago Gelado."
+  ]
+ },
+ "fazer-a-pilha-de-pinheiros": {
+  "aliases": [
+   "Faire le tas de pin",
+   "pilha de pinheiros frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (diária)",
+  "nome": "Fazer a Pilha de Pinheiros",
+  "nota": "fonte: https://papycha.fr/quete-faire-le-tas-de-pin/",
+  "passos": [
+   "Diária. Começa com Gormor, o Esfolador [-65,-50], Floresta dos Pinheiros Perdidos.",
+   "Transportar troncos de pinheiro ao Chefe Rhonté [-76,-33] e voltar ao Gormor pedindo mais; repetir as entregas.",
+   "Numa das voltas, luta imediata contra 1 Kaniglou e 2 Sanglaciers.",
+   "Na última entrega pegar o recibo do Chefe Rhonté, levar ao Gormor e pedir mais troncos para encerrar. 10 vezes dá o sucesso O Inverno Será Duro."
+  ]
+ },
+ "fazer-carreira-kanig": {
+  "aliases": [
+   "Faire carrière",
+   "fazer carreira kanig"
+  ],
+  "nivel": 135,
+  "nivelNota": "faixa estimada, confere no jogo (série Atirar a Primeira Pedra, antes do calabouço Kanigroula)",
+  "nome": "Fazer Carreira",
+  "nota": "fonte: https://papycha.fr/quete-faire-carriere/",
+  "passos": [
+   "Pré-requisito: O Guardião Crakilliano; começa automaticamente.",
+   "Falar com Sed Imen [-21,-47] e recuperar explosivos em [-21,-51], [-19,-50], [-21,-49] e [-22,-48].",
+   "Dropar barris de pólvora kanig nos monstros da zona e abri-los até juntar 20 Pólvoras Kanig (1 a 5 por barril); entregar ao Nocriz na mina [-21,-47].",
+   "Falar com Sed Imen e depois com o Guardião Craquelame [-19,-45]; abrem O Quinto Guardião e Kanigroula."
+  ]
+ },
+ "ferias-no-gelo": {
+  "aliases": [
+   "Vacances sur glace",
+   "ferias no gelo frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (semanal)",
+  "nome": "Férias no Gelo",
+  "nota": "fonte: https://papycha.fr/quete-vacances-sur-glace/",
+  "passos": [
+   "Semanal. Começa com Aurore Boréale [-61,-58], Lago Gelado.",
+   "Entregar 10 Madeiras de Álamo e 1 Tábua de Madeira de Kaliptus."
+  ]
+ },
+ "ferimento-de-caca": {
+  "aliases": [
+   "Blessure de chasse",
+   "ferimento de caca frigost",
+   "cacador ferido"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (NPC só aparece em faixas de dia/hora; tabela de horários não extraída da fonte — confere no jogo)",
+  "nome": "Ferimento de Caça",
+  "nota": "fonte: https://papycha.fr/quete-blessure-de-chasse/",
+  "passos": [
+   "Falar com o Caçador Ferido [-68,-46], Floresta dos Pinheiros Perdidos, na faixa de dia/hora em que ele aparece.",
+   "Escoltar o seguidor até Albert Paisse [-80,-45] para terminar."
+  ]
+ },
+ "frigost-uma-ilha-diferente": {
+  "aliases": [
+   "Frigost, une île pas comme les autres",
+   "frigost ilha diferente"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (só visita de mapas, mas passa por Berço de Alma, Lágrimas, Crevasse Perge e Floresta Petrificada — acesso exige os calabouços anteriores)",
+  "nome": "Frigost, uma Ilha Diferente das Outras",
+  "nota": "fonte: https://papycha.fr/quete-frigost-une-ile-pas-comme-les-autres/",
+  "passos": [
+   "Começa com Lucette Brifian [-77,-42], prefeitura; ela entrega um mapa de visita.",
+   "Visitar em ordem: Estufa [-84,-49], Transportador Frigostiano [-68,-34], Carreira de Gelo [-64,-55], Vila Submersa [-61,-58], Berço de Alma [-52,-71], gruta das Lágrimas [-73,-86], Antro do YeCh'Ti [-79,-78], coração da Floresta Petrificada [-76,-68], maquinário dos Presas de Vidro [-64,-65], túneis de gelo [-70,-72] e rio de gelo do Monte Torrideau [-70,-75].",
+   "Voltar à Lucette [-77,-42]."
+  ]
+ },
+ "garota-quebra-galho": {
+  "aliases": [
+   "Bricole Girl",
+   "bricole girl",
+   "francky frigost"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Garota Quebra-Galho",
+  "nota": "fonte: https://papycha.fr/quete-bricol-girl/",
+  "passos": [
+   "Começa com Francky [-75,-38], Vila.",
+   "Inspecionar [-68,-40] e falar com o boneco de neve; voltar ao Francky.",
+   "Falar com Jean-Pierre Kofkof na taverna [-77,-38], encontrá-lo de novo em [-68,-40].",
+   "Terminar falando com Valy Domidat [-75,-38]."
+  ]
+ },
+ "gene-e-carrapato": {
+  "aliases": [
+   "Gène et tique",
+   "gene e tique frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Gene e Carrapato",
+  "nota": "fonte: https://papycha.fr/quete-gene-et-tique/",
+  "passos": [
+   "Começa com Jozébo Vez [-69,-42], Campos de Gelo.",
+   "Oshimo [9,21] manda falar com Wogew, o Eremita [-20,-41], Floresta de Cania (passagem secreta e escada).",
+   "Wogew pede 10 Carrapatos de Boufmouth (família Boufmouth fora do calabouço, 5-20% base) e 1 amostra de sangue parasitado de cada: Boufmouth, Bouftonmouth, Boufmouth Lendário e Boufmouth de Guerra (25% base).",
+   "Entregar o envelope ao Otomai [-55,15], voltar ao Wogew e terminar com o Jozébo [-69,-42]."
+  ]
+ },
+ "gromeo-e-ginette": {
+  "aliases": [
+   "Groméo et Ginette",
+   "gromeo ginette frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (precisa de 300.000 kamas em mãos num passo e Captura de Alma)",
+  "nome": "Groméo e Ginette",
+  "nota": "fonte: https://papycha.fr/quete-gromeo-et-ginette/",
+  "passos": [
+   "Começa com Ginette Capoué ou Groméo Montay [-74,-32] (fora das 19h-20h: Ginette [-73,-40], Groméo [-82,-43]).",
+   "Capitão Gneux [-85,-36], marinheiro [-82,-41], Ginette, Éric Azaraille [-81,-44], de novo Gneux; capturar a alma de um Kaniglou com Captura de Alma e levar a Pedra de Alma ao Éric.",
+   "Soro da verdade: soro de Mansot com Albert Paisse [-80,-45], Guano de Gélikan [-78,-38], 2 Campainhas-de-inverno e Erva-de-gato (Filgar Feel, Templo Ecaflip [1,-5], 5.000 kamas); entregar ao Éric e falar com a Ginette.",
+   "Roupa em Astrub [5,-19] com Alit Elfeminate (pode exigir a missão da última moda); velho Capoué na taverna [-77,-44] com pelo menos 300.000 kamas em mãos.",
+   "Encontro em [-74,-32]: luta ao chegar; falar com Groméo. Depois dossiê Santho na biblioteca de Brakmar [-28,37], Robin Marimoni [-26,-36], libertar Heike Holo na prisão de Madrestam [13,-7] (chaves com o guarda Gemfé Labelle) e falar com ele em [9,-2].",
+   "Entregar os documentos ao Groméo, falar com a Ginette na Floresta dos Pinheiros Perdidos [-65,-63] (luta contra Kaniglou dopado) e terminar com Groméo ou Ginette."
+  ]
+ },
+ "hotel-de-gelo": {
+  "aliases": [
+   "Hôtel de glace",
+   "hotel de gelo frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (ferramentas craftadas por profissões nv.100 ou compradas)",
+  "nome": "Hotel de Gelo",
+  "nota": "fonte: https://papycha.fr/quete-hotel-de-glace/",
+  "passos": [
+   "Começa com Aurore Boréale [-61,-58], Lago Gelado.",
+   "Entregar 5 de cada ferramenta: Serra de Gelo, Placa de Aço, Máscara de Proteção e Luvas de Proteção (comprar prontas ou craftar; receitas pedem muitos recursos de Frigost 1 e minérios).",
+   "Voltar à Aurore Boréale; segue com A Fonte dos Gelos."
+  ]
+ },
+ "joias-de-familia-frigost": {
+  "aliases": [
+   "Bijoux de famille",
+   "joias de familia frigost",
+   "cofre familiar"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (diária; exige acesso ao Berço de Alma, item dropa 0,1% base)",
+  "nome": "Joias de Família",
+  "nota": "fonte: https://papycha.fr/quete-bijoux-de-famille/",
+  "passos": [
+   "Diária, pré-requisito: acesso ao Berço de Alma. Dropa o Cofre Familiar nos monstros da zona (0,1% base; não dropa do Ben) e usa o item para começar.",
+   "Devolver o cofre ao Chefe Rhonté [-76,-33]."
+  ]
+ },
+ "kanigroula-missao": {
+  "aliases": [
+   "Kanigroula",
+   "missao kanigroula",
+   "atirar a primeira pedra"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Kanigroula nv.140; NÃO é Frigost, é Território dos Kanigs)",
+  "nome": "Kanigroula",
+  "nota": "fonte: https://papycha.fr/quete-kanigroula/",
+  "passos": [
+   "Pré-requisito: Fazer Carreira (série Atirar a Primeira Pedra). Começa automaticamente ao terminá-la.",
+   "Fazer o Esconderijo da Kanigroula inteiro; parar na 1ª sala para O Quinto Guardião na mesma run.",
+   "Falar com a Kanigroula no fim e voltar ao Guardião Craquelourd [-19,-45]; Tratada de Perto começa automaticamente."
+  ]
+ },
+ "lembranca-lembranca": {
+  "aliases": [
+   "Souvenir, souvenir",
+   "lembranca frigost",
+   "pelucia feca"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (diária; item de início dropa 0,1% base)",
+  "nome": "Lembrança, Lembrança",
+  "nota": "fonte: https://papycha.fr/quete-souvenir-souvenir/",
+  "passos": [
+   "Diária. Dropa a Pelúcia Velha de Feca nos monstros da família Boufmouth (0,1% base) e usa o item para começar.",
+   "Ir a [-74,-39] e falar com Dazel para terminar."
+  ]
+ },
+ "luz-sobre-a-sombra": {
+  "aliases": [
+   "Lumière sur l'ombre",
+   "luz sobre a sombra frigost",
+   "craqueleur de glace"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (luta em grupo de 4 recomendada pela fonte)",
+  "nome": "Luz Sobre a Sombra",
+  "nota": "fonte: https://papycha.fr/quete-lumiere-sur-lombre/",
+  "passos": [
+   "Começa com Waldos [-64,-55], Lago Gelado (depois de A Sombra e o Gelo).",
+   "Descer à gruta subterrânea e lutar contra o Craqueador de Gelo (acompanhantes na mesma etapa ou que já fizeram).",
+   "Ele é invulnerável: a habilidade Craquelure, obtida ao descer, desativa por 1 turno com recarga de 4 — em 4 jogadores dá para manter desativado todo turno.",
+   "Voltar à superfície, falar com Waldos e terminar com a Cantile [-77,-42]."
+  ]
+ },
+ "mel-no-drama": {
+  "aliases": [
+   "Mel au drame",
+   "mel no drama"
+  ],
+  "nivel": 135,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Mel no Drama",
+  "nota": "fonte: https://papycha.fr/quete-mel-au-drame/",
+  "passos": [
+   "Começa com Mel [-64,-55], Lago Gelado (depois de Mel Odiosa).",
+   "Vencer os veteranos mansots no mesmo mapa: 2 Fu Mansots, 2 Mansobèses e 2 Shamansots.",
+   "Falar de novo com a Mel; abre Ele Está Fresco, Meu Pichon."
+  ]
+ },
+ "mel-odiosa": {
+  "aliases": [
+   "Mel Odieuse",
+   "mel odiosa"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Mel Odiosa",
+  "nota": "fonte: https://papycha.fr/quete-mel-odieuse/",
+  "passos": [
+   "Pré-requisito: A Pescaria da Mel. Começa com Mel [-64,-55].",
+   "Vencer os guerreiros mansots no mesmo mapa: 2 Mamansots, 2 Mansobèses e 1 Shamansot."
+  ]
+ },
+ "michel-shel-enfileira-um-bouftonmouth": {
+  "aliases": [
+   "Michel Shel Enquille un Bouftonmouth",
+   "caca frigost bouftonmouth"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha; diária de caça aleatória)",
+  "nome": "Michel Shel Enfileira um Bouftonmouth",
+  "nota": "fonte: https://papycha.fr/quete-michel-shel-enquille-un-bouftonmouth/",
+  "passos": [
+   "Diária de caça: falar com Clyde Parker [-76,-42] e partir para caçar monstros perigosos; a missão sorteada pode ser esta.",
+   "Coletar 50 Dentes de Sabedoria de Boufmouth nos Campos de Gelo (100% base).",
+   "Apresentar os troféus ao Clyde Parker. 10 caças do Clyde dão o sucesso Caça Reservada."
+  ]
+ },
+ "monarquia-absoluta": {
+  "aliases": [
+   "Monarchie absolue",
+   "monarquia absoluta frigost",
+   "arena e o rei royalmouth"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Royalmouth nv.120; só alinhados Bonta/Brakmar)",
+  "nome": "Monarquia Absoluta",
+  "nota": "fonte Touch: https://nokazu.fr/encyclopedie/dofus_touch/quetes_hors_succes",
+  "passos": [
+   "Só para alinhados: Michèle Seyroth (Bonta) ou Jamy Rocaille (Brakmar) [-76,-46], Vila. Neutro não pega.",
+   "Vencer o Royalmouth no calabouço dele (refazer o calabouço com a missão ativa).",
+   "Voltar ao agente da sua cidade para relatar. Série A Arena e o Rei."
+  ]
+ },
+ "monarquia-parlamentar": {
+  "aliases": [
+   "Monarchie parlementaire",
+   "monarquia parlamentar frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Mansot Real nv.140; só alinhados)",
+  "nome": "Monarquia Parlamentar",
+  "nota": "fonte Touch: https://nokazu.fr/encyclopedie/dofus_touch/quetes_hors_succes",
+  "passos": [
+   "Só para alinhados: Michèle Seyroth (Bonta) ou Jamy Rocaille (Brakmar) [-76,-46], Vila.",
+   "Vencer o Mansot Real no calabouço dele (refazer com a missão ativa).",
+   "Voltar ao agente da sua cidade para relatar."
+  ]
+ },
+ "o-essencial-esta-no-lago-gelado": {
+  "aliases": [
+   "L'essentiel est dans le Lac gelé",
+   "essencial lago gelado"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha; submissões são de Lago Gelado/Mansot)",
+  "nome": "O Essencial Está no Lago Gelado",
+  "nota": "fonte: https://papycha.fr/quete-lessentiel-est-dans-le-lac-gele/",
+  "passos": [
+   "Pré-requisito: Bem-vindo a Frigost. Começa com a Prefeita Cantile [-77,-42], 1º andar da prefeitura.",
+   "Terminar 5 submissões: Pesca em Águas Geladas, A Pescaria da Mel, Mel Odiosa, Mel no Drama e Ele Está Fresco, Meu Pichon.",
+   "Voltar à Cantile para validar."
+  ]
+ },
+ "o-mal-disse": {
+  "aliases": [
+   "Le mal a dit",
+   "o mal disse",
+   "vacina rube frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (pede Royalmouth nv.120; semanal)",
+  "nome": "O Mal Disse",
+  "nota": "fonte: https://papycha.fr/quete-le-mal-a-dit/",
+  "passos": [
+   "Pré-requisitos: estar com Rube e ter Bem-vindo a Frigost. Começa com Albert Paisse [-80,-45]. Semanal.",
+   "Vencer o Royalmouth no calabouço para pegar a amostra de sangue (automática com a missão) e voltar ao Albert.",
+   "Rodada de NPCs: Éric Azaraille [-81,-44], Vovô [-79,-42] (descer à cave), Cantile [-77,-42], Cassiopée Hisane [-82,-48] ou Bisale Vinlenta [-72,-31] (precisa já ter feito a missão de planta/cereal experimental de um deles), Gormor [-65,-50] (trocar 5 Dentes de Smilomouth + 5 Couros de Sanglacier por um Ecumouth vivo; não ter Suco de Ecumouth no inventário) e Jozébo Vez [-69,-42].",
+   "Pegar as Raízes Hiques em [-64,-48]: tocar na flor inicia luta contra 4 monstros da zona (pode ir acompanhado).",
+   "Um alquimista prepara o Suco de Ecumouth Prensado (5 Frigrowka, 5 Friswein, 1 Bolota Gelada, 1 Ecumouth vivo, 5 Águas Calmas; bebidas nas tavernas [-77,-44] e [-81,-41]) e entregar tudo ao Albert: vacina permanente contra o Rube."
+  ]
+ },
+ "o-que-fizeram-com-os-canos": {
+  "aliases": [
+   "Qu'est-ce qu'on a fait des tuyaux ?",
+   "canos frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Que Fizeram com os Canos?",
+  "nota": "fonte: https://papycha.fr/quete-quest-ce-quon-a-fait-des-tuyaux/",
+  "passos": [
+   "Começa com o Agente da Companhia Asfog e Filhos [-58,-69], Floresta dos Pinheiros Perdidos.",
+   "Entrar na gruta, seguir o caminho e clicar no cano; voltar ao Agente.",
+   "Valy Domidat [-75,-38], depois encontrá-la diante da tubulação [-59,-71]; Aurore Boréale e Otto Ktone [-61,-58]; Hyppolite Tairmy [-79,-42].",
+   "Dolores Kimo [-55,-57]: luta contra ela e 2 Smilomouths Adestrados (pode ir acompanhado; no corpo a corpo ela pode congelar e tirar PA/PM por 2 turnos). Falar com ela de novo para terminar."
+  ]
+ },
+ "o-quinto-guardiao": {
+  "aliases": [
+   "Le cinquième gardien",
+   "quinto guardiao kanigroula"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (1ª sala do calabouço Kanigroula nv.140)",
+  "nome": "O Quinto Guardião",
+  "nota": "fonte: https://papycha.fr/quete-le-cinquieme-gardien/",
+  "passos": [
+   "Pré-requisito: Fazer Carreira; começa automaticamente junto com a missão Kanigroula.",
+   "Entrar no Esconderijo da Kanigroula [-21,-50] e, na 1ª sala, passar pela grade.",
+   "Falar com o Guardião Craquelourd preso, vencer o carcereiro Kanig e falar com o Guardião de novo."
+  ]
+ },
+ "os-alegres-da-coroa": {
+  "aliases": [
+   "Les joyeux de la couronne",
+   "alegres da coroa",
+   "mansot real transporte"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Mansot Real nv.140)",
+  "nome": "Os Alegres da Coroa",
+  "nota": "fonte: https://papycha.fr/quete-les-joyeux-de-la-couronne/",
+  "passos": [
+   "Começa com Waldos [-64,-55], Lago Gelado; abre ao fazer a Escavação do Mansot Real pela 1ª vez.",
+   "Vencer o Mansot Real e pegar o Poiskaille Real que dropa automaticamente do chefe.",
+   "Entregar ao Waldos. Junto com Antirrealista libera o transporte frigostiano."
+  ]
+ },
+ "os-cacadores-frigost": {
+  "aliases": [
+   "Les chasseurs",
+   "os cacadores frigost",
+   "clyde parker gerard"
+  ],
+  "nivel": 115,
+  "nivelNota": "nível mínimo 115 na ficha Papycha (Touch); na prática pede o calabouço do Mansot Real nv.140",
+  "nome": "Os Caçadores",
+  "nota": "fonte: https://papycha.fr/quete-les-chasseurs/",
+  "passos": [
+   "Começa com Clyde Parker [-76,-42], Vila.",
+   "Perguntar por Gérard a Damar [-67,-54], Aurore Boréale [-61,-58] e Mel [-64,-55].",
+   "Descer à caverna do Mansot com Waldos [-64,-55], pegar a mensagem na entrada do calabouço e fazer a Escavação do Mansot Real para dropar as Joias de Família de Gérard do chefe.",
+   "Voltar ao Clyde Parker [-76,-42]."
+  ]
+ },
+ "os-sobreviventes-de-frigost": {
+  "aliases": [
+   "Les rescapés de Frigost",
+   "sobreviventes de frigost",
+   "rescapés"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (missão guarda-chuva; últimas submissões passam por zonas pós-Ben, pode exigir mais)",
+  "nome": "Os Sobreviventes de Frigost",
+  "nota": "fonte: https://papycha.fr/quete-les-rescapes-de-frigost/",
+  "passos": [
+   "Começa com a Prefeita Cantile [-77,-42].",
+   "Terminar 7 submissões: Garota Quebra-Galho, Passeando na Floresta, Os Caçadores, Ele Quer Ser Enterrado no Mar (já no bot), Aquecimento a Baixo Custo, Em Busca de Dan Lavy e A Quem Beneficia o Boufmouth.",
+   "Voltar à Cantile para validar."
+  ]
+ },
+ "passeando-na-floresta": {
+  "aliases": [
+   "Promenons-nous dans les bois",
+   "passeando na floresta frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Passeando na Floresta",
+  "nota": "fonte: https://papycha.fr/quete-promenons-nous-dans-les-bois/",
+  "passos": [
+   "Começa com o Chefe Rhonté [-76,-33], Porto de Gelo.",
+   "Ir à reserva de madeira [-59,-52] e escoltar os lenhadores um a um de volta ao Chefe Rhonté, falando com Richard, o Vermelho entre cada entrega.",
+   "Por último buscar Grimebène: luta contra 3 Smilomouths (leva ajuda se estiver fraco).",
+   "Voltar ao Chefe Rhonté para validar."
+  ]
+ },
+ "pe-alegre-frigost": {
+  "aliases": [
+   "Pied Joyeux",
+   "pe alegre frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha; diária de caça aleatória)",
+  "nome": "Pé Alegre",
+  "nota": "fonte: https://papycha.fr/quete-pied-joyeux/",
+  "passos": [
+   "Diária de caça aleatória do Clyde Parker [-76,-42].",
+   "Coletar 50 Pés de Mansot no Lago Gelado (100% base).",
+   "Apresentar os troféus ao Clyde Parker."
+  ]
+ },
+ "pesca-em-aguas-geladas": {
+  "aliases": [
+   "Pêche en eaux gelées",
+   "pesca aguas geladas frigost",
+   "damar"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (termina no calabouço do Mansot Real nv.140)",
+  "nome": "Pesca em Águas Geladas",
+  "nota": "fonte: https://papycha.fr/quete-peche-en-eaux-gelees/",
+  "passos": [
+   "Começa com Damar [-67,-54], Lago Gelado.",
+   "Entregar: 5 Madeiras de Álamo, 30 Lãs de Boufmouth, 15 Lãs de Boufmouth Lendário, 1 Lã de Royalmouth, 5 Couros de Sanglacier, 5 Dentes de Smilomouth e 50 Gorduras de Mansot (item de missão, dropa só de Mansots).",
+   "Levar a lista de fornecimento do Damar à Valy Domidat [-75,-38] e voltar ao Damar.",
+   "Recuperar o anel vencendo o Mansot Real no calabouço, entregar à Valy e terminar com o Damar."
+  ]
+ },
+ "piwates-dos-sete-mares-e-meio": {
+  "aliases": [
+   "Piwates des sept mers et demies",
+   "piwates frigost ben"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo (calabouço Ben nv.150; só alinhados)",
+  "nome": "Piwates dos Sete Mares e Meio",
+  "nota": "fonte Touch: https://nokazu.fr/encyclopedie/dofus_touch/quetes_hors_succes",
+  "passos": [
+   "Só para alinhados: Michèle Seyroth (Bonta) ou Jamy Rocaille (Brakmar) [-76,-46], Vila.",
+   "Vencer Ben, o Pirata, no Naufrágio do Grolandais Violento (refazer com a missão ativa).",
+   "Voltar ao agente da sua cidade para relatar."
+  ]
+ },
+ "pobre-kiki": {
+  "aliases": [
+   "Pauvre Kiki",
+   "pobre kiki frigost"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Pobre Kiki",
+  "nota": "fonte: https://papycha.fr/quete-pauvre-kiki/",
+  "passos": [
+   "Começa com o Vovô [-79,-42], Vila.",
+   "Descer à cave dele e matar o grupo de 4 Ratos Bougri Desbotados."
+  ]
+ },
+ "sem-vacina-para-os-viloes": {
+  "aliases": [
+   "Pas de vaccin pour les vilains",
+   "sem vacina viloes frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (semanal)",
+  "nome": "Sem Vacina para os Vilões",
+  "nota": "fonte: https://papycha.fr/quete-pas-de-vaccin-pour-les-vilains/",
+  "passos": [
+   "Semanal. Começa com Albert Paisse [-80,-45].",
+   "Vencer um Boufmouth nos Campos de Gelo para dropar a amostra de sangue (60% base).",
+   "Entregar a amostra ao Albert."
+  ]
+ },
+ "semeando-se-mente": {
+  "aliases": [
+   "En semant, se ment",
+   "semeando se mente frigost"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha)",
+  "nome": "Semeando, Se Mente",
+  "nota": "fonte: https://papycha.fr/quete-en-semant-se-ment/",
+  "passos": [
+   "Série dos camponeses. Começa com Cassiopée Hisane [-82,-48], Campos de Gelo; não ter outra missão da série em curso.",
+   "Coletar 20 Sementes de Ervilha (100% nos monstros dos Campos de Gelo), 10 Sementes de Frostiz (Camponês nv.100 ou HdV) e 3 Sementes de Engrain colhidas na zona (repop 5 min; posições confere no jogo).",
+   "Voltar à Cassiopée."
+  ]
+ },
+ "semeando-suas-sementes": {
+  "aliases": [
+   "Semer ses graines",
+   "semeando sementes frigost"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Semeando Suas Sementes",
+  "nota": "fonte: https://papycha.fr/quete-semer-ses-graines/",
+  "passos": [
+   "Começa com Panoramist [-63,-51], Floresta dos Pinheiros Perdidos.",
+   "Plantar sementes em 11 lugares indicados no livro de missões, interagindo com o cenário; agressões de monstros no caminho atualizam a missão mesmo perdendo.",
+   "Voltar ao Panoramist [-63,-51]."
+  ]
+ },
+ "soltar-os-gases": {
+  "aliases": [
+   "Lâcher les gaz",
+   "soltar os gases frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Soltar os Gases",
+  "nota": "fonte: https://papycha.fr/quete-lacher-les-gaz/",
+  "passos": [
+   "Começa com Dolores Kimo [-55,-57] (depois de O Que Fizeram com os Canos?).",
+   "Aurore Boréale e Francky [-61,-58]; Agente Asfog e Francky [-58,-69].",
+   "Entrar na gruta até os engenheiros frigostianos, falar com um engenheiro e depois com uma criatura de gás: luta contra 2 Fumrirolles.",
+   "Falar com o engenheiro e com o Agente no mapa; Clyde Parker na milícia [-76,-42], prisioneiros, Lucette Brifian [-77,-42], de novo Clyde e terminar com Aurore Boréale [-61,-58]."
+  ]
+ },
+ "star-ski-e-dutch": {
+  "aliases": [
+   "Star Ski et Dutch",
+   "star ski",
+   "esquis frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo (vendas pedem 200 no atributo indicado)",
+  "nome": "Star Ski e Dutch",
+  "nota": "fonte: https://papycha.fr/quete-star-ski-et-dutch/",
+  "passos": [
+   "Começa com Justin Dwa [-82,-46], Vila. Libera comprar os 4 esquis descartáveis de teleporte (Royalmouth, Mansot Real, entrada da Vila e Transportador Frigostiano).",
+   "Entregar 2 tábuas de cada: carvalho, olmo, álamo e bambu (falar 4 vezes seguidas).",
+   "Francky [-75,-38] fabrica as ferramentas com 5 Obsidianas, 2 Ferros, 10 Pelos Longos de Kaniglou (drop de missão nos Kaniglous) e 5 Seivas de Mycos (Floresta Petrificada ou Ecumouths, 15% base); entregar ao Justin.",
+   "Falar com o sapateiro Dutch [-74,-42] e voltar ao Justin.",
+   "Vender os esquis: Ken Tucky [-80,-46] (200 Agilidade), Lisa Kaya [-81,-41] (200 Sorte ou Força), Cantile [-77,-42] (200 Sabedoria) e Jarvi Jukkas [-60,-59] (200 Inteligência ou Sabedoria).",
+   "Voltar ao Justin; sair e reentrar na oficina para o NPC vendedor de esquis aparecer."
+  ]
+ },
+ "um-cubo-grande-um-cubinho": {
+  "aliases": [
+   "Un gros cube, un p'ti cube",
+   "cubo frigost",
+   "apewicubo"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo (mínimo 100 na ficha Papycha; repetível, item dropa 0,1% base)",
+  "nome": "Um Cubo Grande, um Cubinho",
+  "nota": "fonte: https://papycha.fr/quete-un-gros-cube-un-pti-cube/",
+  "passos": [
+   "Repetível. Dropa a Pena Vibrante nos monstros do Lago Gelado (0,1% base) e usa o item para começar.",
+   "Trocar a pena por um Apéwicubo com Kyrie Lawache [-64,-55].",
+   "Usar o Apéwicubo dá um recurso; os raros são fragmentos elementais. Também há Apéwicubos nas salas do Mansot Real e do Tengu Givrefoux."
+  ]
+ },
+ "voltar-de-maos-vazias": {
+  "aliases": [
+   "Rentrer brocouille",
+   "voltar maos vazias frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo (NPC só aparece em faixas de dia/hora; tabela não extraída — confere no jogo)",
+  "nome": "Voltar de Mãos Vazias",
+  "nota": "fonte: https://papycha.fr/quete-rentrer-brocouille/",
+  "passos": [
+   "Falar com o Caçador Ferido [-56,-66], Floresta dos Pinheiros Perdidos, na faixa de dia/hora em que ele aparece.",
+   "Escoltar o seguidor até Albert Paisse [-80,-45] para terminar."
+  ]
+ },
+ "a-marca-da-morte": {
+  "aliases": [
+   "L'empreinte de la mort",
+   "marca da morte",
+   "corbac blair"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Marca da Morte",
+  "nota": "fonte: https://papycha.fr/quete-lempreinte-de-la-mort/",
+  "passos": [
+   "Pré-requisito: Pássaro de Mau Agouro (começa automaticamente). Falar com Dil Agence [-23,-61].",
+   "Ir a Sufokia [20,25] falar com o Doutor Hou.",
+   "Ir à entrada do Calabouço do Mestre Corbac falar com o Virgil (coordenada da fonte pode ter erro de sinal — confere no jogo).",
+   "Voltar à Blair para terminar; abre Lágrimas Fatais."
+  ]
+ },
+ "a-mulher-perdida": {
+  "aliases": [
+   "La femme perdue",
+   "a mulher perdida",
+   "doutor morose"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Mulher Perdida",
+  "nota": "fonte: https://papycha.fr/quetes/quete-de-lile-dotomai/ e https://papycha.fr/restat-sur-otomai-chemin-optimise/",
+  "passos": [
+   "⚠️ Existência confirmada no índice Touch do Papycha (Ilha de Otomaï / Serviço de Socorro), mas os passos detalhados NÃO foram verificados em fonte exclusiva do Touch — confere no jogo.",
+   "Pré-requisito: acesso a Otomaï (O Novo Mundo / A Ilha dos Náufragos).",
+   "Procurar o Doutor Morose na folhagem da Árvore Hakam (guia Touch de restat passa por [-53,18] seguindo o caminho da Canópia — confere a coordenada exata no jogo).",
+   "Seguir o objetivo do diário até encontrar a esposa dele e depois voltar ao Doutor Morose."
+  ]
+ },
+ "a-via-do-guerreiro": {
+  "aliases": [
+   "La voie du guerrier",
+   "via do guerreiro",
+   "skeunk kaliptus mestre das chaves"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — começa no Skeunk (calabouço nível 120 no Papycha Touch) e os últimos calabouços podem passar do 150 em grupo fraco",
+  "nome": "A Via do Guerreiro",
+  "nota": "fonte: https://papycha.fr/quete-la-voie-du-guerrier/ e https://papycha.fr/repaire-de-skeunk/",
+  "passos": [
+   "Pré-requisito: Calabouços, e Mais Calabouços. Começa no Covil do Skeunk: seguir o Caminho do Skeunk até o Kakolak (fonte cita [-20,-10] — confere no jogo, o caminho é longo) e fazer o calabouço; no fim, falar com o Skeunk com os 4 broches rende o Dofus Kaliptus (+40 Prospecção, equipável nível 80).",
+   "Voltar ao Mestre das Chaves [-7,-38] entre cada calabouço pela chave seguinte.",
+   "Ordem da fonte Touch: Covil do Skeunk → Santuário Mineroc (Kal Kère [-19,-44]) → Covil do Kanigroula → Calabouço do Carvalho Mole (Josette Taplane [-9,-14]) → Minotot (Labirinto do Minotoror + sala do Minotot) → Calabouço do Bworker (Bworkie, Landes de Sidimote).",
+   "Ao terminar, ganha a Relíquia dos Robill; falar de novo abre O Perrengue do Guerreiro."
+  ]
+ },
+ "as-cacas-de-crocodaille-dandi": {
+  "aliases": [
+   "Les chasses de Crocodaille Dandi",
+   "cacas crocodaille",
+   "crocodaille dandi"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo — fonte Touch diz nível mínimo 10, mas as etapas finais são na Árvore Hakam/Turfeiras (monstros altos); começa cedo e termina na faixa 101-150",
+  "nome": "As Caças de Crocodaille Dandi",
+  "nota": "fonte: https://papycha.fr/quete-les-chasses-de-crocodaille-dandi/",
+  "passos": [
+   "Começa com Crocodaille Dandi em [-52,17], Vila dos Zoths (nível 10 da Árvore Hakam), a partir do Zaap da Canópia.",
+   "Derrotar 1 exemplar de cada grupo de monstros de Otomaï, etapa por etapa: a missão atualiza sozinha, sem voltar ao NPC.",
+   "As etapas passam por Praia de Coral, Planícies, Turfeiras (exige O Guardião da Ponte da Morte), Selva Obscura e Árvore Hakam — confere a lista exata de cada etapa no diário.",
+   "Dica do guia Touch de restat: fazer junto dos calabouços da ilha (Gruta Hesque, Gargalo do Rasboul, Floresta Sombria, Kimbo) aproveita os monstros das etapas."
+  ]
+ },
+ "cachiene-de-vida": {
+  "aliases": [
+   "Chachyène de vie",
+   "cachiene de vida",
+   "irdaas"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo — levar 5 Sardinhas Brilhantes",
+  "nome": "Cachiene de Vida",
+  "nota": "fonte: https://papycha.fr/quete-chachyene-de-vie/",
+  "passos": [
+   "Começa com Ir'daas [-22,-49], Território dos Kanigs; falar com o Emuskale.",
+   "Passar por [-17,-51] e [-18,-50] e dar 5 Sardinhas Brilhantes ao animal.",
+   "Ir a [-18,-47] falar com o Craquelope Assustado; depois entrar na mina [-21,-48] e falar com o operário Kanig.",
+   "Voltar ao Ir'daas levando o cachiene."
+  ]
+ },
+ "calaboucos-e-mais-calaboucos": {
+  "aliases": [
+   "Des donjons, encore des donjons",
+   "calaboucos e mais calaboucos",
+   "kal vissi"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Calabouços, e Mais Calabouços",
+  "nota": "fonte: https://papycha.fr/quete-un-juge-hysterique/ e https://papycha.fr/quetes/quetes-principales/",
+  "passos": [
+   "⚠️ Início verificado no Touch (Papycha); a lista completa de calabouços NÃO foi confirmada em página exclusiva do Touch — confere cada objetivo no diário.",
+   "Pré-requisito: Um Juiz Histérico. Ir ao Kal Vissi [-19,30], Terras Dessacradas, e aceitar a missão: recebe a Chave da Biblioteca do Mestre Corbac e esta missão começa.",
+   "Fazer os calabouços pedidos um a um, voltando ao Kal Vissi entre cada um pela chave seguinte (a ordem aparece no diário).",
+   "No fim, o Kal Vissi te manda ao Mestre das Chaves, o que abre A Via do Guerreiro."
+  ]
+ },
+ "carregar-a-mula": {
+  "aliases": [
+   "Charger la mule",
+   "carregar a mula",
+   "koka dekolak koalak"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo — diária da Montanha dos Koalaks",
+  "nome": "Carregar a Mula",
+  "nota": "fonte: https://papycha.fr/quete-charger-la-mule/",
+  "passos": [
+   "Diária. Começa com Koka Dekolak [-15,-1], Vila dos Criadores.",
+   "Dropar (5% base cada): 2 Pelos Irritantes de Koalak Florestal, 2 Pelos de Barba Urticantes do Warko Marrom e 1 Osso Mágico de Mamãe Koalak.",
+   "Entregar ao Koka Dekolak [-15,-1]."
+  ]
+ },
+ "contra-os-de-baixo": {
+  "aliases": [
+   "Contre ceux d'en bas",
+   "contra os de baixo",
+   "ra dro"
+  ],
+  "nivel": 125,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Contra os de Baixo",
+  "nota": "fonte: https://papycha.fr/quete-contre-ceux-den-bas/",
+  "passos": [
+   "Pré-requisito: Inimigos Próximos em andamento. Começa com Ra Dro [-22,-50], Território dos Kanigs.",
+   "Derrotar os monstros da lista que ele pede (lista exata no diário — a fonte Touch mostra só em imagem).",
+   "A missão termina sozinha ao eliminar todos."
+  ]
+ },
+ "contra-os-de-cima": {
+  "aliases": [
+   "Contre ceux d'en haut",
+   "contra os de cima",
+   "korna line"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Contra os de Cima",
+  "nota": "fonte: https://papycha.fr/quete-contre-ceux-den-haut/",
+  "passos": [
+   "Começa com Korna Line [-21,-47], Planícies dos Minerocs.",
+   "Derrotar os monstros da lista que ele pede (lista exata no diário — a fonte Touch mostra só em imagem).",
+   "A missão termina sozinha ao vencer todos."
+  ]
+ },
+ "corrida-polar": {
+  "aliases": [
+   "Course polaire",
+   "corrida polar",
+   "koka dekolak"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo — repetível da Montanha dos Koalaks",
+  "nome": "Corrida Polar",
+  "nota": "fonte: https://papycha.fr/quete-course-polaire/",
+  "passos": [
+   "Repetível. Começa com Koka Dekolak [-15,-1], Vila dos Criadores.",
+   "Levar: 5 Bicos de Dragoperu Ruiva Selvagem, 5 Bicos de Dragoperu, 10 Dentes de Dragoperu, 3 Asas Perfeitas de Dragoperu Ruiva Selvagem (drop 15% nas ruivas selvagens) e 3 Asas Perfeitas de Dragoperu (drop 15% nas amêndoa selvagens).",
+   "Entregar tudo ao Koka Dekolak [-15,-1]."
+  ]
+ },
+ "cuidado-peso-pesado": {
+  "aliases": [
+   "Attention, poids lourd !",
+   "cuidado peso pesado",
+   "ploup mineroc"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Cuidado, Peso Pesado!",
+  "nota": "fonte: https://papycha.fr/quete-attention-poids-lourd/",
+  "passos": [
+   "Começa com o Membro da A.V. [-16,-47], Planícies dos Minerocs.",
+   "Recuperar os Ploups em [-16,-46], [-16,-45], [-16,-44] e [-16,-43].",
+   "Voltar ao Membro da A.V.: começa um combate contra a baleia.",
+   "No combate, posicionar as invocações da baleia sobre os glifos que aparecem diante dela e matar as invocações já sobre os glifos."
+  ]
+ },
+ "flores-espinhosas": {
+  "aliases": [
+   "Des fleurs épineuses",
+   "flores espinhosas",
+   "maskara orquidea"
+  ],
+  "nivel": 105,
+  "nivelNota": "faixa estimada, confere no jogo — diária; pré-requisito Alquimista nível 40 (fonte Touch)",
+  "nome": "Flores Espinhosas",
+  "nota": "fonte: https://papycha.fr/quete-des-fleurs-epineuses/",
+  "passos": [
+   "Diária, exige Alquimista 40. Começa com Maskara [2,-17], Astrub; aceitar ajudar um colega.",
+   "Colher 20 Orquídeas Selvagens no território das Dragoperus Selvagens (Zaap Vila dos Criadores); colher Orquídea Freyesque também conta.",
+   "Entregar as 20 à Maskara."
+  ]
+ },
+ "inimigos-proximos": {
+  "aliases": [
+   "Ennemis rapprochés",
+   "inimigos proximos",
+   "kanig kratchi"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Inimigos Próximos",
+  "nota": "fonte: https://papycha.fr/quete-ennemis-rapproches/",
+  "passos": [
+   "Pré-requisito: Os Rostos de Pedra (começa automaticamente). Encontrar o Guardião Craquelame [-20,-47] e falar com o Kratchi: levar 1 Poção Búlbica para mostrar (craft ou HdV).",
+   "Reencontrar o Kratchi em [-22,-50] e ajudar os Kanigs fazendo as missões deles: Contra os de Baixo (Ra Dro [-22,-50]), Cachiene de Vida (Ir'daas [-22,-49]), Rainha de Todos os Desafios (Am'aran [-21,-52]) e Uma Águaportunidade (Jokhar [-17,-50]).",
+   "Com todas feitas, falar de novo com o Ra Dro [-22,-50]; abre O Guardião Crakillian."
+  ]
+ },
+ "lagrimas-fatais": {
+  "aliases": [
+   "Larmes fatales",
+   "lagrimas fatais",
+   "mestre corbac blair"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Lágrimas Fatais",
+  "nota": "fonte: https://papycha.fr/quete-larmes-fatales/",
+  "passos": [
+   "Pré-requisito: A Marca da Morte. A Blair pede vencer o Mestre Corbac no calabouço dele.",
+   "Terminado o calabouço, falar com o Mestre Corbac e fazer todas as perguntas disponíveis antes de sair.",
+   "Voltar à Blair; falar com o fantasma e com o Corbac que aparecem.",
+   "Escolher: destruir o Crânio de Cristal Místico ou guardar para devolver ao Mestre Corbac."
+  ]
+ },
+ "mercearia-fina": {
+  "aliases": [
+   "Épicerie fine",
+   "mercearia fina",
+   "koka dekolak kaliptus"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo — diária da Montanha dos Koalaks",
+  "nome": "Mercearia Fina",
+  "nota": "fonte: https://papycha.fr/quete-epicerie-fine/",
+  "passos": [
+   "Diária. Começa com Koka Dekolak [-15,-1], Vila dos Criadores.",
+   "Levar: 2 Folhas de Kaliptus, 2 Flores de Kaliptus e 2 Peles Perfeitas de Koalak Imaturo (drop de missão 5% nos Koalaks Imaturos).",
+   "Entregar ao Koka Dekolak [-15,-1]."
+  ]
+ },
+ "o-guardiao-crakillian": {
+  "aliases": [
+   "Le gardien Crakillian",
+   "guardiao crakillian",
+   "santuario mineroc"
+  ],
+  "nivel": 130,
+  "nivelNota": "faixa estimada, confere no jogo — calabouço Santuário Mineroc é nível 130 no Papycha Touch",
+  "nome": "O Guardião Crakillian",
+  "nota": "fonte: https://papycha.fr/quete-le-gardien-crakillian/",
+  "passos": [
+   "Pré-requisito: Inimigos Próximos. Começa com Ra Dro [-22,-50], Território dos Kanigs.",
+   "Fazer o calabouço Santuário Mineroc.",
+   "Terminado, falar com o Guardião Crakillian; ao sair do calabouço a missão fecha e abre Fazer Carreira."
+  ]
+ },
+ "o-perrengue-do-guerreiro": {
+  "aliases": [
+   "Le tracas du guerrier",
+   "perrengue do guerreiro",
+   "volta ao mundo 27 calaboucos final"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo — fechamento da Volta ao Mundo em 27 Calabouços",
+  "nome": "O Perrengue do Guerreiro",
+  "nota": "fonte: https://papycha.fr/quete-le-tracas-du-guerrier/",
+  "passos": [
+   "Pré-requisito: A Via do Guerreiro. Começa com Metag Robill [3,-17], Esgotos de Astrub.",
+   "Voltar ao Mestre das Chaves [-7,-38] e conversar uma última vez.",
+   "Recebe o Capacete Mastigado e fecha o sucesso Volta ao Mundo em 27 Calabouços."
+  ]
+ },
+ "os-rostos-de-pedra": {
+  "aliases": [
+   "Les visages de pierre",
+   "rostos de pedra",
+   "mineroc kanig"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os Rostos de Pedra",
+  "nota": "fonte: https://papycha.fr/quete-les-visages-de-pierre/",
+  "passos": [
+   "Começa com o Órfão Zangado [-18,-46], Planícies dos Minerocs: é preciso vencê-lo em combate.",
+   "Falar com o Guardião Craquelope [-19,-45], que pede apaziguar os espíritos dos ancestrais.",
+   "Passar pelos pontos [-21,-45], [-21,-43], [-17,-44], [-17,-46] e [-16,-47].",
+   "Voltar ao Guardião; abre Inimigos Próximos."
+  ]
+ },
+ "passaro-de-mau-agouro": {
+  "aliases": [
+   "Oiseau de mauvais augure",
+   "passaro mau agouro",
+   "corbac dil agence"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Pássaro de Mau Agouro",
+  "nota": "fonte: https://papycha.fr/quete-oiseau-de-mauvais-augure/",
+  "passos": [
+   "Começa com Dil Agence [-23,-61], Penates do Corbac; ele manda encontrar a Blair no subsolo [-23,-62].",
+   "Interagir com o registro, falar de novo com a Blair: ela entrega um Crânio de Cristal Místico e pede enfrentar 5 Crowneilles da zona.",
+   "Colocar o crânio no pedestal e seguir as aparições: laje [-21,-62], fantasma [-22,-60] e Corbac em [-21,-61] (combate).",
+   "Falar com ele de novo para terminar; abre A Marca da Morte."
+  ]
+ },
+ "rainha-de-todos-os-desafios": {
+  "aliases": [
+   "La reine de tous les défis",
+   "rainha desafios",
+   "arena kanig"
+  ],
+  "nivel": 125,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Rainha de Todos os Desafios",
+  "nota": "fonte: https://papycha.fr/quete-la-reine-de-tous-les-defis/",
+  "passos": [
+   "Começa com Am'aran [-21,-52], Território dos Kanigs, aceitando o desafio da arena Kanig.",
+   "Falar com o Kanigroula e depois com a Am'aran para lançar o 1º combate; repetir para o 2º, 3º e 4º combates.",
+   "Falar com o Kanigroula e enfrentar o Kaniblou.",
+   "Falar com o Kanigroula e fechar com a Am'aran."
+  ]
+ },
+ "tratado-de-perto": {
+  "aliases": [
+   "Traité de près",
+   "tratado de perto",
+   "paz kanig mineroc"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Tratado de Perto",
+  "nota": "fonte: https://papycha.fr/quete-traite-de-pres/",
+  "passos": [
+   "Pré-requisito: Kanigroula (começa automaticamente). Ir a [-22,-50] falar com o Kratchi.",
+   "Assistir ao tratado de paz em [-20,-48] — e à briga que vem depois (combate).",
+   "Terminado o combate, voltar ao Guardião Craquelourd [-19,-45] para fechar a missão e o sucesso Atirar a Primeira Pedra."
+  ]
+ },
+ "uma-aguaportunidade": {
+  "aliases": [
+   "Une eaupportunité",
+   "aguaportunidade",
+   "jokhar agua"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Uma Águaportunidade",
+  "nota": "fonte: https://papycha.fr/quete-une-eaupportunite/",
+  "passos": [
+   "Começa com Jokhar [-17,-50], Território dos Kanigs.",
+   "Recuperar Água Potável abrindo barris de água potável dropados dos monstros das Planícies dos Minerocs.",
+   "Coletar Água Tirada nos 3 pontos: [-17,-46], [-17,-43] e [-21,-45].",
+   "Entregar as águas ao Jokhar."
+  ]
+ },
+ "volta-a-mesa": {
+  "aliases": [
+   "Tour de table",
+   "volta a mesa",
+   "blop multicolor anne"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Volta à Mesa",
+  "nota": "fonte: https://papycha.fr/succes-le-siege-des-donjons/",
+  "passos": [
+   "Pré-requisito: Volta a Volta. Anne Ullaire [-45,19] entrega a Chave do Antro do Blop Multicolor.",
+   "Fazer o Antro do Blop Multicolor via Bibiblop [-25,-17], Rota da Costa.",
+   "Voltar à Anne Ullaire, relatar e pedir nova missão: abre Volta de Passe de Mágica."
+  ]
+ },
+ "volta-a-volta": {
+  "aliases": [
+   "Tour à tour",
+   "volta a volta",
+   "rasboul anne"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Volta a Volta",
+  "nota": "fonte: https://papycha.fr/succes-le-siege-des-donjons/",
+  "passos": [
+   "Pré-requisito: Volta Horizonte. Anne Ullaire [-45,19] entrega a Chave do Gargalo do Rasboul.",
+   "Fazer o Gargalo do Rasboul via Razbitume [-51,9], Planícies de Otomaï.",
+   "Voltar à Anne Ullaire, relatar e pedir nova missão: abre Volta à Mesa."
+  ]
+ },
+ "volta-de-passe-de-magica": {
+  "aliases": [
+   "Tour de passe-passe",
+   "volta passe magica",
+   "tynril anne"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Volta de Passe de Mágica",
+  "nota": "fonte: https://papycha.fr/succes-le-siege-des-donjons/",
+  "passos": [
+   "Pré-requisito: Volta à Mesa. Anne Ullaire [-45,19] entrega a Chave do Laboratório do Tynril.",
+   "Fazer o Laboratório do Tynril via Mulèze [-53,20], Selva Obscura de Otomaï.",
+   "Voltar à Anne Ullaire; ela te manda à Lorie Culère em Sufokia [16,27] e fecha o sucesso Cerco dos Calabouços."
+  ]
+ },
+ "volta-de-rim": {
+  "aliases": [
+   "Tour de rein",
+   "volta de rim",
+   "ratos castelo amakna lorie"
+  ],
+  "nivel": 150,
+  "nivelNota": "faixa estimada, confere no jogo — última da faixa; as seguintes da Tornada passam de 150",
+  "nome": "Volta de Rim",
+  "nota": "fonte: https://papycha.fr/succes-la-tornade-des-donjons/",
+  "passos": [
+   "Pré-requisito: sucesso Cerco dos Calabouços. Começa com Lorie Culère [16,27], Sufokia; ela entrega a Chave do Calabouço dos Ratos do Castelo de Amakna.",
+   "Fazer o Calabouço dos Ratos do Castelo de Amakna via Aperirel [5,-8], Subterrâneos do Castelo.",
+   "Voltar à Lorie Culère [16,27], relatar e pedir nova missão."
+  ]
+ },
+ "volta-horizonte": {
+  "aliases": [
+   "Tour d'horizon",
+   "volta horizonte",
+   "anne ullaire moon"
+  ],
+  "nivel": 105,
+  "nivelNota": "faixa estimada, confere no jogo — calabouço Moon é nível 100 no Papycha Touch",
+  "nome": "Volta Horizonte",
+  "nota": "fonte: https://papycha.fr/succes-le-siege-des-donjons/",
+  "passos": [
+   "Pré-requisito: sucesso Calabouços Três Ponto Cinco. Começa com Anne Ullaire [-45,19], Vila Costeira de Otomaï.",
+   "Ir à Selva Profunda de Moon [32,12] e fazer o calabouço de Moon (Árvore de Moon).",
+   "Voltar à Anne Ullaire [-45,19], relatar e pedir nova missão: abre Volta a Volta."
+  ]
+ },
+ "a-captura-bonta-50": {
+  "aliases": [
+   "La capture",
+   "bontarien 50",
+   "bonta 50",
+   "alinhamento bonta 50"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Captura",
+  "nota": "fonte: https://papycha.fr/quete-la-capture-bontarien-50/",
+  "passos": [
+   "Pré-requisito: Quando Cansa de Brakmar (Bonta 49). Começa com Amayiro [-33,-56].",
+   "Falar com Ruth Banke [-34,-55], Galde Avout [-34,-58], Sen Eiser [-31,-58] e Trev Pelsantery [-28,-52].",
+   "Na Torre das Ordens, seguir o caminho até Xephirès e lutar com ele.",
+   "Levar Xephirès ao Amayiro para terminar."
+  ]
+ },
+ "a-carnificina-das-planicies-brakmar-50": {
+  "aliases": [
+   "Le carnage des plaines",
+   "brâkmarien 50",
+   "brakmar 50",
+   "alinhamento brakmar 50"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Carnificina das Planícies",
+  "nota": "fonte: https://papycha.fr/quete-le-carnage-des-plaines-brakmarien-50/",
+  "passos": [
+   "Pré-requisito: Os 7 Bandidos (Brakmar 49). Começa com Oto Mustam [-26,36].",
+   "Ir às Planícies de Cania [-29,-12] ajudar Brakmar contra Bonta.",
+   "Voltar ao Oto e visitar Kaffra Kyper no 1º andar da Torre de Brakmar [-26,34].",
+   "Voltar ao Oto para terminar."
+  ]
+ },
+ "a-epopeia-paztek": {
+  "aliases": [
+   "L'épopée Paztek",
+   "epopeia paztek",
+   "orado",
+   "bayou"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Epopeia Paztek",
+  "nota": "fonte: https://papycha.fr/quete-lepopee-paztek/",
+  "passos": [
+   "Pré-requisitos: A Língua Paztek e Illumina Nui. Começa com o Mago Upichu [-70,-9].",
+   "Marc Azin em Astrub [3,-16] (falar 2x) e voltar a Talok [-76,-9].",
+   "Defender a vila: 2 grupos em [-76,-9] + 2 em [-76,-8] (falar com a crocodaille inicia a luta).",
+   "Templo [-71,-9]: descer, pôr 8 Patas de Arakne nas lajes e você na laje aranha; clicar na estátua."
+  ]
+ },
+ "a-equipe-mente-bonta-52": {
+  "aliases": [
+   "L'équipe ment",
+   "bontarien 52",
+   "bonta 52",
+   "alinhamento bonta 52"
+  ],
+  "nivel": 132,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Equipe Mente",
+  "nota": "fonte: https://papycha.fr/quete-lequipe-ment-bontarien-52/",
+  "passos": [
+   "Pré-requisito: O Porto Saúda (Bonta 51). Começa com Amayiro [-33,-56]. Levar 10 Madeiras de Bordo, 2 Madeiras de Freixo e 1 Piruta.",
+   "Falar com Kosuke Ichazum no Ateliê dos Ferreiros [-28,-55].",
+   "Entregar os materiais a Latem Sa no Ateliê dos Ferreiros de Astrub [5,-17].",
+   "Falar com Danathor [-35,-61] e levar o Machado Léenne ao Amayiro."
+  ]
+ },
+ "a-fonte-da-juventude": {
+  "aliases": [
+   "La Fontaine de Jouvence",
+   "fonte da juventude",
+   "orado",
+   "bayou"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Fonte da Juventude",
+  "nota": "fonte: https://papycha.fr/quete-la-fontaine-de-jouvence/",
+  "passos": [
+   "Começa em [-72,-9] interagindo com o livro no banco.",
+   "Falar com o Mago Upichu [-70,-9] para saber mais.",
+   "Em [-71,-8], depositar um Piraniak na laje e interagir com a estátua; diante da fonte, lutar contra Crokadum.",
+   "Pegar a amostra da fonte e voltar ao Mago Upichu (recompensa: poções encolhedoras)."
+  ]
+ },
+ "a-grafioze-bonta-59": {
+  "aliases": [
+   "La Grafioze",
+   "bontarien 59",
+   "bonta 59",
+   "alinhamento bonta 59"
+  ],
+  "nivel": 139,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Grafioze",
+  "nota": "fonte: https://papycha.fr/quete-la-grafioze-bontarien-59/",
+  "passos": [
+   "Pré-requisito: Trâknar (Bonta 58). Começa com Amayiro [-33,-56]. Levar 2 Asas de Scarafeuille Vermelho, 2 Asas de Scarafeuille Branco, 1 Pó de Perlinpainpain, 1 Âmbar e 1 Pata de Arakne Maior.",
+   "Danathor [-35,-61] e Touh Flowa em Astrub [2,-16].",
+   "Gruta na Orla da Floresta dos Abraknydes [-12,-6] com um Sadida macho e uma Sadida fêmea nas lajes deles e você na do meio; lutar contra os Scarafeuilles e pôr as asas nas lajes (vermelhas em cima, brancas embaixo), você no centro.",
+   "Lutar contra os Abraknydes; Pó na laje esquerda, Âmbar na do meio, Pata na direita, um Sadida e você nas posições indicadas; lutar na sala seguinte, clicar no Grimório na última sala e terminar com Danathor."
+  ]
+ },
+ "a-lingua-paztek": {
+  "aliases": [
+   "Le langage Paztek",
+   "lingua paztek",
+   "orado",
+   "bayou"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Língua Paztek",
+  "nota": "fonte: https://papycha.fr/quete-le-langage-paztek/",
+  "passos": [
+   "Começa com Talok na Baía de Cania [-33,-11]; na ilha, Talok [-76,-9] e Mago Upichu [-70,-9].",
+   "Itens por faixa de nível — 100-139: 5 Flores de Dodus + 5 Bicos de Dokachu; 140-179: 5 Flores de Dodus + 5 Línguas de Morsquale; 180-200: 5 Bavas de Nessil + 5 Brácteas de Droserâle.",
+   "Pegar «Paztek para Leigos» e «Dicionário Paztek» com Harry Stote na Biblioteca de Amakna [4,1].",
+   "Beber a poção e voltar a Talok [-76,-9]. Junto com Illumina Nui, libera a Ilha da Ascensão."
+  ]
+ },
+ "a-maneira-dos-brakmarianos-brakmar-59": {
+  "aliases": [
+   "À la manière des Brâkmariens",
+   "brâkmarien 59",
+   "brakmar 59",
+   "alinhamento brakmar 59"
+  ],
+  "nivel": 139,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "À Maneira dos Brakmarianos",
+  "nota": "fonte: https://papycha.fr/quete-a-la-maniere-des-brakmariens-brakmarien-59/",
+  "passos": [
+   "Pré-requisito: Paranoia Aguda (Brakmar 58). Começa com Oto Mustam [-26,36].",
+   "No Maciço de Cania [-14,-20], atacar o comboio falando com um dos personagens do mapa.",
+   "Levar o butim a Piétinoir le bourrin no 1º andar da Milícia de Brakmar.",
+   "Voltar ao Oto para terminar."
+  ]
+ },
+ "a-missao-das-plumas": {
+  "aliases": [
+   "La Quête Aux Plumes",
+   "missao das plumas",
+   "orado",
+   "bayou"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Missão das Plumas",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/ — existência confirmada no índice Papycha de Orado; passos não verificados",
+  "passos": [
+   "Missão do Bayou de Orado (sucesso Volta ao Bayou), depois de A Língua Paztek — confere o NPC inicial no jogo.",
+   "⚠️ Passos NÃO verificados em fonte Touch (só a existência na lista do Papycha) — segue o marcador da missão no jogo."
+  ]
+ },
+ "a-tatica-dos-homens-de-armas-bonta-55": {
+  "aliases": [
+   "La tactique des gens d'armes",
+   "bontarien 55",
+   "bonta 55",
+   "alinhamento bonta 55"
+  ],
+  "nivel": 135,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "A Tática dos Homens de Armas",
+  "nota": "fonte: https://papycha.fr/quete-la-tactique-des-gens-darmes-bontarien-55/",
+  "passos": [
+   "Pré-requisito: Para Viver Feliz (Bonta 54). Começa com Amayiro [-33,-56].",
+   "Lutar com Lenglad [-35,-54] (com Petit Jan, Lady Meriane e Baweurk) e voltar ao Amayiro.",
+   "Na Torre das Ordens [-34,-57], falar com Jerhyn Gholein; depois Narber Rihen Levihawa na Biblioteca de Pandala [22,-29].",
+   "Calabouço dos Esqueletos [10,15]: laje da entrada e laje da 2ª sala abrem passagens; falar com Dréna Nassema e lutar contra 3 Ribs; voltar a Jerhyn e terminar com Amayiro. Se travar no Jerhyn, termine antes a missão de Ordem em curso."
+  ]
+ },
+ "alimentar-meu-caro-bonta-46": {
+  "aliases": [
+   "Alimentaire mon cher",
+   "bontarien 46",
+   "bonta 46",
+   "alinhamento bonta 46"
+  ],
+  "nivel": 116,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Alimentar, Meu Caro",
+  "nota": "fonte: https://papycha.fr/quete-alimentaire-mon-cher-bontarien-46/",
+  "passos": [
+   "Pré-requisito: Na Boca do Gato (Bonta 45). Começa com Amayiro [-33,-56]. Levar 9 Presuntos Cozidos (3 para cada miliciano).",
+   "Entregar 3 a Finche Aticus [-31,-55], 3 a Trev Pelsantery no Mercado dos Fazendeiros [-28,-52] e 3 a Shere Hacanon [-29,-48].",
+   "Na Milícia, andar de cima: levar 1 Cinto de Segurança a Ture Inge.",
+   "Na Torre das Ordens [-34,-57], um amigo fica diante do guarda enquanto você clica no armário atrás dele para pegar o relatório; entregar a Tuge Inge, falar com Larry Poller fora da Torre e levar o relatório ao Amayiro."
+  ]
+ },
+ "ambicao-ambigua-bonta-57": {
+  "aliases": [
+   "Ambition ambigüe",
+   "bontarien 57",
+   "bonta 57",
+   "alinhamento bonta 57"
+  ],
+  "nivel": 137,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Ambição Ambígua",
+  "nota": "fonte: https://papycha.fr/quete-ambition-ambigue-bontarien-57/",
+  "passos": [
+   "Pré-requisito: O Conjunto do Miliciano (Bonta 56). Começa com Amayiro [-33,-56]. Levar 1 Semente de Papoula, 5 Madeiras de Tronknyde, 10 Aluminitas, 10 Tábuas de Kaliptus, 1 Agulhas e Linha (Sosh [2,2]) e 2 Lãs de Bouftou Negro.",
+   "Danathor [-35,-61], Larry Poller diante da Torre das Ordens [-34,-57], Epuop Tik no Templo Sadida [-1,9] e Jibworknouille no Acampamento Bwork [-6,7].",
+   "Marcelle Rouste na Biblioteca [-33,-58]; comprar o Esquema do Prendedor de Roupa com Liroye Merline [-26,-60] e craftar o Balde de Prendedores (Artesão 3 casas: 10 Tábuas de Kaliptus + 10 Aluminitas + esquema); dar um prendedor a Jibworknouille.",
+   "Maskara em Astrub [2,-17]: entregar Semente de Papoula, Madeiras de Tronknyde, Lãs e Agulhas e Linha; encantamento em [-17,-3] com 3 Sadidas nível 48+ nas lajes e você na laje; terminar com Danathor."
+  ]
+ },
+ "aprendizado-aprendiz-iluminado": {
+  "aliases": [
+   "Apprentissage : Apprenti Éclairé",
+   "aprendiz iluminado",
+   "ordem espirito salvador 2",
+   "bonta ordem 2"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Aprendizado: Aprendiz Iluminado",
+  "nota": "fonte: https://papycha.fr/quete-apprentissage-apprenti-eclaire/",
+  "passos": [
+   "Pré-requisito: alinhamento bontariano 40+ e Ordem do Espírito Salvador (patamar 1 feito). Começa com Elviana Tirips no 2º andar da Torre das Ordens [-34,-57]. Levar 1 Poção de Curandeiro e 15 Pós de Perlinpainpain.",
+   "Pedir a bênção de Erazal a Marcelle Rouste na Biblioteca [-33,-58] e mostrar o livro a Elviana.",
+   "Entregar a Poção, os Pós e 1 Amuleto de Lear (drop 100% de Abraknes e Abraknes Sombrios).",
+   "Na prisão de Bonta [-33,-56], falar com um Cadáver de Renegado para o ritual e voltar a Elviana."
+  ]
+ },
+ "aprendizado-aprendiz-sombrio": {
+  "aliases": [
+   "Apprentissage : Apprenti Sombre",
+   "aprendiz sombrio",
+   "ordem espirito maligno 2",
+   "brakmar ordem 2"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Aprendizado: Aprendiz Sombrio",
+  "nota": "fonte: https://papycha.fr/quete-apprentissage-apprenti-sombre/",
+  "passos": [
+   "Pré-requisito: alinhamento brakmariano 40+ e Ordem do Espírito Maligno (patamar 1 feito). Começa com Divad Dleifrepok no 2º andar da Torre de Brakmar [-26,34]. Levar 1 Poção de Curandeiro e 5 Pós de Perlinpainpain.",
+   "Na Biblioteca de Brakmar [-28,37], clicar no livro.",
+   "Entregar a Divad a Poção, os Pós e 1 Amuleto de Lear (drop 100% de Abraknes e Abraknes Sombrios).",
+   "Com a poção de ressurreição, falar com a Alma de Terra Tibya no último andar da Milícia de Brakmar [-26,36] e voltar a Divad."
+  ]
+ },
+ "aprendizado-escudeiro": {
+  "aliases": [
+   "Apprentissage : Écuyer",
+   "escudeiro",
+   "ordem coracao valente 2",
+   "bonta ordem 2"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Aprendizado: Escudeiro",
+  "nota": "fonte: https://papycha.fr/apprentissage-ecuyer/",
+  "passos": [
+   "Pré-requisito: alinhamento bontariano 40+ e Ordem do Coração Valente (patamar 1 feito). Começa com Jerhyn Gholein no 1º andar direito da Torre das Ordens [-34,-57]. Levar 40 Sementes de Pandouille, 20 Sementes de Papoula, 20 Pós de Perlinpainpain, 10 Brotos de Fourbasse e 2 Líquidos Vampirescos.",
+   "Entregar os recursos a Merlan l'Enchaîneur no Ateliê dos Alquimistas de Bonta [-29,-53] pelo Pergaminho de Transgênese.",
+   "Mac Ronald nos Campos de Cania [-30,-44]: 3 Fazendeiros nível 20+ nas casas brancas e 3 Alquimistas nível 40+ nas casas pretas (se tiver a profissão, pode ocupar uma laje); falar com Mac Ronald para a transgênese.",
+   "Raymond Santho em Astrub [4,-20] e voltar a Jerhyn Gholein para terminar."
+  ]
+ },
+ "aprendizado-esfaqueador": {
+  "aliases": [
+   "Apprentissage : Surineur",
+   "surineur",
+   "esfaqueador",
+   "ordem coracao sangrento 2",
+   "brakmar ordem 2"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Aprendizado: Esfaqueador",
+  "nota": "fonte: https://papycha.fr/quete-apprentissage-surineur/",
+  "passos": [
+   "Pré-requisito: alinhamento brakmariano 40+ e Ordem do Coração Sangrento (patamar 1 feito). Começa com Kaffra Kyper no 1º andar da Torre de Brakmar [-26,34]. Levar 5 Venenos Cortantes, 1 Alma de Girassol Faminto, 20 Sementes Grudentas e 5.000 kamas.",
+   "Raymond Santho em Astrub [4,-20]: dar 2.000 kamas pela colaboração dele com Brakmar.",
+   "Campos de Astrub [7,-25]: clicar no poço para depositar os 5 Venenos Cortantes; no celeiro do mesmo mapa, dar a Alma de Girassol Faminto a Emia Elliesol e oferecer 3.000 kamas.",
+   "Voltar a Raymond Santho, depois a Kaffra e entregar as 20 Sementes Grudentas para terminar."
+  ]
+ },
+ "aprendizado-espiao-silencioso": {
+  "aliases": [
+   "Apprentissage : Espion silencieux",
+   "espiao silencioso",
+   "ordem olho atento 2",
+   "bonta ordem 2"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Aprendizado: Espião Silencioso",
+  "nota": "fonte: https://papycha.fr/quete-apprentissage-espion-silencieux/",
+  "passos": [
+   "Pré-requisito: alinhamento bontariano 40+ e Ordem do Olho Atento (patamar 1 feito). Começa com Ebru Of El no subsolo da Torre das Ordens [-34,-57]. Levar 4 Comedouros de Cerejeira e 40 Berinjelas.",
+   "No subsolo da Torre de Brakmar [-26,34], falar com a Espiã Brakmariana.",
+   "Fidji Merline no Ateliê dos Artesãos de Brakmar [-30,35]: entregar os comedouros e as berinjelas.",
+   "Nos currais de Brakmar [-32,37], clicar no portão para depositar os comedouros; voltar a Ebru, falar com Merlan l'Enchaîneur [-29,-53], correr até Mac Ronald [-30,-44] para impedir o envenenamento e terminar com Ebru."
+  ]
+ },
+ "aprendizado-espiao-sombrio": {
+  "aliases": [
+   "Apprentissage : Espion Sombre",
+   "espiao sombrio",
+   "ordem olho putrido 2",
+   "brakmar ordem 2"
+  ],
+  "nivel": 110,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Aprendizado: Espião Sombrio",
+  "nota": "fonte: https://papycha.fr/quete-apprentissage-espion-sombre/",
+  "passos": [
+   "Pré-requisito: alinhamento brakmariano 40+ e Ordem do Olho Pútrido (patamar 1 feito). Começa com Ledrob Terceséc no subsolo da Torre de Brakmar [-26,34]. Levar 2 Venenos Cortantes e 1 Tintura Mágica Esverdeada.",
+   "Finche Aticus no centro de Bonta [-31,-55] e espionar Mac Ronald no Ateliê dos Alquimistas de Bonta [-29,-53].",
+   "Voltar a Ledrob e entregar os Venenos e a Tintura para as sementes de escorbuto modificadas.",
+   "A partir das 22h, depositar as sementes falando com Merlan l'Enchaîneur no Ateliê dos Alquimistas de Bonta [-29,-53]; terminar com Ledrob."
+  ]
+ },
+ "arakne-da-noite-esperanca": {
+  "aliases": [
+   "Arakne du soir, espoir… ?",
+   "arakne da noite",
+   "orado",
+   "bayou"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Arakne da Noite, Esperança...?",
+  "nota": "fonte: https://papycha.fr/quete-arakne-du-soir-espoir/",
+  "passos": [
+   "Missão do sucesso Volta ao Bayou. Começa com a Arakne Suspeita no Bayou de Orado [-71,-9]. Levar 2 Águas, 3 Flores de Dodus e 3 Lamas de Boo.",
+   "Marc Azin em Astrub [3,-16] e Mago Upichu [-70,-9]: craftar a poção de comunicação rápida no ateliê da cabana (2 Águas + 3 Flores de Dodus + 3 Lamas de Boo) e falar de novo com Upichu.",
+   "Falar com a Arakne Suspeita; na visão, falar de novo para lutar com ela e falar outra vez para sair da visão; voltar ao Upichu.",
+   "Templo Arakne [-13,-13] na Floresta dos Abraknydes: falar com o Fiel de Araknas e terminar com o Mago Upichu."
+  ]
+ },
+ "arrombamento-brakmar-46": {
+  "aliases": [
+   "Cambriolage",
+   "brâkmarien 46",
+   "brakmar 46",
+   "alinhamento brakmar 46"
+  ],
+  "nivel": 116,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Arrombamento",
+  "nota": "fonte: https://papycha.fr/quete-cambriolage-brakmarien-46/",
+  "passos": [
+   "Pré-requisito: O Cristal de Kain Dharyn (Brakmar 45). Começa com Oto Mustam [-26,36].",
+   "Milone no Ateliê dos Joalheiros [-28,39]: lutar contra 3 Ladrões de Brakmar e falar de novo com ele.",
+   "Casa em [-31,35]: no último andar, falar com o Chefe dos Ladrões (responder «desossar» inicia luta).",
+   "Voltar ao Oto para terminar."
+  ]
+ },
+ "ataque-com-atraso-bonta-60": {
+  "aliases": [
+   "Attaque à retardement",
+   "bontarien 60",
+   "bonta 60",
+   "alinhamento bonta 60"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Ataque com Atraso",
+  "nota": "fonte: https://papycha.fr/quete-attaque-a-retardement-bontarien-60/",
+  "passos": [
+   "Pré-requisito: A Grafioze (Bonta 59). Começa com Amayiro [-33,-56].",
+   "Na Torre de Brakmar [-26,34], ir até a estante; no subsolo da Milícia de Brakmar [-26,36], falar com o capitão Kapi Taigne.",
+   "Rekojel [-30,35] por 500 kamas e Malicia Misère na Taverna da Misère [-22,39].",
+   "Na Torre, jogar a pata no rosto de Ledrob Terceséc e clicar na estante; voltar ao Amayiro. Abre o patamar 3 das Ordens."
+  ]
+ },
+ "bode-da-miseria-bonta-47": {
+  "aliases": [
+   "Bouc à misère",
+   "bontarien 47",
+   "bonta 47",
+   "alinhamento bonta 47"
+  ],
+  "nivel": 117,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Bode da Miséria",
+  "nota": "fonte: https://papycha.fr/quete-bouc-a-misere-bontarien-47/",
+  "passos": [
+   "Pré-requisito: Alimentar, Meu Caro (Bonta 46). Começa com Amayiro [-33,-56]. Levar 1 Safira.",
+   "Falar com Rigal Main Crochue no Templo Sram [-4,0], depois Bishom Pot [-29,31] e Rekojel [-30,35] (entregar a Safira).",
+   "Casa do veneno [-21,39]: precisa de um Sram para abrir a grade (posições/cadeia); clicar no barril.",
+   "No Ateliê dos Alquimistas [-23,40], pegar o registro no livro vermelho; voltar a Rigal e depois ao Amayiro."
+  ]
+ },
+ "do-direito-do-avesso-bonta-44": {
+  "aliases": [
+   "À l'endroit, à l'envers",
+   "bontarien 44",
+   "bonta 44",
+   "alinhamento bonta 44"
+  ],
+  "nivel": 114,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Do Direito, do Avesso",
+  "nota": "fonte: https://papycha.fr/quete-a-lendroit-a-lenvers-bontarien-44/",
+  "passos": [
+   "Pré-requisito: Planície de Gatos (Bonta 43). Começa com Amayiro [-33,-56].",
+   "Escoltar o comboio a partir de Gueurle [-29,-46] seguindo a rota indicada; emboscada em [-6,-31] (4 Bandidos + 1 Tenente).",
+   "Pegar a joia com Marge Gondersun [-34,-61] e escoltar o segundo comboio até [-5,-22].",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "encontro-do-primeiro-tipo-brakmar-43": {
+  "aliases": [
+   "Rencontre du premier type",
+   "brâkmarien 43",
+   "brakmar 43",
+   "alinhamento brakmar 43"
+  ],
+  "nivel": 113,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Encontro do Primeiro Tipo",
+  "nota": "fonte: https://papycha.fr/quete-rencontre-du-premier-type-brakmarien-43/",
+  "passos": [
+   "Pré-requisito: Operação Comando (Brakmar 42). Começa com Oto Mustam [-26,36]. Só faz entre 16h e meia-noite.",
+   "Falar com Xephirès na Taverna da Vila de Pandala [19,-29] e voltar ao Oto.",
+   "Marge Gondersun no Ateliê dos Joalheiros de Bonta [-34,-61].",
+   "Milone Corichel no Ateliê dos Joalheiros de Brakmar [-27,39] e voltar ao Oto."
+  ]
+ },
+ "entrega-rapida-brakmar-47": {
+  "aliases": [
+   "Livraison rapide",
+   "brâkmarien 47",
+   "brakmar 47",
+   "alinhamento brakmar 47"
+  ],
+  "nivel": 117,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Entrega Rápida",
+  "nota": "fonte: https://papycha.fr/quete-livraison-rapide-brakmarien-47/",
+  "passos": [
+   "Pré-requisito: Arrombamento (Brakmar 46). Começa com Oto Mustam [-26,36]. Levar 3 Penas de Serpiplume, 15 Pétalas de Trukikol e 15 Focinhos Porcinos.",
+   "Hintikou na Taverna da Vila de Pandala [19,-29]: pegar a receita e craftar 3 Tra Khben no triturador.",
+   "Casa em [21,-28]: espalhar a mistura na planta, no balde de água do subsolo e na cama do andar de cima.",
+   "Pandalida na Taverna de Pandala [19,-29]: lutar contra Jissey Pandamme; falar com Pandalida diante da casa [21,-28] e voltar ao Oto."
+  ]
+ },
+ "flagrante-delirio-bonta-48": {
+  "aliases": [
+   "Flagrant délire",
+   "bontarien 48",
+   "bonta 48",
+   "alinhamento bonta 48"
+  ],
+  "nivel": 118,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Flagrante Delírio",
+  "nota": "fonte: https://papycha.fr/quete-flagrant-delire-bontarien-48/",
+  "passos": [
+   "Pré-requisito: Bode da Miséria (Bonta 47). Começa com Amayiro [-33,-56]. Precisa de um amigo Artesão (Bricoleur) de bom nível.",
+   "Casa em [-26,-50]: o amigo clica na porta com você atrás dele; vasculhar a cômoda no andar de cima.",
+   "Surpreender Xarthan no último andar da Torre das Ordens [-34,-57], mapa da direita.",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "illumina-nui": {
+  "aliases": [
+   "Illumina Nui",
+   "orado",
+   "bayou",
+   "ilha da ascensao"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Illumina Nui",
+  "nota": "fonte: https://papycha.fr/quete-illumina-nui/",
+  "passos": [
+   "Pré-requisito: A Língua Paztek. Começa com Talok [-76,-9] (falar 2x).",
+   "Otte Koutur [-76,-8] pede 10 Escamas + 5 Peles de Crocodaille + 4 hastes de planta (plantas em [-75,-8], [-72,-7], [-71,-8] e [-70,-9]).",
+   "Transformado, falar com Talok [-74,-8] e usar a corda para infiltrar no templo; luta solo contra a Crocodaille em [-73,-12].",
+   "Descer, pegar o barco, falar com Kitlatonak, zaap à esquerda e voltar a Talok [-76,-9]. Junto com A Língua Paztek, libera a Ilha da Ascensão."
+  ]
+ },
+ "joia-que-festa-brakmar-44": {
+  "aliases": [
+   "Joyau… ze fête",
+   "brâkmarien 44",
+   "brakmar 44",
+   "alinhamento brakmar 44"
+  ],
+  "nivel": 114,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Joia... Que Festa",
+  "nota": "fonte: https://papycha.fr/quete-joyau-ze-fete-brakmarien-44/",
+  "passos": [
+   "Pré-requisito: Encontro do Primeiro Tipo (Brakmar 43). Começa com Oto Mustam [-26,36].",
+   "Levar ao Oto: 5 Lingotes de Ouro, 1 Nácar e 1 Baba de Bouftou Real (drop do Bouftou Real no calabouço dele).",
+   "Entregar os ingredientes para terminar."
+  ]
+ },
+ "kamas-resolvem-tudo-brakmar-55": {
+  "aliases": [
+   "Les kamas résolvent tout",
+   "brâkmarien 55",
+   "brakmar 55",
+   "alinhamento brakmar 55"
+  ],
+  "nivel": 135,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Kamas Resolvem Tudo",
+  "nota": "fonte: https://papycha.fr/quete-les-kamas-resolvent-tout-brakmarien-55/",
+  "passos": [
+   "Pré-requisito: Um Mestre em Peões (Brakmar 54). Começa com o Tático de Bonta na Biblioteca [-33,-58].",
+   "Ao sair da Biblioteca ele vira seguidor: levá-lo ao Oto Mustam.",
+   "Voltar à Biblioteca de Bonta e clicar no livro vermelho no chão.",
+   "Falar com Riyou Tchevlakouk [-36,-55] e voltar ao Oto."
+  ]
+ },
+ "meu-nome-e-veneno-brakmar-53": {
+  "aliases": [
+   "Mon nom est poison",
+   "brâkmarien 53",
+   "brakmar 53",
+   "alinhamento brakmar 53"
+  ],
+  "nivel": 133,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Meu Nome é Veneno",
+  "nota": "fonte: https://papycha.fr/quete-mon-nom-est-poison-brakmarien-53/",
+  "passos": [
+   "Pré-requisito: O Ferreiro de Duas Mãos Esquerdas (Brakmar 52). Começa com Oto Mustam [-26,36]. Levar 10 Fios de Linho.",
+   "Obter 1 Veneno Bwork (drop dos Bworks Magos).",
+   "Falar com o Chefe dos Espiões em Bonta [-36,-51].",
+   "Casa em [-35,-57]: no 1º andar, amarrar Highlambert com os fios; voltar ao Chefe dos Espiões para terminar."
+  ]
+ },
+ "na-boca-do-gato-bonta-45": {
+  "aliases": [
+   "Dans la gueule du chat",
+   "bontarien 45",
+   "bonta 45",
+   "alinhamento bonta 45"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Na Boca do Gato",
+  "nota": "fonte: https://papycha.fr/quete-dans-la-gueule-du-chat-bontarien-45/",
+  "passos": [
+   "Pré-requisito: Do Direito, do Avesso (Bonta 44). Começa com Amayiro [-33,-56].",
+   "Pagar 2.000 kamas a Hersa [-29,-48]; falar com Ecaline na Taverna Bagrutte [-34,-60] e com o Capitão Alrok [-32,-58].",
+   "Grimpill [-33,-57]: lutar ou pagar 10.000 kamas pela chave; mostrar a chave ao Amayiro (cópias opcionais com Liroye Merline [-26,-60] para ir acompanhado).",
+   "No esconderijo [-14,-38], pegar os documentos na estante e voltar ao Amayiro."
+  ]
+ },
+ "na-pele-de-sphincter-cell-brakmar-51": {
+  "aliases": [
+   "Dans la peau de Sphincter Cell",
+   "brâkmarien 51",
+   "brakmar 51",
+   "alinhamento brakmar 51"
+  ],
+  "nivel": 131,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Na Pele de Sphincter Cell",
+  "nota": "fonte: https://papycha.fr/quete-dans-la-peau-de-sphincter-cell-brakmarien-51/",
+  "passos": [
+   "Pré-requisito: A Carnificina das Planícies (Brakmar 50). Começa com Oto Mustam [-26,36].",
+   "Comprar 10 Cervejas na Taverna da Bagrutte [-34,-60].",
+   "Na Milícia de Bonta [-33,-56], dar as cervejas a Ybur Effel e clicar na caixa de madeira na sala atrás dele.",
+   "Levar a caixa a Mulic Bere no Ateliê dos Ferreiros de Brakmar [-21,34], falar de novo pelo relatório e voltar ao Oto."
+  ]
+ },
+ "o-conjunto-do-miliciano-bonta-56": {
+  "aliases": [
+   "La panoplie du milicien",
+   "bontarien 56",
+   "bonta 56",
+   "alinhamento bonta 56"
+  ],
+  "nivel": 136,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Conjunto do Miliciano",
+  "nota": "fonte: https://papycha.fr/quete-la-panoplie-du-milicien-bontarien-56/",
+  "passos": [
+   "Pré-requisito: A Tática dos Homens de Armas (Bonta 55). Começa com Amayiro [-33,-56]. Levar 2 Bakélélites, 10 Manganês, 20 Bauxitas, 15 Dolomitas e 20 Madeiras de Oliviolet.",
+   "Falar com Norb [3,29], lutar contra o Eniripsa de Brakmar e falar de novo com Norb (pegar a Caixa de Ferramentas de Nara).",
+   "Gruta dos Porcos [1,32] com 3 amigos bontarianos ou brakmarianos de alinhamento 56+: lutar no mapa, posicionar nas lajes (cuidado com os buracos) e lutar na sala seguinte.",
+   "Entregar os materiais a Nara para terminar."
+  ]
+ },
+ "o-cristal-de-kain-dharyn-brakmar-45": {
+  "aliases": [
+   "Le cristal de Kain Dharyn",
+   "brâkmarien 45",
+   "brakmar 45",
+   "alinhamento brakmar 45"
+  ],
+  "nivel": 115,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Cristal de Kain Dharyn",
+  "nota": "fonte: https://papycha.fr/quete-le-cristal-de-kain-dharyn-brakmarien-45/",
+  "passos": [
+   "Pré-requisito: Joia... Que Festa (Brakmar 44). Começa com Oto Mustam [-26,36]. Precisa de ajuda: amigo brakmariano e Mineiro 100 + Alquimista 100 + Joalheiro-mago 100.",
+   "Bonta [-34,-61], 1º andar: lutar com Sabine (vira seguidora) e levá-la ao Oto; posicionar o amigo brakmariano diante do Oto/zaapi.",
+   "Piétinor na Milícia; Klako [-17,0]; carcereiros de Sabine [-28,34] (luta contra bontarianos); Capitão Starky na casa.",
+   "Ateliê dos Alquimistas [-26,37]: atrás da árvore, cada profissão na sua laje e você na laje azul; voltar ao Oto."
+  ]
+ },
+ "o-ferreiro-brakmar-57": {
+  "aliases": [
+   "Le forgeron",
+   "brâkmarien 57",
+   "brakmar 57",
+   "alinhamento brakmar 57"
+  ],
+  "nivel": 137,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Ferreiro",
+  "nota": "fonte: https://papycha.fr/quete-le-forgeron-brakmarien-57/",
+  "passos": [
+   "Pré-requisito: Supermiliciano (Brakmar 56). Começa com Oto Mustam [-26,36].",
+   "Falar com Norb no Ateliê dos Ferreiros da Planície dos Scarafeuilles [3,29].",
+   "Gruta dos Porcos [1,32] com 3 amigos bontarianos ou brakmarianos de alinhamento 56+ (nesta etapa ou já feita): lutar no mapa, posicionar nas lajes (cuidado com os buracos) e lutar na sala seguinte.",
+   "Falar com Nara para terminar."
+  ]
+ },
+ "o-ferreiro-de-duas-maos-esquerdas-brakmar-52": {
+  "aliases": [
+   "Le forgeron aux deux mains gauches",
+   "brâkmarien 52",
+   "brakmar 52",
+   "alinhamento brakmar 52"
+  ],
+  "nivel": 132,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Ferreiro de Duas Mãos Esquerdas",
+  "nota": "fonte: https://papycha.fr/quete-le-forgeron-aux-deux-mains-gauches-brakmarien-52/",
+  "passos": [
+   "Pré-requisito: Na Pele de Sphincter Cell (Brakmar 51). Começa com Oto Mustam [-26,36]. Levar 5 Martelos Martel (receita: 2 Freixos + 3 Ferros cada).",
+   "Mostrar os martelos ao Oto.",
+   "Kosuke Ichazum no Ateliê dos Ferreiros de Bonta [-28,-55] e Latem Sa no Ateliê dos Ferreiros e Mineiros de Astrub [5,-17].",
+   "Sair do ateliê, entrar de novo e tocar na pilha de parafusos e na bigorna; voltar ao Oto."
+  ]
+ },
+ "o-momento-da-verdade-brakmar-48": {
+  "aliases": [
+   "Le moment de vérité",
+   "brâkmarien 48",
+   "brakmar 48",
+   "alinhamento brakmar 48"
+  ],
+  "nivel": 118,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Momento da Verdade",
+  "nota": "fonte: https://papycha.fr/quete-le-moment-de-verite-brakmarien-48/",
+  "passos": [
+   "Pré-requisito: Entrega Rápida (Brakmar 47). Começa com Oto Mustam [-26,36]. Precisa de um Sram, um Pandawa e um Osamodas.",
+   "Xephirès na Taverna da Vila de Pandala [19,-29]; entregar a caixa ao Conselheiro Boyowa na casa [20,-27]; Xephirès no último andar esquerdo da Torre das Ordens de Bonta; voltar ao Oto.",
+   "Taverneiro da Taverna de Djaul [-24,35] e Rekojel [-30,35].",
+   "Casa em [-26,37] com os 3 ajudantes: Sram na 1ª laje, Pandawa na 2ª, você diante da estátua do dragãozinho e Osamodas diante do armário; falar com Nana moche qui rit e lutar (1 Xelor + 3 Srams); voltar ao Oto."
+  ]
+ },
+ "o-porto-sauda-bonta-51": {
+  "aliases": [
+   "Le port salue",
+   "bontarien 51",
+   "bonta 51",
+   "alinhamento bonta 51"
+  ],
+  "nivel": 131,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Porto Saúda",
+  "nota": "fonte: https://papycha.fr/quete-le-port-salue-bontarien-51/",
+  "passos": [
+   "Pré-requisito: A Captura (Bonta 50). Começa com Amayiro [-33,-56].",
+   "Ir a [-29,-12] ajudar Bonta contra Brakmar (atualiza ao chegar no mapa).",
+   "Na Torre das Ordens [-34,-57], falar com Jerhym Gholein.",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "o-tesouro-da-descemer-brakmar-60": {
+  "aliases": [
+   "Le trésor de La Descemer",
+   "brâkmarien 60",
+   "brakmar 60",
+   "alinhamento brakmar 60"
+  ],
+  "nivel": 140,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Tesouro da Descemer",
+  "nota": "fonte: https://papycha.fr/quete-le-tresor-de-la-descemer-brakmarien-60/ — existência e posição na cadeia confirmadas no índice Papycha; passos parciais",
+  "passos": [
+   "Pré-requisito: À Maneira dos Brakmarianos (Brakmar 59). Começa com Oto Mustam [-26,36].",
+   "⚠️ Passos completos NÃO verificados em fonte Touch (página do Papycha não abriu por rate-limit) — confere no jogo e segue o marcador da missão.",
+   "É a missão 60/70 da cadeia; ao terminar, abre o patamar 3 das Ordens e a missão 61 já está no bot."
+  ]
+ },
+ "o-ton-kiti": {
+  "aliases": [
+   "Le Ton-Kiti",
+   "ton-kiti",
+   "orado",
+   "crocuzko"
+  ],
+  "nivel": 120,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "O Ton-Kiti",
+  "nota": "fonte: https://papycha.fr/quete-le-ton-kiti/",
+  "passos": [
+   "Pré-requisito: conhecer a atitude Suplicar. Começa com Khor Tikyerdal na praia de Orado [-73,-5]. Levar 10 Tábuas de Ébano.",
+   "Entregar a Khor: 10 Tábuas de Ébano, 4 Pedaços de Vela (drop dos monstros da brecha, exceto o Trémorse) e 1 Mapa de Crocuzko (drop do Trémorse); falar de novo com ele.",
+   "Falar com Khor na ilha de Crocuzko e, no mapa acima, clicar na estátua Crocodaille.",
+   "Levar a estatueta a Khor para terminar."
+  ]
+ },
+ "operacao-comando-brakmar-42": {
+  "aliases": [
+   "Opération commando",
+   "brâkmarien 42",
+   "brakmar 42",
+   "alinhamento brakmar 42"
+  ],
+  "nivel": 112,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Operação Comando",
+  "nota": "fonte: https://papycha.fr/quete-operation-commando-brakmarien-42/",
+  "passos": [
+   "Pré-requisito: X como Xephirès (Brakmar 41). Começa com Oto Mustam [-26,36]. Levar 3 Cordas de Escalada (uma por personagem; receita do Artesão: 30 Cânhamos, 1 Fio Resistente, 5 Fios de Seda).",
+   "Acampamento dos Goblins [-3,4]: falar com Kelog Korflex, lutar (5 Goblins + 3 Cavaleiros de Karne), pegar a Chave do Curral e falar de novo para libertá-lo.",
+   "Montanha dos Craqueleurs [-3,-4] e [-4,-6] com 2 amigos: cada um clica na pedra e fica numa laje com sua corda; falar com Exoram do outro lado (agressão de 3 Goblins).",
+   "Falar com Exoram no Templo Sram [-4,0] e voltar ao Oto."
+  ]
+ },
+ "os-7-bandidos-brakmar-49": {
+  "aliases": [
+   "Les 7 bandits",
+   "brâkmarien 49",
+   "brakmar 49",
+   "alinhamento brakmar 49"
+  ],
+  "nivel": 119,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os 7 Bandidos",
+  "nota": "fonte: https://papycha.fr/quete-les-7-bandits-brakmarien-49/",
+  "passos": [
+   "Pré-requisito: O Momento da Verdade (Brakmar 48). Começa com Oto Mustam [-26,36]. Levar 20 Geleias Azuis, 20 Geleias de Limão, 20 Geleias de Menta, 30 Poções Ghetto Raide e 30 Águas.",
+   "Alquimista crafta 30 Pedras de Maculação impuras (10 de cada cor); Mineiro crafta 1 Pedra de Maculação de cada cor (10 impuras da cor + 10 Águas cada).",
+   "Mostrar as 3 pedras ao Oto; Divad Dleifrepok no último andar da Torre de Brakmar [-26,34] pede 1 Alma de Mestre Vampiro (capturar ou comprar no HdV).",
+   "Capturar almas de 3 Padeiros Sombrios, 2 Ferreiros Sombrios e 2 Mineiros Sombrios; em [14,18] com 4 amigos brakmarianos de alinhamento 21+ nas casas amarelas e você na azul, lutar do outro lado da grade e falar com o Guardião do Poço; voltar ao Oto."
+  ]
+ },
+ "os-ecas-nao-tremem-bonta-42": {
+  "aliases": [
+   "Les Ecas ne flippent pas",
+   "bontarien 42",
+   "bonta 42",
+   "alinhamento bonta 42"
+  ],
+  "nivel": 112,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os Ecas Não Tremem",
+  "nota": "fonte: https://papycha.fr/quete-les-ecas-ne-flippent-pas-bontarien-42/",
+  "passos": [
+   "Pré-requisito: Vinho Diou (Bonta 41). Começa com Amayiro [-33,-56].",
+   "Passar na Taverna Feubuk [-27,-56] e na Taverna du Pinchaut [-28,-50].",
+   "Falar com Shere Hacanon [-29,-48] e voltar ao Amayiro."
+  ]
+ },
+ "os-meandros-da-bensine": {
+  "aliases": [
+   "Les Méandres de la bensine",
+   "meandros da bensine",
+   "orado",
+   "bayou"
+  ],
+  "nivel": 125,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Os Meandros da Bensine",
+  "nota": "fonte: https://papycha.fr/quetes/quetes-des-iles-du-monde-des-douze/quetes-de-lile-dorado/ — existência e papel na cadeia confirmados no Papycha; passos não verificados",
+  "passos": [
+   "Missão do sucesso Volta ao Bayou; fecha a série do Bayou e é pré-requisito para as missões da Cidade de Ouro (já no bot a partir do nível 150).",
+   "⚠️ Passos completos NÃO verificados em fonte Touch — segue o marcador no jogo. Verificado: envolve recuperar a Faca Sacrificial numa sala (nota oficial Touch).",
+   "Ao terminar, a seguinte do Bayou é Uma Visão Rocambolesca, com o Mago Upichu [-70,-9]."
+  ]
+ },
+ "para-viver-feliz-bonta-54": {
+  "aliases": [
+   "Pour vivre heureux",
+   "bontarien 54",
+   "bonta 54",
+   "alinhamento bonta 54"
+  ],
+  "nivel": 134,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Para Viver Feliz",
+  "nota": "fonte: https://papycha.fr/quete-pour-vivre-heureux-bontarien-54/",
+  "passos": [
+   "Pré-requisito: Uma Partida de Esconde-Esconde (Bonta 53). Começa com Nara na gruta [10,11]. Levar 20 Madeiras de Carvalho, 1 Piada de Enxofre, 30 Ferros, 1 Kouartz, 5 Bakélélites e 10 Couros de Javali das Planícies.",
+   "Setag no Templo Enutrof [-1,-4]: falar de novo e pagar 3.000 kamas pelas informações; visitar os lugares indicados a partir de [-3,-4] e atrás da casa em [1,0].",
+   "Gruta dos Porcos [1,32] com 4 pessoas (sem brakmarianos e sem bontarianos acima de 56): 2 em cada sala nas lajes e você na última para mover o carrinho; peça para ficarem mais 5 min nas lajes.",
+   "Voltar a Nara (entrar de novo pede 4 Pelos de Javali e 2 Presas de Javali), entregar os materiais, testar o ferreiro e terminar com Amayiro."
+  ]
+ },
+ "paranoia-aguda-brakmar-58": {
+  "aliases": [
+   "Paranoïa aiguë",
+   "brâkmarien 58",
+   "brakmar 58",
+   "alinhamento brakmar 58"
+  ],
+  "nivel": 138,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Paranoia Aguda",
+  "nota": "fonte: https://papycha.fr/quete-paranoia-aigue-brakmarien-58/ — existência e posição na cadeia confirmadas no índice Papycha; passos parciais",
+  "passos": [
+   "Pré-requisito: O Ferreiro (Brakmar 57). Nara fica na gruta dos Porcos [1,32] (confere o início no jogo).",
+   "⚠️ Passos completos NÃO verificados em fonte Touch (página do Papycha não abriu por rate-limit) — confere no jogo.",
+   "Verificado no Papycha: entregar a Nara 20 Tábuas de Kaliptus, 10 Línguas de Craquelope e 10 Línguas de Caranguejo (item de missão, drop de caranguejos).",
+   "Seguir o marcador da missão até o fim; a seguinte é À Maneira dos Brakmarianos, com Oto Mustam."
+  ]
+ },
+ "planicie-de-gatos-bonta-43": {
+  "aliases": [
+   "Plaine de chats",
+   "bontarien 43",
+   "bonta 43",
+   "alinhamento bonta 43"
+  ],
+  "nivel": 113,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Planície de Gatos",
+  "nota": "fonte: https://papycha.fr/quete-plaine-de-chats-bontarien-43/",
+  "passos": [
+   "Pré-requisito: Os Ecas Não Tremem (Bonta 42). Começa com Amayiro [-33,-56].",
+   "Nos bandidos das planícies [-15,-37]: lutar contra 3 ou pagar 3.000 kamas.",
+   "Falar com Hersa [-29,-48], pegar a Corda de Escalada e ir ao esconderijo [-14,-38]: subir a escada até a porta trancada.",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "procurado-bouflouth": {
+  "aliases": [
+   "On recherche Bouflouth",
+   "bouflouth",
+   "aviso de procurado",
+   "procurado frigost"
+  ],
+  "nivel": 120,
+  "nivelNota": "nível mínimo verificado na fonte Touch",
+  "nome": "Procurado: Bouflouth",
+  "nota": "fonte: https://papycha.fr/quete-on-recherche-bouflouth/ — cobertura parcial: só 2 avisos de procurado nesta frente",
+  "passos": [
+   "Nível mínimo 120. Pegar o aviso no painel da Milícia da Bourgade [-76,-42] ANTES da luta.",
+   "Última pista: Campos de Gelo. Vencer o Bouflouth; o prisioneiro passa a seguir você.",
+   "Entregar o prisioneiro ao guarda da prisão. Recompensa: 960 doplons + 2 kamas de gelo."
+  ]
+ },
+ "procurado-katigrou": {
+  "aliases": [
+   "On recherche Katigrou",
+   "katigrou",
+   "aviso de procurado",
+   "procurado frigost"
+  ],
+  "nivel": 140,
+  "nivelNota": "nível mínimo verificado na fonte Touch",
+  "nome": "Procurado: Katigrou",
+  "nota": "fonte: https://papycha.fr/quete-on-recherche-katigrou/ — cobertura parcial: só 2 avisos de procurado nesta frente",
+  "passos": [
+   "Nível mínimo 140. Pegar o aviso no painel da Milícia da Bourgade [-76,-42] ANTES da luta.",
+   "Última pista: Floresta dos Pinheiros Perdidos. Vencer o Katigrou; o prisioneiro passa a seguir você.",
+   "Entregar o prisioneiro ao guarda da prisão. Recompensa: 1.200 doplons + 2 kamas de gelo."
+  ]
+ },
+ "quando-cansa-de-brakmar-bonta-49": {
+  "aliases": [
+   "Quand y'en a marre de Brâkmar",
+   "bontarien 49",
+   "bonta 49",
+   "alinhamento bonta 49"
+  ],
+  "nivel": 119,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Quando Cansa de Brakmar",
+  "nota": "fonte: https://papycha.fr/quete-quand-yen-a-marre-de-brakmar-bontarien-49/",
+  "passos": [
+   "Pré-requisito: Flagrante Delírio (Bonta 48). Começa com Amayiro [-33,-56].",
+   "Falar com o Guerreiro Bishom Pot em Brakmar [-29,31].",
+   "Esconderijo dos Ladrões, casa em [-31,35]: no último andar, subornar o Chefe dos Ladrões com 2.000 kamas ou lutar (Chefe + 4 Ladrões); falar de novo com ele.",
+   "No Ateliê dos Joalheiros [-28,39], falar com Milone Corichel (custa 10.000 kamas) e voltar ao Amayiro."
+  ]
+ },
+ "supermiliciano-brakmar-56": {
+  "aliases": [
+   "Supermilicien",
+   "brâkmarien 56",
+   "brakmar 56",
+   "alinhamento brakmar 56"
+  ],
+  "nivel": 136,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Supermiliciano",
+  "nota": "fonte: https://papycha.fr/quete-supermilicien-brakmarien-56/",
+  "passos": [
+   "Pré-requisito: Kamas Resolvem Tudo (Brakmar 55). Começa com Oto Mustam [-26,36].",
+   "Levar 1 Alma de Croc Gland ao Oto.",
+   "Com o Croc Gland seguidor, ir a [-10,-20] e clicar na escada em [-9,-20].",
+   "Interceptar o miliciano bontariano em [-5,-22] e lutar; voltar ao Oto."
+  ]
+ },
+ "traknar-bonta-58": {
+  "aliases": [
+   "Trâknar",
+   "bontarien 58",
+   "bonta 58",
+   "alinhamento bonta 58"
+  ],
+  "nivel": 138,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Trâknar",
+  "nota": "fonte: https://papycha.fr/quete-traknar-bontarien-58/",
+  "passos": [
+   "Pré-requisito: Ambição Ambígua (Bonta 57). Começa com Amayiro [-33,-56].",
+   "Falar com o Guerreiro Bishom Pot em Brakmar [-29,31].",
+   "Na Milícia de Brakmar [-26,36], seguir até o escritório escondido e roubar os documentos; levar o Registro das Rondas ao Amayiro.",
+   "No Cemitério dos Torturados [-16,32], falar com o Comandante Kad e lançar o ataque (1 Guerreiro + 3 Assassinos do cemitério); voltar ao Amayiro."
+  ]
+ },
+ "um-mestre-em-peoes-brakmar-54": {
+  "aliases": [
+   "Un maître ès pion",
+   "brâkmarien 54",
+   "brakmar 54",
+   "alinhamento brakmar 54"
+  ],
+  "nivel": 134,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Um Mestre em Peões",
+  "nota": "fonte: https://papycha.fr/quete-un-maitre-es-pion-brakmarien-54/",
+  "passos": [
+   "Pré-requisito: Meu Nome é Veneno (Brakmar 53). Começa com Oto Mustam [-26,36].",
+   "No mapa da Biblioteca de Bonta [-33,-58], agressão de 4 Croc Glands fartos.",
+   "Entrar na Biblioteca e falar com o Tático de Bonta; qualquer resposta termina a missão (a resposta muda a missão seguinte)."
+  ]
+ },
+ "uma-partida-de-esconde-esconde-bonta-53": {
+  "aliases": [
+   "Une partie de cache-cache",
+   "bontarien 53",
+   "bonta 53",
+   "alinhamento bonta 53"
+  ],
+  "nivel": 133,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Uma Partida de Esconde-Esconde",
+  "nota": "fonte: https://papycha.fr/quete-une-partie-de-cache-cache-bontarien-53/",
+  "passos": [
+   "Pré-requisito: A Equipe Mente (Bonta 52). Começa com Amayiro [-33,-56]. Levar 4 Couros de Javali, 5 Goujons em Fatias ***, 2 Cervejas do Chabrulé, 1 Dragofesse de Couro Violeta de Bwork e um cinto tipo Cueca.",
+   "Falar com Kosuke Ichazum [-28,-55]; os ferreiros Hanniboul Smisse [-1,2], Otho Laringo [-2,-3] e Graham Finame [6,0] recusam o trabalho.",
+   "Norb [3,29] aceita por 5.000 kamas; na gruta [10,11], entregar os 4 Couros de Javali a Bellus Sel para entrar e falar com Nara.",
+   "Entregar a Nara os Goujons e as Cervejas, depois a Dragofesse; equipar a Cueca e falar de novo com ele para terminar."
+  ]
+ },
+ "vinho-diou-bonta-41": {
+  "aliases": [
+   "Vin diou",
+   "bontarien 41",
+   "bonta 41",
+   "alinhamento bonta 41"
+  ],
+  "nivel": 111,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "Vinho Diou",
+  "nota": "fonte: https://papycha.fr/quete-vin-diou-bontarien-41/",
+  "passos": [
+   "Pré-requisito: missão anterior da cadeia de alinhamento de Bonta (40). Começa com Amayiro [-33,-56].",
+   "Falar com o taverneiro Bagrutte [-34,-60] e depois com Tertofi Ablaru [-31,-60].",
+   "Levar a Espada Estranha a Kosuke Ischazum [-28,-55] e falar com Hersa Griffe Sombre [-29,-48].",
+   "Voltar ao Amayiro para terminar."
+  ]
+ },
+ "x-como-xephires-brakmar-41": {
+  "aliases": [
+   "X comme Xephirès",
+   "brâkmarien 41",
+   "brakmar 41",
+   "alinhamento brakmar 41"
+  ],
+  "nivel": 111,
+  "nivelNota": "faixa estimada, confere no jogo",
+  "nome": "X como Xephirès",
+  "nota": "fonte: https://papycha.fr/quete-x-comme-xephires-brakmarien-41/",
+  "passos": [
+   "Pré-requisito: missão anterior da cadeia de alinhamento de Brakmar (40). Começa com Oto Mustam [-26,36].",
+   "Tour das tavernas de Bonta: Chopenbois [-29,-61], Ferayeur [-26,-58], Alakarte [-29,-57], Feubuk [-27,-56], Tabasse [-34,-50] e Pinchaut [-28,-50].",
+   "Paro Cabanne [-29,-56] e Marge Gondersun [-34,-61]; voltar ao Oto.",
+   "Exoram [-11,-12]; em [-11,-16], agressão de 2 goblins; voltar a Exoram e terminar com Oto."
+  ]
  }
 }
