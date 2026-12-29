@@ -1,0 +1,1786 @@
+{
+ "belladone": {
+  "aliases": [
+   "Belladone",
+   "Belladonna"
+  ],
+  "nome": "Belladone",
+  "nivel": "12",
+  "onde": "Castelo da Belladone, ilha da Belladone (Albuera), entrada [9,-57]",
+  "resistencias": "0% em Terra, Ar, Fogo, Água e Neutro",
+  "drops": [],
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/4227-belladone ; https://papycha.fr/category/donjons/page/7/"
+ },
+ "mucane": {
+  "aliases": [
+   "Mucane"
+  ],
+  "nome": "Mucane",
+  "nivel": "25",
+  "onde": "Calabouço Mucane (zona/coordenada não verificadas)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "piu-celeste": {
+  "aliases": [
+   "Piou Céleste",
+   "Celestial Piwi"
+  ],
+  "nome": "Piu Celeste",
+  "nivel": "25",
+  "onde": "Toca do Piu, Arredores de Astrub (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "girassol-faminto": {
+  "aliases": [
+   "Tournesol Affamé",
+   "Famished Sunflower"
+  ],
+  "nome": "Girassol Faminto",
+  "nivel": "30",
+  "onde": "Calabouço dos Campos, Campos de Astrub, entrada [7,-25]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "mob-esponja": {
+  "aliases": [
+   "Mob l'Éponge",
+   "Sponge Mob"
+  ],
+  "nome": "Mob Esponja",
+  "nivel": "35",
+  "onde": "Calabouço Arenoso, Enseadas de Astrub, entrada [13,-28]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "ploup-azul": {
+  "aliases": [
+   "Ploup Azuré",
+   "Azure Plop"
+  ],
+  "nome": "Ploup Azul",
+  "nivel": "35",
+  "onde": "Toca do Ploup, Enseadas de Astrub (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/ (chefe listado: Ploup Azuré)"
+ },
+ "bworkette": {
+  "aliases": [
+   "Bworkette"
+  ],
+  "nome": "Bworkette",
+  "nivel": "40",
+  "onde": "Calabouço dos Bworks, Acampamento dos Bworks, entrada [-5,10]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "escarabosse-dourado": {
+  "aliases": [
+   "Scarabosse Doré",
+   "Golden Scarabugly"
+  ],
+  "nome": "Escarabosse Dourado",
+  "nivel": "40",
+  "onde": "Calabouço das Escarafolhas, Planície das Escarafolhas, entrada [1,26]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "batofu": {
+  "aliases": [
+   "Batofu"
+  ],
+  "nome": "Batofu",
+  "nivel": "40",
+  "onde": "Calabouço dos Tofus, entrada [9,-13]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/donjon-des-tofus/ ; Tofu Real é chefe nv.120 no Touch, fora desta faixa: https://papycha.fr/category/donjons/page/7/"
+ },
+ "tofu-sombrio": {
+  "aliases": [
+   "Tofu Sombre"
+  ],
+  "nome": "Tofu Sombrio",
+  "nivel": "45",
+  "onde": "Toca do Tofu, Canto dos Tofus, entrada [11,-19]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/ (chefe listado: Tofu Sombre)"
+ },
+ "shin-larva": {
+  "aliases": [
+   "Shin Larve",
+   "Shin Larva"
+  ],
+  "nome": "Shin Larva",
+  "nivel": "50",
+  "onde": "Calabouço das Larvas, Montanha dos Craqueadores, entrada [-2,-5]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "chafer-ronin": {
+  "aliases": [
+   "Chafer Rônin",
+   "Chafer Ronin"
+  ],
+  "nome": "Chafer Rōnin",
+  "nivel": "50",
+  "onde": "Calabouço dos Esqueletos, Cemitério de Amakna, entrada [10,15]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "boostache": {
+  "aliases": [
+   "Boostache",
+   "Casa Assombrada",
+   "Maison Fantôme",
+   "Haunted House"
+  ],
+  "nome": "Boostache",
+  "nivel": "50",
+  "onde": "Casa Assombrada, Feira do Trool, entrada [-13,-41]",
+  "resistencias": "Terra 0%, Ar 30%, Fogo 0%, Água 15%, Neutro 25%",
+  "drops": [
+   "Boostoplasma (Boostoplasm)",
+   "Bigode do Boostache (Boostache Moustache)",
+   "Chave da Casa Assombrada (Haunted House Key)"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2975-boostache ; https://papycha.fr/category/donjons/page/7/"
+ },
+ "sapik": {
+  "aliases": [
+   "Sapik"
+  ],
+  "nome": "Sapik",
+  "nivel": "50",
+  "onde": "Calabouço de Nowel, Ilha de Nowel (evento sazonal; coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "bau-dos-ferreiros": {
+  "aliases": [
+   "Coffre des Forgerons",
+   "Smiths' Chest"
+  ],
+  "nome": "Baú dos Ferreiros",
+  "nivel": "50",
+  "onde": "Calabouço dos Ferreiros, Território dos Bandidos, entrada [13,21]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "coraleiro-magistral": {
+  "aliases": [
+   "Corailleur Magistral",
+   "Great Coralator"
+  ],
+  "nome": "Coraleiro Magistral",
+  "nivel": "50",
+  "onde": "Gruta Hesque, Praia de Coral, Ilha de Otomai, entrada [-59,-15]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "kwakwa": {
+  "aliases": [
+   "Kwakwa"
+  ],
+  "nome": "Kwakwa",
+  "nivel": "50",
+  "onde": "Ninho do Kwakwa, Montanha dos Craqueadores, entrada [-4,-7]",
+  "resistencias": "confere no jogo (Papycha: ficha 40% em tudo, texto diz 50% base e um elemento aleatório perde 50% no início)",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/nid-du-kwakwa/ ; https://papycha.fr/category/donjons/page/7/"
+ },
+ "kankreblath": {
+  "aliases": [
+   "Kankreblath"
+  ],
+  "nome": "Kankreblath",
+  "nivel": "50",
+  "onde": "Esconderijo de Kankreblath, Cidade de Astrub (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "papatudo-real": {
+  "aliases": [
+   "Bouftou Royal",
+   "Royal Gobball",
+   "Gobball Real"
+  ],
+  "nome": "Papatudo Real",
+  "nivel": "55 (calabouço) / 60 (monstro)",
+  "onde": "Calabouço dos Papatudos, Tainéla, entrada [2,-34]",
+  "resistencias": "fraqueza: Neutro; % confere no jogo",
+  "drops": [
+   "Limão (Lemon)",
+   "Gelano",
+   "Dofus Prateado (Silver Dofus)"
+  ],
+  "nota": "fonte: https://dofusfashionista.gg/touch/encyclopedia/monsters/?page=14 ; https://papycha.fr/donjon-des-bouftous/"
+ },
+ "papatudo-sombrio": {
+  "aliases": [
+   "Bouftou Sombre"
+  ],
+  "nome": "Papatudo Sombrio",
+  "nivel": "55",
+  "onde": "Cova do Papatudo, Tainéla (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "blops-reais": {
+  "aliases": [
+   "Blop Royal",
+   "Blop Coco Royal",
+   "Blop Griotte Royal",
+   "Blop Indigo Royal",
+   "Blop Reinette Royal",
+   "Royal Coco Blop",
+   "Royal Morello Cherry Blop",
+   "Royal Indigo Blop",
+   "Royal Pippin Blop"
+  ],
+  "nome": "Blops Reais (Coco, Cereja, Índigo e Maçã)",
+  "nivel": "60",
+  "onde": "Calabouço dos Blops, entrada [-25,-17]; cor escolhida na sala 3",
+  "resistencias": "94% no elemento da cor (Coco=Ar, Cereja=Fogo, Índigo=Água, Maçã=Terra) e -12% nos demais",
+  "drops": [
+   "Gelano",
+   "Dofus Cenowa (Cawwot Dofus)"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-des-blops/ ; drops: https://dofusfashionista.gg/touch/encyclopedia/monsters/?page=14"
+ },
+ "wei-wabbit": {
+  "aliases": [
+   "Wa Wabbit",
+   "Château du Wa Wabbit"
+  ],
+  "nome": "Wei Wabbit",
+  "nivel": "60",
+  "onde": "Castelo do Wei Wabbit, Ilha dos Wabbits, entrada [24,-13]",
+  "resistencias": "Terra 28%, Ar -12%, Fogo 18%, Água -7%, Neutro 28% (fraqueza: Ar)",
+  "drops": [
+   "Chave do Castelo do Wei Wabbit (Wa Wabbit's Castle Key)",
+   "Cenowa Amaldiçoada (Cuwsed Cawwot)",
+   "Tecido do Wei Wabbit (Wa Wabbit Fabric)",
+   "Pelo do Wei Wabbit (Wa Wabbit Hair)",
+   "Cenowa (Cawwot)"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/180-wa-wabbit ; https://papycha.fr/category/donjons/page/7/"
+ },
+ "os-andeuk-hou": {
+  "aliases": [
+   "Os Andeuk'Hou"
+  ],
+  "nome": "Os Andeuk'Hou",
+  "nivel": "60",
+  "onde": "Enseada do Rochedo Óstico, Praias das Águas Ríficas, entrada [20,7]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "gelatina-real-limao": {
+  "aliases": [
+   "Gelée Royale Citron",
+   "Royal Lemon Jelly",
+   "Gelatinas Reais"
+  ],
+  "nome": "Gelatina Real Limão",
+  "nivel": "60",
+  "onde": "Dimensão Gelatinosa, Península das Gelatinas, entrada [8,31]",
+  "resistencias": "confere no jogo (fraqueza listada: Ar)",
+  "drops": [
+   "Gelatina de Limão (Lemon Jelly)",
+   "Gelatina Real Limão (Royal Lemon Jelly)",
+   "Multygely",
+   "Cinto de Gelatina (Jellibelt)"
+  ],
+  "nota": "fonte: https://dofusfashionista.gg/touch/encyclopedia/monsters/?page=14 ; https://papycha.fr/category/donjons/page/7/ (lista cita a de Limão como chefe; há outras cores)"
+ },
+ "kanibola-ebil": {
+  "aliases": [
+   "Kanniboul Ebil"
+  ],
+  "nome": "Kanibola Ebil",
+  "nivel": "60",
+  "onde": "Calabouço Kanibola, floresta de Moon, entrada [34,4]/[34,5]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "zabelle": {
+  "aliases": [
+   "Zabelle"
+  ],
+  "nome": "Zabelle",
+  "nivel": "60",
+  "onde": "Templo de Bakara, Ilha dos Sates (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "javali-sombrio": {
+  "aliases": [
+   "Sanglier Sombre"
+  ],
+  "nome": "Javali Sombrio",
+  "nivel": "65",
+  "onde": "Cova do Javali, Floresta de Cania (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "gourlo-o-terrivel": {
+  "aliases": [
+   "Gourlo le Terrible"
+  ],
+  "nome": "Gourlo, o Terrível",
+  "nivel": "70",
+  "onde": "Porão da Arca de Otomai, entrada [-55,-4]",
+  "resistencias": "200% em tudo; cai pelo barril do elemento colado nele (confere no jogo)",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "craqueador-lendario": {
+  "aliases": [
+   "Craqueleur Légendaire",
+   "Legendary Crackler"
+  ],
+  "nome": "Craqueador Lendário",
+  "nivel": "70",
+  "onde": "Calabouço dos Craqueadores, Montanha dos Craqueadores (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "nelween": {
+  "aliases": [
+   "Nelween"
+  ],
+  "nome": "Nelween",
+  "nivel": "70",
+  "onde": "Laboratório de Brumen Tinctorias, Landes de Sidimote, entrada [-27,17]",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "aranha-sombria": {
+  "aliases": [
+   "Arakne Sombre"
+  ],
+  "nome": "Aranha Sombria",
+  "nivel": "75",
+  "onde": "Cova da Aranha, Floresta dos Abraknídios Sombrios (coordenada não verificada)",
+  "resistencias": "confere no jogo",
+  "drops": [],
+  "nota": "fonte: https://papycha.fr/category/donjons/page/7/"
+ },
+ "wei-wobot": {
+  "aliases": [
+   "Wa Wobot"
+  ],
+  "nome": "Wei Wobot",
+  "nivel": "80",
+  "onde": "Toca do Wei Wabbit, entrada [28,-12]",
+  "resistencias": "fraqueza: Neutro; % confere no jogo",
+  "drops": [
+   "Axel",
+   "Caracap",
+   "Gelano",
+   "Dofus Kaliptus (Kaliptus Dofus)"
+  ],
+  "nota": "fonte: https://dofusfashionista.gg/touch/encyclopedia/monsters/?page=17 ; https://papycha.fr/category/donjons/page/7/"
+ },
+ "troollogram": {
+  "aliases": [
+   "Troollogram",
+   "Tanière Troolls de Litneg"
+  ],
+  "nome": "Troollogram (chefe da Cova dos Troolls de Litneg)",
+  "nivel": "85 (calabouço)",
+  "onde": "Bosque de Litneg, Cova dos Troolls de Litneg (coordenada não verificada)",
+  "resistencias": "Versão fácil: Neutro 12%, Terra 0%, Fogo -7%, Água 12%, Ar 23% (fraco: Fogo). Versão difícil: Neutro 15%, Terra 15%, Fogo 5%, Água 25%, Ar -5% (fraco: Ar)",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/taniere-troolls-de-litneg/ ; nome em português não confirmado, mantido o da fonte"
+ },
+ "abraknidio-ancestral": {
+  "aliases": [
+   "Abraknyde Ancestral"
+  ],
+  "nome": "Abraknídio Ancestral",
+  "nivel": "90 (calabouço)",
+  "onde": "Calabouço dos Abraknídios, Floresta dos Abraknídios Sombrios [-9,14], falar com Tronkny Baussope",
+  "resistencias": "Neutro 30%, Terra 30%, Fogo -5%, Água 30%, Ar -5% (fraco: Fogo e Ar)",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-des-abraknydes/"
+ },
+ "colonimb-selim-quartz": {
+  "aliases": [
+   "Colonimb Selim Quartz"
+  ],
+  "nome": "Colonimb Selim Quartz",
+  "nivel": "90 (calabouço)",
+  "onde": "Represa Cabeça-Dura, Monte Neselite [-26,-22], falar com Ninzralon",
+  "resistencias": "Neutro 15%, Terra 26%, Fogo 30%, Água 8%, Ar 13% (fraco: Água); Pesado/Enraizado",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/barrage-dure-tete/"
+ },
+ "chouque": {
+  "aliases": [
+   "Le Chouque"
+  ],
+  "nome": "Chouque",
+  "nivel": "94",
+  "onde": "Ilha de Moon [30,11]; não é calabouço clássico, sem salas/chave",
+  "resistencias": "Neutro 18%, Terra -10%, Fogo 0%, Água 36%, Ar 0% (fraco: Terra)",
+  "drops": [
+   "Chapéu Pirata (para a Máscara Kanibola)"
+  ],
+  "nota": "fonte: https://papycha.fr/le-chouque/"
+ },
+ "troolligofrenio": {
+  "aliases": [
+   "Troolligophrène",
+   "Tanière Troolls de la Chapelle"
+  ],
+  "nome": "Troolligophrène (chefe da Cova dos Troolls da Capela)",
+  "nivel": "95 (calabouço)",
+  "onde": "Bosque de Litneg, Cova dos Troolls da Capela (coordenada não verificada)",
+  "resistencias": "Versão fácil: Neutro 12%, Terra 0%, Fogo -7%, Água 12%, Ar 23% (fraco: Fogo). Versão difícil: Neutro 15%, Terra 15%, Fogo 5%, Água 25%, Ar -5% (fraco: Ar)",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/taniere-troolls-de-la-chapelle/ ; nome em português não confirmado, mantido o da fonte"
+ },
+ "jorbak": {
+  "aliases": [
+   "Jorbak",
+   "Antre de l'infortuné"
+  ],
+  "nome": "Jorbak",
+  "nivel": "100 (minicalabouço)",
+  "onde": "Antro do Infortunado, NPC Norach (coordenada não verificada); marca impede refazer por 24h",
+  "resistencias": "0% em todos os elementos (Neutro, Terra, Fogo, Água, Ar)",
+  "drops": [
+   "Baú do Jorbak (kamas e bônus de Prospecção, segundo a fonte)"
+  ],
+  "nota": "fonte: https://papycha.fr/antre-de-linfortune/"
+ },
+ "dragao-porco": {
+  "aliases": [
+   "Dragon Cochon"
+  ],
+  "nome": "Dragão Porco",
+  "nivel": "100 (calabouço)",
+  "onde": "Antro do Dragão Porco, Território dos Porcos [-1,33], falar com Fwoued",
+  "resistencias": "Neutro 38%, Terra 38%, Fogo 38%, Água -5%, Ar -5% (fraco: Água e Ar); Tontura Mortal no turno 1 mata quem usar PA",
+  "drops": [
+   "Dofus Turquesa (drop raro)"
+  ],
+  "nota": "fonte: https://papycha.fr/antre-du-dragon-cochon/"
+ },
+ "meulou": {
+  "aliases": [
+   "Meulou",
+   "Donjon des Canidés"
+  ],
+  "nome": "Meulou",
+  "nivel": "100 (calabouço)",
+  "onde": "Calabouço dos Canídeos, Estrada de Brakmar [-24,1], falar com Halda Moccione",
+  "resistencias": "confere no jogo — resistência não recuperada na fonte Touch consultada",
+  "drops": [
+   "Dentes do Meulou",
+   "Pelos do Meulou",
+   "Chave do Calabouço dos Canídeos",
+   "Diamante"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/monstres/232-meulou e https://papycha.fr/donjons/"
+ },
+ "koulosse": {
+  "aliases": [
+   "Koulosse"
+  ],
+  "nome": "Koulosse",
+  "nivel": "100 (calabouço)",
+  "onde": "Caverna do Koulosse, Canyon Selvagem, Montanha dos Koalaks [-17,8], falar com Oshar Marif",
+  "resistencias": "Neutro 78%, Terra 28%, Fogo -12%, Água -12%, Ar 33% (fraco: Fogo e Água); a até 4 de alcance transforma personagem em Boufcoul com -100 PA",
+  "drops": [
+   "Recompensa de fim: magia Domesticação de Montaria (trocar 50 folhas + 50 flores de Kaliptus com Oshar Marif)"
+  ],
+  "nota": "fonte: https://papycha.fr/caverne-koulosse/"
+ },
+ "moon": {
+  "aliases": [
+   "Moon"
+  ],
+  "nome": "Moon",
+  "nivel": "100 (calabouço)",
+  "onde": "Calabouço do Moon, Selva Profunda da Ilha de Moon [32,12]; exige carapaças de tartaruga das 4 cores e Máscara Kanibola",
+  "resistencias": "No início do combate uma resistência elemental aleatória fica em 0% e as outras em 50% — leve vários elementos; dano de empurrão sofrido mata",
+  "drops": [
+   "Recompensa de fim: magia Martelo do Moon"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-de-moon/"
+ },
+ "halouine": {
+  "aliases": [
+   "Halouine",
+   "Potager d'Halouine"
+  ],
+  "nome": "Halouine",
+  "nivel": "100 (calabouço sazonal)",
+  "onde": "Horta de Halouine, Planície das Escarafolhas; só no evento Halouine",
+  "resistencias": "Neutro 13%, Terra 15%, Fogo 0%, Água 18%, Ar 5% (fraco: Fogo)",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/potager-dhalouine/"
+ },
+ "mestre-corbac": {
+  "aliases": [
+   "Maître Corbac"
+  ],
+  "nome": "Mestre Corbac",
+  "nivel": "110 (calabouço)",
+  "onde": "Biblioteca do Mestre Corbac, Domínio do Corbac [-20,-62], falar com Virgil",
+  "resistencias": "Neutro 26%, Terra 26%, Fogo 46%, Água 56%, Ar 56% (fraco: Neutro e Terra); efeito inicial de 3 turnos reflete dano — não bata nele nesse período",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/bibliotheque-du-maitre-corbac/"
+ },
+ "papa-nowel": {
+  "aliases": [
+   "Papa Nowel",
+   "La Caverne de Nowel"
+  ],
+  "nome": "Papa Nowel",
+  "nivel": "110 (calabouço sazonal)",
+  "onde": "Caverna de Nowel, Ilha de Nowel (evento de fim de ano); Hector Nowel no Porto de Madrestam [8,-6]",
+  "resistencias": "Neutro -2%, Terra -2%, Fogo 40%, Água 40%, Ar 40% (fraco: Neutro e Terra); mata no corpo a corpo",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/la-caverne-de-nowel/"
+ },
+ "silf-rasboul-maior": {
+  "aliases": [
+   "Silf le Rasboul Majeur"
+  ],
+  "nome": "Silf, o Rasboul Maior",
+  "nivel": "110 (calabouço)",
+  "onde": "Garganta do Rasboul, Planícies Herbosas, Ilha de Otomai [-51,9], falar com Razbitume",
+  "resistencias": "200% em todos os elementos; ao chegar a 14 PA lança Hololole por 2 turnos: cada golpe no mesmo elemento tira 50% de resistência dele nesse elemento — concentre um elemento só",
+  "drops": [
+   "Relíquia do Rasboul (recompensa de fim, falar com Razbitume)"
+  ],
+  "nota": "fonte: https://papycha.fr/le-goulet-du-rasboul/"
+ },
+ "rato-branco": {
+  "aliases": [
+   "Rat Blanc"
+  ],
+  "nome": "Rato Branco",
+  "nivel": "110 (calabouço)",
+  "onde": "Calabouço dos Ratos de Bonta, esgotos de Bonta: descer [-34,-59], calabouço [-35,-59]",
+  "resistencias": "0% em todos os elementos, mas sob Rascasse cada elemento usado contra ele dá +50% de resistência nele por 3 turnos — concentre poucos elementos",
+  "drops": [
+   "Parte da chave do Calabouço dos Ratos do Castelo de Amakna (fim do calabouço)"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-des-rats-de-bonta/"
+ },
+ "rato-preto": {
+  "aliases": [
+   "Rat Noir"
+  ],
+  "nome": "Rato Preto",
+  "nivel": "110 (calabouço)",
+  "onde": "Calabouço dos Ratos de Brakmar, esgotos de Brakmar: descer [-29,31], calabouço [-26,31]",
+  "resistencias": "Neutro 5 a 10%, Terra 50 a 55%, Fogo -20 a -10%, Água 20 a 30%, Ar -20 a -10% (fraco: Fogo e Ar)",
+  "drops": [
+   "Parte da chave do Calabouço dos Ratos do Castelo de Amakna (fim do calabouço)"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-des-rats-de-brakmar/"
+ },
+ "blop-multicolor-real": {
+  "aliases": [
+   "Blop Multicolore Royal"
+  ],
+  "nome": "Blop Multicolor Real",
+  "nivel": "120 (calabouço)",
+  "onde": "Antro do Blop Multicolor Real, Lago de Cania [-7,-43], a partir da sala de saída do Calabouço dos Blops (Bibiblop)",
+  "resistencias": "Neutro -15%, Terra 15%, Fogo 15%, Água 15%, Ar 15% (fraco: Neutro). Os 4 Blops Reais têm 94% no elemento da cor e -12% nos demais",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/antre-du-blop-multicolore/"
+ },
+ "crocabulia": {
+  "aliases": [
+   "Crocabulia",
+   "Donjon des Dragoeufs"
+  ],
+  "nome": "Crocabulia",
+  "nivel": "120 (calabouço)",
+  "onde": "Calabouço dos Dragoeufs, Santuário dos Dragoeufs [-2,25]; descer pelo Kanojedo, Ziho [-4,24] (coordenada a confirmar no jogo)",
+  "resistencias": "Neutro 58%, Terra -12%, Fogo 28%, Água 28%, Ar 28% (fraco: Terra)",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-des-dragoeufs/"
+ },
+ "royalmouth": {
+  "aliases": [
+   "Royalmouth"
+  ],
+  "nome": "Royalmouth",
+  "nivel": "120 (calabouço)",
+  "onde": "Estufa do Royalmouth, Campos de Gelo, Frigost [-84,-49], falar com Truffo; chefe em [-82,-48]",
+  "resistencias": "Neutro 23%, Terra 33%, Fogo 26%, Água -11%, Ar 48% (fraco: Água); se sofrer dano de empurrão, mata inimigos alinhados com ele",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/la-serre-du-royalmouth/"
+ },
+ "minotoror": {
+  "aliases": [
+   "Minotoror"
+  ],
+  "nome": "Minotoror",
+  "nivel": "120 (calabouço)",
+  "onde": "Centro do Labirinto do Minotoror, Ilha do Minotoror [-42,-17], falar com Lorkos; centro na sala 13",
+  "resistencias": "Neutro 35%, Terra -20%, Fogo -20%, Água 45%, Ar 35% (fraco: Terra e Fogo)",
+  "drops": [
+   "Dofus Púrpura (drop raro)",
+   "Couro do Minotoror",
+   "Lã do Minotoror",
+   "Chave do Labirinto do Minotoror"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/monstres/121-minotoror e https://papycha.fr/donjon-du-minotoror/ ; Minotot é outro chefe, nível 160 no Touch, fora desta faixa"
+ },
+ "skeunk": {
+  "aliases": [
+   "Skeunk"
+  ],
+  "nome": "Skeunk",
+  "nivel": "120 (calabouço)",
+  "onde": "Esconderijo do Skeunk, Vale da Morh'Kitu, Montanha dos Koalaks [-20,10], falar com Kakolak",
+  "resistencias": "Neutro 28%, Terra 28%, Fogo -5%, Água -5%, Ar 38% (fraco: Fogo e Água); mate a Boneca Faminta primeiro (cura os aliados)",
+  "drops": [
+   "Dofus Kaliptus (recompensa de fim, falar com Skeunk)",
+   "Magia Boomerang Perfide (troca com Diamantine)"
+  ],
+  "nota": "fonte: https://papycha.fr/repaire-de-skeunk/"
+ },
+ "tofu-real": {
+  "aliases": [
+   "Tofu Royal",
+   "Tofulailler Royal"
+  ],
+  "nome": "Tofu Real",
+  "nivel": "120 (calabouço)",
+  "onde": "Galinheiro Real, Campo dos Ingalsses [5,6], falar com Kazy Ingalsse; 30 PM, prenda num canto",
+  "resistencias": "confere no jogo — resistência não recuperada na fonte Touch consultada",
+  "drops": [
+   "Pluma do Tofu Real",
+   "Coroa Quebrada do Tofu Real",
+   "Chave Secreta do Galinheiro Real"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/monstres/382-royal-tofu e https://papycha.fr/donjons/"
+ },
+ "guardiao-crakillian": {
+  "aliases": [
+   "Gardien Crakillian"
+  ],
+  "nome": "Guardião Crakillian",
+  "nivel": "130 (calabouço)",
+  "onde": "Santuário Mineroc, Planícies dos Minerocs, Cania [-19,-44], falar com Kal Kère",
+  "resistencias": "Neutro 5%, Terra 13%, Fogo 7%, Água -8%, Ar 23% (fraco: Água); invulnerável no corpo a corpo, dano de empurrão tira resistência dele",
+  "drops": [
+   "Espinha dorsal do Crakillian",
+   "Chave do Santuário Mineroc"
+  ],
+  "nota": "fonte: https://papycha.fr/le-sanctuaire-mineroc/ e https://www.dofus-touch.com/fr/mmorpg/encyclopedie/monstres/3794-gardien-crakillian"
+ },
+ "carvalho-mole": {
+  "aliases": [
+   "Chêne Mou"
+  ],
+  "nome": "Carvalho Mole",
+  "nivel": "140 (calabouço)",
+  "onde": "Calabouço do Carvalho Mole, Floresta dos Abraknídios Sombrios [-9,-14], falar com Josette Taplane",
+  "resistencias": "Neutro 82%, Terra 52%, Fogo 52%, Água -5%, Ar -5% (fraco: Água e Ar)",
+  "drops": [
+   "Dofus Turquesa (drop raro; taxa menor que no Dragão Porco, segundo a fonte)"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-du-chene-mou/"
+ },
+ "mansot-real": {
+  "aliases": [
+   "Mansot Royal"
+  ],
+  "nome": "Mansot Real",
+  "nivel": "140 (calabouço)",
+  "onde": "Escavação do Mansot Real, Lago Gelado, Frigost [-64,-55], falar com Waldos",
+  "resistencias": "Neutro 29%, Terra 25%, Fogo 24%, Água 34%, Ar 22% (fraco: Ar); começa invulnerável: curar um aliado colado nele o deixa vulnerável por 6 turnos (curar invocação não funciona)",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/excavation-du-mansot-royal/"
+ },
+ "tynrils": {
+  "aliases": [
+   "Tynril Ahuri",
+   "Tynril Consterné",
+   "Tynril Déconcerté",
+   "Tynril Perfide"
+  ],
+  "nome": "Os 4 Tynrils (Atordoado, Consternado, Desconcertado e Pérfido)",
+  "nivel": "140 (calabouço)",
+  "onde": "Laboratório do Tynril, Selva Obscura, Ilha de Otomai [-53,20], falar com Mulèze",
+  "resistencias": "Cada Tynril tem 200% de resistência em todos os elementos exceto um, diferente para cada um — leve os 4 elementos; só batem no corpo a corpo, mas podem matar de uma vez",
+  "drops": [
+   "Relíquia (recompensa de fim, falar com Mulèze)"
+  ],
+  "nota": "fonte: https://papycha.fr/laboratoire-du-tynril/ ; nomes em português traduzidos, conferir no jogo"
+ },
+ "kanigroula": {
+  "aliases": [
+   "Kanigroula"
+  ],
+  "nome": "Kanigroula",
+  "nivel": "140 (calabouço)",
+  "onde": "Esconderijo da Kanigroula, Território dos Kanigs [-21,-50], falar com Kanish",
+  "resistencias": "Neutro 6%, Terra 12%, Fogo 8%, Água -6%, Ar 20% (fraco: Água); invulnerável enquanto as invocações dela estiverem vivas",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/repaire-de-kanigroula/"
+ },
+ "hell-mina": {
+  "aliases": [
+   "Hell Mina"
+  ],
+  "nome": "Hell Mina",
+  "nivel": "140 (calabouço)",
+  "onde": "Túmulo do Longo Sono, Dédalo do Dark Vlad [-3,19] (exige a missão do pêndulo)",
+  "resistencias": "Neutro 10%, Terra -4%, Fogo 20%, Água 5%, Ar 15% (fraco: Terra)",
+  "drops": [
+   "Dofus Esmeralda (drop raro)",
+   "Pertuisana da Hell Mina",
+   "Mecha Rebelde da Hell Mina",
+   "Chave do Túmulo do Longo Sono"
+  ],
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/monstres/4318-hell-mina e https://papycha.fr/donjon-tertre-du-long-sommeil/"
+ },
+ "ben-le-ripate": {
+  "aliases": [
+   "Ben le Ripate",
+   "Ben"
+  ],
+  "nome": "Ben, o Ripate",
+  "nivel": "150 (calabouço)",
+  "onde": "Naufrágio do Grolandais Violento, Berço de Alma, Frigost [-60,-84]; exige Royalmouth e Mansot Real feitos",
+  "resistencias": "Neutro 24%, Terra 16%, Fogo 17%, Água 20%, Ar 26% (fraco: Terra); invulnerável/Pesado: o Hamrak invocado precisa explodir colado nele para deixá-lo vulnerável por 5 turnos",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/lepave-du-grolandais-violent/"
+ },
+ "sphincter-cell": {
+  "aliases": [
+   "Sphincter Cell"
+  ],
+  "nome": "Sphincter Cell",
+  "nivel": "150 (calabouço)",
+  "onde": "Calabouço dos Ratos do Castelo de Amakna, subterrâneos do Castelo [5,-8], falar com Aperirel; acompanhado do Rato Branco e do Rato Preto",
+  "resistencias": "200% em todos os elementos; as tartarugas que ele invoca tiram 200% de resistência do elemento da cor de quem estiver colado nelas — posicione-se para a tartaruga encostar em você e nele",
+  "drops": [
+   "confere no jogo — drop não listado na fonte Touch consultada"
+  ],
+  "nota": "fonte: https://papycha.fr/donjon-des-rats-du-chateau-damakna/ ; nome em português não confirmado, mantido o da fonte"
+ },
+ "alma-em-fusao": {
+  "aliases": [
+   "Âme en fusion",
+   "Cœur élémentaire de Pandala"
+  ],
+  "drops": [
+   "Artefatos Elementais (do elemento do dia)"
+  ],
+  "nivel": "200",
+  "nome": "Alma em Fusão",
+  "nota": "fonte: https://papycha.fr/coeur-elementaire-de-pandala/ ; https://papycha.fr/tutoriel-les-armes-legendaires/",
+  "onde": "Coração Elementar de Pandala, Ilha de Pandala (1 entrada por dia; elemento muda por dia da semana, fechado parte da semana)",
+  "resistencias": "Neutro 20%, Terra 20%, Fogo -20%, Água 20%, Ar 60% (valores da página do calabouço; conferir por elemento do dia)"
+ },
+ "bworker": {
+  "aliases": [
+   "Bworker"
+  ],
+  "drops": [
+   "Unha do Bworker",
+   "Couro do Bworker",
+   "Ficha do Bworker",
+   "Chave do Calabouço do Bworker"
+  ],
+  "nivel": "180",
+  "nome": "Bworker",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/478-bworker ; https://papycha.fr/donjon-du-bworker/",
+  "onde": "Calabouço do Bworker (zona/coordenada não verificadas nesta frente)",
+  "resistencias": "Terra 28%, Fogo 28%, Água 18%, Neutro 18%, Ar -13%"
+ },
+ "conde-harebourg": {
+  "aliases": [
+   "Comte Harebourg",
+   "Count Harebourg"
+  ],
+  "drops": [
+   "Escápula do Conde Harebourg",
+   "Bandagens do Conde Harebourg",
+   "Chave do Calabouço do Conde Harebourg"
+  ],
+  "nivel": "200 (calabouço)",
+  "nome": "Conde Harebourg",
+  "nota": "fonte: https://papycha.fr/donjon-du-comte-harebourg/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3416-comte-harebourg",
+  "onde": "Calabouço do Conde Harebourg, Torre da Clepsidra, Frigost 3 (exige vencer Missiz Frizz, Sylargh, Klime e Nileza)",
+  "resistencias": "Neutro 14%, Terra 17%, Fogo 16%, Água 29%, Ar 25% (invulnerável até a mecânica da confusão/troca de posição)"
+ },
+ "damadrya": {
+  "aliases": [
+   "Damadrya"
+  ],
+  "drops": [
+   "Botão Explosivo da Damadrya",
+   "Néctar Revigorante",
+   "Chave do Bambusal da Damadrya"
+  ],
+  "nivel": "200",
+  "nome": "Damadrya",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3972-kodamade ; https://papycha.fr/quete-la-belle-au-bois-vivant/",
+  "onde": "Bambusal da Damadrya, Plantala, Ilha de Pandala, entrada [27,-29]",
+  "resistencias": "Terra 23%, Ar 24%, Fogo 17%, Água 25%, Neutro 20%"
+ },
+ "delegoulo-do-pessoal": {
+  "aliases": [
+   "Délégoule du Personnel",
+   "Ghoulden Palace",
+   "Goulden Palace"
+  ],
+  "drops": [
+   "Chave do Palácio Goulden",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "200",
+  "nome": "Delegoulo do Pessoal",
+  "nota": "fonte: https://papycha.fr/goulden-palace/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/professions/65-bricoleur?page=9",
+  "onde": "Palácio Goulden, Planalto Rífico (só quando o Ilhéu Rífico está acessível; sala única)",
+  "resistencias": "130% em Neutro, Terra, Fogo, Água e Ar (mecânica do calabouço)"
+ },
+ "founoroshi": {
+  "aliases": [
+   "Founoroshi"
+  ],
+  "drops": [
+   "Chave da Fábrica de Fogos de Artifício",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "190",
+  "nome": "Founoroshi",
+  "nota": "fonte: https://papycha.fr/fabrique-de-foux-dartifice/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/professions/65-bricoleur?page=9",
+  "onde": "Fábrica de Fogos de Artifício, Feudala, Ilha de Pandala (coordenada não verificada)",
+  "resistencias": "Neutro 15%, Terra 23%, Fogo 10%, Água 17%, Ar 20%"
+ },
+ "fuji-givrefoux-nutriz": {
+  "aliases": [
+   "Fuji Givrefoux Nourricière",
+   "Foster Fuji Snowfoux"
+  ],
+  "drops": [
+   "recursos da chefe — confere no jogo"
+  ],
+  "nivel": "190",
+  "nome": "Fuji Givrefoux Nutriz",
+  "nota": "fonte: https://papycha.fr/cavernes-nourricieres/ ; https://papycha.fr/donjons/",
+  "onde": "Cavernas Nutrizes, Crevasse Perge, Frigost (acesso pelas 4 primeiras salas da Toca dos Givrefoux)",
+  "resistencias": "Neutro -6%, Terra 6%, Fogo 14%, Água 12%, Ar -11%"
+ },
+ "glourseleste": {
+  "aliases": [
+   "Glourséleste",
+   "Celestial Bearbarian"
+  ],
+  "drops": [
+   "Cauda do Glourséleste",
+   "Osso hamato do Glourséleste",
+   "Chave da Antecâmara dos Gloursons"
+  ],
+  "nivel": "chefe 200 (chave do calabouço nível 190)",
+  "nome": "Glourséleste",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2864-celestial-bearbarian ; https://papycha.fr/donjons/",
+  "onde": "Antecâmara dos Gloursons, Colmeia dos Gloursons, Frigost — abre o acesso a Frigost 3",
+  "resistencias": "confere no jogo"
+ },
+ "grasmera": {
+  "aliases": [
+   "Grasmera"
+  ],
+  "drops": [
+   "recursos da chefe — confere no jogo"
+  ],
+  "nivel": "190 (versão normal do calabouço; há versões por faixa de nível)",
+  "nome": "Grasmera",
+  "nota": "fonte: https://papycha.fr/cratere-minus/ ; https://papycha.fr/donjons/",
+  "onde": "Cratera Minus, Ilha de Vulkania, entrada [-51,40]; 1 vez por dia",
+  "resistencias": "confere no jogo"
+ },
+ "grolloum": {
+  "aliases": [
+   "Grolloum",
+   "Grohlum"
+  ],
+  "drops": [
+   "Fragmento Congelado",
+   "Tecido Congelado",
+   "Chave da Mina de Sakaï"
+  ],
+  "nivel": "190",
+  "nome": "Grolloum",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/resources/15588-grohlum-essence ; https://papycha.fr/donjons/",
+  "onde": "Mina de Sakaï, Frigost (coordenada não verificada nesta frente)",
+  "resistencias": "confere no jogo"
+ },
+ "hanshi-e-shihan": {
+  "aliases": [
+   "Hanshi",
+   "Shihan",
+   "Dojo du Vent",
+   "Wind Dojo"
+  ],
+  "drops": [
+   "Lenço do Hanshi",
+   "Chave do Dojo do Vento",
+   "recursos dos chefes — confere no jogo"
+  ],
+  "nivel": "200",
+  "nome": "Hanshi e Shihan",
+  "nota": "fonte: https://papycha.fr/dojo-du-vent/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3924-hanshi",
+  "onde": "Dojo do Vento, Aerdala, Ilha de Pandala (dois chefes na mesma luta; coordenada não verificada)",
+  "resistencias": "Hanshi: Neutro 12%, Terra 23%, Fogo 16%, Água 28%, Ar 19% | Shihan: Neutro 23%, Terra 12%, Fogo 24%, Água 16%, Ar 28%"
+ },
+ "katamashii": {
+  "aliases": [
+   "Katamashii"
+  ],
+  "drops": [
+   "recursos da chefe — confere no jogo"
+  ],
+  "nivel": "200 (calabouço)",
+  "nome": "Katamashii",
+  "nota": "fonte: https://papycha.fr/donjon-sanctuaire-des-ames-egarees/ ; https://papycha.fr/donjons/",
+  "onde": "Santuário das Almas Perdidas, Ilha de Grobe — Plano Astral, Pandala (coordenada não verificada)",
+  "resistencias": "Neutro 25%, Terra 17%, Fogo 13%, Água 21%, Ar 26% (todos invulneráveis até a mecânica dos planos/chamas)"
+ },
+ "kimbo": {
+  "aliases": [
+   "Kimbo"
+  ],
+  "drops": [
+   "Peruca do Kimbo",
+   "Meia do Kimbo",
+   "Chave da Copa do Kimbo",
+   "Resina vegetal"
+  ],
+  "nivel": "160",
+  "nome": "Kimbo",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/1045-kimbo ; https://papycha.fr/canopee-du-kimbo/",
+  "onde": "Copa do Kimbo, Folhagem da Árvore Hakam, Ilha de Otomaï, entrada [-54,16]",
+  "resistencias": "400% em Neutro, Terra, Fogo, Água e Ar (invulnerável até a mecânica dos glifos do discípulo)"
+ },
+ "klime": {
+  "aliases": [
+   "Klime"
+  ],
+  "drops": [
+   "Sola do Klime",
+   "Chave dos Salões Privados do Klime",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "200 (calabouço)",
+  "nome": "Klime",
+  "nota": "fonte: https://papycha.fr/salons-prives-de-klime/ ; https://papycha.fr/quete-le-tour-de-guet/",
+  "onde": "Salões Privados do Klime, Frigost 3, entrada [-63,-86]",
+  "resistencias": "Neutro 14%, Terra 27%, Fogo 16%, Água 9%, Ar 25%"
+ },
+ "kolosso": {
+  "aliases": [
+   "Kolosso"
+  ],
+  "drops": [
+   "Garra do Kolosso",
+   "Tecido do Kolosso",
+   "Chave das Cavernas do Kolosso"
+  ],
+  "nivel": "190",
+  "nome": "Kolosso",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2986-kolosso ; https://papycha.fr/donjons/",
+  "onde": "Cavernas do Kolosso, Presas de Vidro, Frigost (coordenada não verificada nesta frente)",
+  "resistencias": "Terra 16%, Ar 29%, Fogo 22%, Água 10%, Neutro 25%"
+ },
+ "korriandre": {
+  "aliases": [
+   "Korriandre",
+   "Korriander"
+  ],
+  "drops": [
+   "Pé do Korriandre",
+   "Olho do Korriandre",
+   "Chave do Covil do Korriandre",
+   "Resina vegetal"
+  ],
+  "nivel": "180",
+  "nome": "Korriandre",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2968-korriander ; https://papycha.fr/antre-du-korriandre/",
+  "onde": "Covil do Korriandre, Floresta Petrificada, Frigost (coordenada não verificada nesta frente)",
+  "resistencias": "Terra 9%, Ar 17%, Fogo 15%, Água 5%, Neutro 45%"
+ },
+ "kralamoure-gigante": {
+  "aliases": [
+   "Kralamoure Géant",
+   "Giant Kralove"
+  ],
+  "drops": [
+   "Familiar Yakitako (aparência)",
+   "Chave do Covil do Kralamoure Gigante",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "180",
+  "nome": "Kralamoure Gigante",
+  "nota": "fonte: https://papycha.fr/antre-du-kralamoure-geant/ ; https://papycha.fr/succes-la-tornade-des-donjons/",
+  "onde": "Covil do Kralamoure Gigante, Turfeira Nauseabunda, Ilha de Otomaï, entrada [-60,-8]; aberto só do dia 1 ao 7 de cada mês",
+  "resistencias": "900% em cada elemento (invulnerável até a mecânica dos tentáculos)"
+ },
+ "minotot": {
+  "aliases": [
+   "Minotot"
+  ],
+  "drops": [
+   "Etmoide do Minotot",
+   "Lã do Minotot",
+   "Chave da Sala do Minotot"
+  ],
+  "nivel": "160",
+  "nome": "Minotot",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/827-minotot ; https://papycha.fr/donjons/",
+  "onde": "Sala do Minotot, Ilha de Otomaï (coordenada não verificada nesta frente)",
+  "resistencias": "Terra 35%, Fogo 35%, Neutro 35%, Ar -5%, Água -5%"
+ },
+ "missiz-frizz": {
+  "aliases": [
+   "Missiz Frizz",
+   "Missiz Freezz"
+  ],
+  "drops": [
+   "Cueca da Missiz Frizz",
+   "Pelo da axila da Missiz Frizz",
+   "Chave da Forja Fria da Missiz Frizz"
+  ],
+  "nivel": "200 (calabouço; chefe 220 no bestiário oficial)",
+  "nome": "Missiz Frizz",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3391-missiz-freezz ; https://papycha.fr/forgefroide-de-missiz-frizz/",
+  "onde": "Forja Fria da Missiz Frizz, Frigost 3, entrada [-70,-81] (exige acesso a Frigost 3)",
+  "resistencias": "Terra 27%, Ar 25%, Fogo 16%, Água 21%, Neutro 14%"
+ },
+ "nagate": {
+  "aliases": [
+   "Nagate",
+   "Dame des Eaux",
+   "Lady of the Water"
+  ],
+  "drops": [
+   "Coroa da Nagate",
+   "Pato de borracha da Nagate",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "170",
+  "nome": "Nagate",
+  "nota": "fonte: https://papycha.fr/valee-de-la-dame-des-eaux/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/resources/16197-nagate-essence",
+  "onde": "Vale da Dama das Águas, Akwadala, Ilha de Pandala (coordenada não verificada)",
+  "resistencias": "Neutro 20%, Terra 31%, Fogo 20%, Água 35%, Ar 20%"
+ },
+ "nileza": {
+  "aliases": [
+   "Nileza"
+  ],
+  "drops": [
+   "Chave do Laboratório da Nileza",
+   "recursos da chefe — confere no jogo"
+  ],
+  "nivel": "200 (calabouço; chefe 220 no bestiário oficial)",
+  "nome": "Nileza",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3397-nileza ; https://papycha.fr/quete-le-givre-des-revelations/",
+  "onde": "Laboratório da Nileza, Jardins de Inverno, Frigost 3, entrada [-61,-74]",
+  "resistencias": "Terra 15%, Ar 25%, Fogo 16%, Água 32%, Neutro 14%"
+ },
+ "obsidiantre": {
+  "aliases": [
+   "Obsidiantre",
+   "Obsidemon"
+  ],
+  "drops": [
+   "Vértebra do Obsidiantre",
+   "Escória do Obsidiantre",
+   "Chave do Hipogeu do Obsidiantre"
+  ],
+  "nivel": "160",
+  "nome": "Obsidiantre",
+  "nota": "fonte: https://papycha.fr/lhypogee-de-lobsidiantre/ ; https://papycha.fr/donjons/",
+  "onde": "Hipogeu do Obsidiantre, Lágrimas de Ouronigride, Frigost, entrada [-71,-83]",
+  "resistencias": "Neutro 25%, Terra 23%, Fogo 27%, Água 21%, Ar 26% (começa invulnerável)"
+ },
+ "ougah": {
+  "aliases": [
+   "Ougah",
+   "Ougaa"
+  ],
+  "drops": [
+   "Olho do Ougah",
+   "Fragmento de Ougaat",
+   "Chave do Calabouço Fungus"
+  ],
+  "nivel": "180",
+  "nome": "Ougah",
+  "nota": "fonte: https://papycha.fr/donjon-fungus/ ; https://papycha.fr/succes-la-tornade-des-donjons/",
+  "onde": "Calabouço Fungus, Caverna dos Fungus, entrada [-14,33]",
+  "resistencias": "Neutro 18%, Terra 13%, Fogo 11%, Água 35%, Ar 18%"
+ },
+ "pai-fwetar": {
+  "aliases": [
+   "Père Fwetar",
+   "Father Whupper",
+   "Papa Nowel"
+  ],
+  "drops": [
+   "Chave da Casa do Papa Nowel",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "180",
+  "nome": "Pai Fwetar",
+  "nota": "fonte: https://papycha.fr/la-maison-du-papa-nowel/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/professions/65-bricoleur?page=9",
+  "onde": "Casa do Papa Nowel, Taiga de Nowel (evento de Nowel; coordenada não verificada)",
+  "resistencias": "Neutro -2%, Terra -2%, Fogo 30%, Água 30%, Ar 30%"
+ },
+ "rei-skaille": {
+  "aliases": [
+   "Roi Skaille",
+   "Scale King"
+  ],
+  "drops": [
+   "Chave da Pirâmide do Rei Skaille",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "170",
+  "nome": "Rei Skaille",
+  "nota": "fonte: https://papycha.fr/pyramide-du-roi-skaille/ ; https://papycha.fr/succes-la-tornade-des-donjons/",
+  "onde": "Pirâmide do Rei Skaille, Cidade de Orado, entrada [-73,-10]",
+  "resistencias": "Neutro 10%, Terra 10%, Fogo 7%, Água 21%, Ar -8%"
+ },
+ "sylargh": {
+  "aliases": [
+   "Sylargh"
+  ],
+  "drops": [
+   "Lã do Sylargh",
+   "Incisivo do Sylargh",
+   "Chave do Transportador do Sylargh"
+  ],
+  "nivel": "200 (calabouço)",
+  "nome": "Sylargh",
+  "nota": "fonte: https://papycha.fr/transporteur-de-sylargh/ ; https://papycha.fr/quete-le-tour-de-guet/",
+  "onde": "Transportador do Sylargh, Frigost 3, entrada [-53,-84] (exige acesso a Frigost 3)",
+  "resistencias": "Neutro 14%, Terra 27%, Fogo 16%, Água 22%, Ar 12% (começa invulnerável; ressuscita monstros como zumbis)"
+ },
+ "tanukoui-san": {
+  "aliases": [
+   "Tanukouï San"
+  ],
+  "drops": [
+   "Pincel do Tanukouï San",
+   "Testículos do Tanukouï San",
+   "Chave do Ateliê do Tanukouï San"
+  ],
+  "nivel": "180",
+  "nome": "Tanukouï San",
+  "nota": "fonte: https://papycha.fr/donjon-tanukoui-san/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/resources/16199-tanukoui-san-essence",
+  "onde": "Ateliê do Tanukouï San, Terrdala, Ilha de Pandala (coordenada não verificada)",
+  "resistencias": "Neutro 14%, Terra 28%, Fogo 7%, Água -8%, Ar 5%"
+ },
+ "tengu-givrefoux": {
+  "aliases": [
+   "Tengu Givrefoux",
+   "Tengu Snowfoux"
+  ],
+  "drops": [
+   "Couro do Tengu Givrefoux",
+   "Lã do Tengu Givrefoux",
+   "Chave da Toca dos Givrefoux"
+  ],
+  "nivel": "170",
+  "nome": "Tengu Givrefoux",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2967-tengu-snowfoux ; https://papycha.fr/donjons/",
+  "onde": "Toca dos Givrefoux, Crevasse Perge, Frigost (coordenada não verificada)",
+  "resistencias": "Terra 13%, Ar 21%, Fogo 19%, Água 28%, Neutro 33%"
+ },
+ "ulkhan": {
+  "aliases": [
+   "Ul'Khan",
+   "Ul'khan"
+  ],
+  "drops": [
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "200",
+  "nome": "Ul'Khan",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3647-ul-khan ; https://papycha.fr/donjons/",
+  "onde": "Chefe especial da Ilha da Ascensão (conteúdo em trio nível 100-200; também listado como calabouço nível 200 no índice do Papycha)",
+  "resistencias": "Terra 14%, Ar 35%, Fogo -13%, Água 11%, Neutro 8%"
+ },
+ "zombruto": {
+  "aliases": [
+   "Zombrute"
+  ],
+  "drops": [
+   "Chave da Capela Inundada",
+   "recursos do chefe — confere no jogo"
+  ],
+  "nivel": "160",
+  "nome": "Zombruto",
+  "nota": "fonte: https://papycha.fr/la-chapelle-inondee/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/professions/65-bricoleur?page=9",
+  "onde": "Capela Inundada, Cemitério de Bonta (coordenada não verificada)",
+  "resistencias": "Neutro 8%, Terra -5%, Fogo 11%, Água 40%, Ar -12%"
+ },
+ "javali": {
+  "aliases": [
+   "Boar",
+   "Sanglier"
+  ],
+  "drops": [
+   "Couro de Javali",
+   "Bolota",
+   "Carne Salgada (condicional)",
+   "Lombo de Porco (Caçador, condicional)"
+  ],
+  "nivel": "20-28",
+  "nome": "Javali",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/104-jabali",
+  "onde": "Floresta de Amakna, Beira da Floresta Maléfica e Milicluster, mundo aberto",
+  "resistencias": "confere no jogo (fonte só expôs Terra 5% a 9%)"
+ },
+ "pio-azul": {
+  "aliases": [
+   "Blue Piwi",
+   "Piou Bleu",
+   "Piwi Azul"
+  ],
+  "drops": [
+   "Pena de Pio Azul",
+   "Cereja",
+   "Semente de Gergelim",
+   "Sementinha de Gergelim (condicional)"
+  ],
+  "nivel": "20-28",
+  "nome": "Pio Azul",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/491-pio-azul",
+  "onde": "Arredores de Astrub (Astrub Suburbs), mundo aberto",
+  "resistencias": "Terra 0%, Ar 0%, Fogo -10% a -2%, Água 14% a 30%, Neutro 0% — fraco a Fogo"
+ },
+ "larva-azul": {
+  "aliases": [
+   "Blue Larva",
+   "Larve Bleue"
+  ],
+  "drops": [
+   "Pele de Larva Azul",
+   "Carne de Larva (Caçador, condicional)",
+   "Larva Esmagada (condicional)"
+  ],
+  "nivel": "29-37",
+  "nome": "Larva Azul",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/31-blue-larva",
+  "onde": "Porto de Madrestam, Floresta de Amakna, Beira da Floresta Maléfica e Campo, mundo aberto",
+  "resistencias": "Terra 6% a 10%, Ar -9% a -5%, Fogo 6% a 10%, Água -9% a -5%, Neutro 1% a 5% — fraca a Ar/Água"
+ },
+ "chafer": {
+  "aliases": [
+   "Chafer"
+  ],
+  "drops": [
+   "Crânio de Chafer",
+   "Cebola",
+   "Osso de Chafer"
+  ],
+  "nivel": "32-40",
+  "nome": "Chafer",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/54-chafer",
+  "onde": "Cemitério, mundo aberto (grupos de Chafers também nos cemitérios de Bonta/Brakmar segundo o Papycha)",
+  "resistencias": "Terra -10%, Ar 5%, Fogo 10%, Água 0%, Neutro 0% — fraco a Terra"
+ },
+ "tofu": {
+  "aliases": [
+   "Tofu"
+  ],
+  "drops": [
+   "Cereja",
+   "Ovo de Tofu",
+   "Pena de Tofu",
+   "Carne de Ave (Caçador, condicional)",
+   "Filé de Tofu (condicional)"
+  ],
+  "nivel": "36-40",
+  "nome": "Tofu",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/98-tofu",
+  "onde": "Canto dos Tofus, mundo aberto (a Casa dos Tofus é calabouço)",
+  "resistencias": "confere no jogo"
+ },
+ "abraknia": {
+  "aliases": [
+   "Treechnid",
+   "Abraknyde"
+  ],
+  "drops": [
+   "Resina de Planta",
+   "Seiva de Abraknia",
+   "Raiz de Abraknia"
+  ],
+  "nivel": "38-50",
+  "nome": "Abraknia",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/47-treechnid",
+  "onde": "Floresta de Amakna, Beira da Floresta Maléfica e Beira da Floresta das Abraknias, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "tiwabbit": {
+  "aliases": [
+   "Tiwabbit"
+  ],
+  "drops": [
+   "Orelhas de Tiwabbit",
+   "Cenoura (Cawwot)",
+   "Dente de Wabbit",
+   "Perna de Wabbit (Caçador, condicional)"
+  ],
+  "nivel": "41-49",
+  "nome": "Tiwabbit",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/96-tiwabbit",
+  "onde": "Ilha dos Wabbits (Ilha Cenoura / Cawwot Island), mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "crocodilo": {
+  "aliases": [
+   "Crocodyl",
+   "Crocodaille"
+  ],
+  "drops": [
+   "Pele de Crocodilo",
+   "Escama de Crocodilo",
+   "Água",
+   "Carne de Crocodilo (Caçador, condicional)"
+  ],
+  "nivel": "42-50",
+  "nome": "Crocodilo",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/261-crocodyl",
+  "onde": "Pântano, Pântanos Nauseabundos e Pântanos sem Fundo, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "bwork": {
+  "aliases": [
+   "Bwork"
+  ],
+  "drops": [
+   "Cerveja Bwork",
+   "Cápsula Explosiva",
+   "Couro Roxo de Bwork",
+   "Medida de Sal",
+   "Noz",
+   "Focinho (Caçador, condicional)"
+  ],
+  "nivel": "44-56",
+  "nome": "Bwork",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/876-bwork",
+  "onde": "Acampamento Bwork e Aldeia Bwork, mundo aberto (também aparece no calabouço Bwork)",
+  "resistencias": "Terra 2% a 10%, Ar 0%, Fogo 5% a 13%, Água -20% a -4%, Neutro 1% a 9% — fraco a Água"
+ },
+ "wabbit-preto": {
+  "aliases": [
+   "Black Wabbit",
+   "Wabbit Noir"
+  ],
+  "drops": [
+   "Pata de Wabbit Preto",
+   "Dente de Wabbit",
+   "Perna de Wabbit ** (Caçador, condicional)"
+  ],
+  "nivel": "46-54",
+  "nome": "Wabbit Preto",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/65-black-wabbit",
+  "onde": "Ilha da Coroa e Ilha dos Wabbits (Ilha Cenoura), mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "coralator": {
+  "aliases": [
+   "Coralator",
+   "Corailleur"
+  ],
+  "drops": [
+   "Madrepérola Bruta",
+   "Cóccix de Coralator",
+   "Água"
+  ],
+  "nivel": "48-60",
+  "nome": "Coralator",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/1022-coralator",
+  "onde": "Praia de Coral, Ilha de Otomai, mundo aberto",
+  "resistencias": "Terra 17% a 33%, Ar 12% a 24%, Fogo -10% a 2%, Água -5% a 3%, Neutro 5% a 25% — mais fraco a Fogo/Água"
+ },
+ "blop-coco": {
+  "aliases": [
+   "Coco Blop",
+   "Blop Coco"
+  ],
+  "drops": [
+   "Pólen de Blop",
+   "Pedaço de Blop Coco",
+   "Flor de Blop Coco",
+   "Pétala de Blop"
+  ],
+  "nivel": "50-58",
+  "nome": "Blop Coco",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/273-coco-blop",
+  "onde": "Maciço de Cania, Estrada da Costa, Pedregal e Estrada Rochosa, mundo aberto",
+  "resistencias": "Terra -62% a -50% (fraco a Terra); resto confere no jogo"
+ },
+ "papatudinho-branco": {
+  "aliases": [
+   "White Gobbly",
+   "Boufton Blanc",
+   "Gobbly Branco"
+  ],
+  "drops": [
+   "Limão",
+   "Lã de Papatudinho Branco",
+   "Baba de Papatudo",
+   "Perna de Papatudinho (Caçador, condicional)"
+  ],
+  "nivel": "50-58",
+  "nome": "Papatudinho Branco",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/134-boufton-blanc",
+  "onde": "Floresta de Amakna, Canto dos Papatudos, Tainela e Criadouros de Papatudos do Castelo de Amakna, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "papatudo": {
+  "aliases": [
+   "Gobball",
+   "Bouftou"
+  ],
+  "drops": [
+   "Limão",
+   "Baba de Papatudo",
+   "Chifre de Papatudo",
+   "Perna de Papatudo ** (Caçador, condicional)"
+  ],
+  "nivel": "51-55",
+  "nome": "Papatudo",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/101-jalato",
+  "onde": "Floresta de Amakna, Canto dos Papatudos, Criadouros de Papatudos do Castelo de Amakna e Tainela, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "kanniboul-jav": {
+  "aliases": [
+   "Kanniball Jav",
+   "Kanniboul Jav"
+  ],
+  "drops": [
+   "Citronana",
+   "Boneco Vodu Jav",
+   "Água",
+   "Máscara Azul (condicional)"
+  ],
+  "nivel": "53-61",
+  "nome": "Kanniboul Jav",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/213-kanniball-jav",
+  "onde": "Caminho para Moon, Ilha da Lua (Moon), mundo aberto",
+  "resistencias": "Terra 0%, Ar 0%, Fogo 0%, Água 50%, Neutro 12% a 20% — evita Água"
+ },
+ "craqueleur-planicies": {
+  "aliases": [
+   "Plain Crackler",
+   "Craqueleur des Plaines"
+  ],
+  "drops": [
+   "Fragmento de Pedra Pontuda",
+   "Pedras preciosas (rubi/safira/cristal/esmeralda/diamante)",
+   "Sílex (Flint)"
+  ],
+  "nivel": "59-71",
+  "nome": "Craqueleur das Planícies",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/293-plain-crackler",
+  "onde": "Pedregal e Montanha Baixa dos Craqueleurs, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "kaniger": {
+  "aliases": [
+   "Kaniger"
+  ],
+  "drops": [
+   "Orelha de Kaniger",
+   "Medida de Sal",
+   "Fibra de Linho",
+   "Carne de Kaniger (Caçador, condicional)",
+   "Focinho ** (Caçador, condicional)"
+  ],
+  "nivel": "62-70",
+  "nome": "Kaniger",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/287-kanugro",
+  "onde": "Campos de Cania, mundo aberto",
+  "resistencias": "Terra -13% a -10%, Ar -15% a -12%, Fogo 2% a 5%, Água 18% a 21% — fraco a Terra/Ar; Neutro confere no jogo"
+ },
+ "abraknia-sombria": {
+  "aliases": [
+   "Dark Treechnid",
+   "Abraknyde Sombre"
+  ],
+  "drops": [
+   "Resina de Planta",
+   "Raiz de Abraknia Sombria",
+   "Madeira Enfeitiçada"
+  ],
+  "nivel": "78-90",
+  "nome": "Abraknia Sombria",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/253-dark-treechnid",
+  "onde": "Floresta das Abraknias, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "kaniger-maduro": {
+  "aliases": [
+   "Mature Kaniger",
+   "Kaniger Mature"
+  ],
+  "drops": [
+   "Pelo de Kaniger",
+   "Carne de Kaniger (Caçador, condicional)",
+   "Focinho ** (Caçador, condicional)"
+  ],
+  "nivel": "91-99",
+  "nome": "Kaniger Maduro",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3824-mature-kaniger",
+  "onde": "Bosque de Eltneg e Estrada para Brakmar, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "koalak-guerreiro": {
+  "aliases": [
+   "Koalak Warrior",
+   "Koalak Guerrier"
+  ],
+  "drops": [
+   "Saco de Cerejas",
+   "Pelos de Koalak Guerreiro",
+   "Crânio de Aventureiro",
+   "Flor de Kaliptus",
+   "Folha de Kaliptus",
+   "Cereja",
+   "Carne de Koalak (Caçador, condicional)"
+  ],
+  "nivel": "100-112",
+  "nome": "Koalak Guerreiro",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/749-koalak-warrior",
+  "onde": "Vale da Agonia, Montanha dos Koalaks, mundo aberto",
+  "resistencias": "Terra 10% a 18%; resto confere no jogo"
+ },
+ "koalak-selvagem": {
+  "aliases": [
+   "Wild Koalak",
+   "Koalak Sauvage"
+  ],
+  "drops": [
+   "Saco de Cerejas",
+   "Cachecol de Koalak Selvagem",
+   "Crânio de Aventureiro",
+   "Flor de Kaliptus",
+   "Folha de Kaliptus",
+   "Cereja",
+   "Carne de Koalak (Caçador, condicional)"
+  ],
+  "nivel": "104-116",
+  "nome": "Koalak Selvagem",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/756-wild-koalak",
+  "onde": "Vale da Agonia, Montanha dos Koalaks, mundo aberto",
+  "resistencias": "Terra 10% a 14%; resto confere no jogo"
+ },
+ "timansot": {
+  "aliases": [
+   "Pingwinkle",
+   "Timansot"
+  ],
+  "drops": [
+   "Óleo de Mansot",
+   "Pena de Timansot",
+   "Carne de Mansot (Caçador, condicional)",
+   "Gordura de Mansot (condicional)"
+  ],
+  "nivel": "111-119",
+  "nome": "Timansot",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2849-pingwinkle",
+  "onde": "Lago Gelado, Frigost, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "minokid": {
+  "aliases": [
+   "Minokid"
+  ],
+  "drops": [
+   "Larva de Água",
+   "Saco de Folhas de Couve",
+   "Cabelo de Minokid"
+  ],
+  "nivel": "120-128",
+  "nome": "Minokid",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/668-minokid",
+  "onde": "Ilha do Minotoror, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "mamansot": {
+  "aliases": [
+   "Mama Pingwin",
+   "Mamansot"
+  ],
+  "drops": [
+   "Penugem de Mamansot",
+   "Óleo de Mansot",
+   "Carne de Mansot (Caçador, condicional)",
+   "Gordura de Mansot (condicional)"
+  ],
+  "nivel": "122-134",
+  "nome": "Mamansot",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2857-mama-pingwin",
+  "onde": "Lago Gelado, Frigost, mundo aberto",
+  "resistencias": "Terra 10% a 14%, Ar 31% a 35%; resto confere no jogo"
+ },
+ "alyeena": {
+  "aliases": [
+   "Alyeena"
+  ],
+  "drops": [
+   "Pele de Kanig",
+   "Cabelo de Alyeena",
+   "Saco de Sal",
+   "Medida de Sal",
+   "Carne de Kaniger ** (Caçador, condicional)"
+  ],
+  "nivel": "128-136",
+  "nome": "Alyeena",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3786-alyeena",
+  "onde": "Território Kanig, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "mabwork": {
+  "aliases": [
+   "Mabwork"
+  ],
+  "drops": [
+   "Bota Bwork Gasta",
+   "Orelha de Mabwork",
+   "Barril de Água Potável",
+   "Água",
+   "Focinho *** (Caçador, condicional)"
+  ],
+  "nivel": "139-147",
+  "nome": "Mabwork",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3758-mabwork",
+  "onde": "Posto Avançado Bwork, mundo aberto",
+  "resistencias": "Terra 31% a 35%, Ar -9% a -5%, Fogo -24% a -20%, Água 21% a 25%, Neutro 11% a 15% — fraco a Fogo/Ar"
+ },
+ "givrefoux-maho": {
+  "aliases": [
+   "Maho Snowfoux",
+   "Maho Givrefoux"
+  ],
+  "drops": [
+   "Saco de Cerejas",
+   "Lã de Givrefoux Maho",
+   "Pele de Givrefoux Intacta (condicional)"
+  ],
+  "nivel": "160-168",
+  "nome": "Givrefoux Maho",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2889-maho-gelifux",
+  "onde": "Garganta de Asparah, Aldeia Soterrada e Cavernas dos Givrefoux, Frigost, mundo aberto",
+  "resistencias": "confere no jogo"
+ },
+ "crocodilo-penas-orado": {
+  "aliases": [
+   "Feathodyl"
+  ],
+  "drops": [
+   "Pena de Feathodyl",
+   "Escama Escamosa",
+   "Barril de Água Potável",
+   "Melancia",
+   "Água",
+   "Carne de Crocodilo ** (Caçador, condicional)"
+  ],
+  "nivel": "162-170",
+  "nome": "Crocodilo de Penas de Orado",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/3669-cocopete",
+  "onde": "Cidade de Orado, mundo aberto",
+  "resistencias": "Terra 22%, Ar 14%, Fogo -28%, Água 13%, Neutro 19% — fraco a Fogo"
+ },
+ "bwork-elemental-terra": {
+  "aliases": [
+   "Elemental Earth Bwork",
+   "Bwork Élémentaire de Terre"
+  ],
+  "drops": [
+   "Saco de Sal",
+   "Couro Roxo de Bwork",
+   "Focinho *** (Caçador, condicional; confere no jogo)"
+  ],
+  "nivel": "171-180",
+  "nome": "Bwork Elemental de Terra",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/487-elemental-earth-bwork",
+  "onde": "Gisgoul, a Aldeia Devastada, mundo aberto",
+  "resistencias": "Terra 200%, Ar -19% a -15%, Fogo 20% a 28%, Água 10% a 18%, Neutro 20% a 28% — não bate Terra, fraco a Ar"
+ },
+ "glourson-vespal": {
+  "aliases": [
+   "Vespal Bearbarian",
+   "Glourson Vespal"
+  ],
+  "drops": [
+   "Saco de Cebolas",
+   "recursos de Glourson de nível alto (confere no bestiário em jogo)"
+  ],
+  "nivel": "188-196",
+  "nome": "Glourson Vespal",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/encyclopedia/monsters/2863-vespal-bearbarian",
+  "onde": "Colmeia dos Gloursons e Monte Scauldron, Frigost, mundo aberto",
+  "resistencias": "confere no jogo"
+ }
+}

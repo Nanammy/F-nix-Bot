@@ -3,6 +3,10 @@ const profissoes = require('../data/profissoes.json');
 const calaboucos = require('../data/calaboucos.json');
 const missoes = require('../data/missoes.json');
 const rotas = require('../data/rotas.json');
+const monstros = require('../data/monstros.json');
+const sets = require('../data/sets.json');
+const classes = require('../data/classes.json');
+const montarias = require('../data/montarias.json');
 const { almanax } = require('./almanax');
 const { definirAviso, avisoLigado } = require('./aviso-almanax');
 const { tratarMidia } = require('./midia');
@@ -314,6 +318,53 @@ function fmtMenuCalaboucos() {
   return r;
 }
 
+function fmtMonstro(m) {
+  let r = `👹 *${m.nome}* — nível ${m.nivel}\n📍 Onde: ${m.onde}`;
+  if (m.resistencias) r += `\n🛡️ Resistências: ${m.resistencias}`;
+  if (m.drops && m.drops.length) r += `\n🎁 Drops: ${m.drops.join(', ')}`;
+  if (m.nota) r += `\n_${m.nota}_`;
+  return r;
+}
+
+function fmtSets(nivel) {
+  const n = parseInt(nivel, 10);
+  if (!n) return 'Uso: /set <nível> — ex.: /set 150';
+  const faixa = sets.faixas.find((f) => n >= f.de && n <= f.ate) || sets.faixas[sets.faixas.length - 1];
+  let r = `🎽 *Sets nível ${n}* (${faixa.de}–${faixa.ate})\n`;
+  for (const st of faixa.sets) {
+    r += `\n• *${st.nome}* (nv.${st.nivel}) — ${st.foco}`;
+    if (st.pecas) r += `\n  Peças: ${st.pecas}`;
+    if (st.onde) r += `\n  Onde: ${st.onde}`;
+  }
+  r += `\n_Confere preço no HdV do teu servidor._`;
+  return r;
+}
+
+function fmtClasse(c) {
+  let r = `⚔️ *${c.nome}*\n${c.papel}`;
+  for (const cam of c.caminhos || []) {
+    r += `\n\n🔸 *${cam.elemento}* — ${cam.descricao}`;
+    if (cam.feiticos && cam.feiticos.length) r += `\n` + cam.feiticos.map((f) => `• ${f}`).join('\n');
+  }
+  if (c.dica) r += `\n\n💡 ${c.dica}`;
+  return r;
+}
+
+function fmtMontarias() {
+  let r = `🐉 *Montarias do Touch*\n`;
+  for (const m of montarias.montarias || []) {
+    r += `\n• *${m.nome}* — ${m.bonus}`;
+    if (m.como) r += `\n  ${m.como}`;
+  }
+  if (montarias.criacao && montarias.criacao.length) {
+    r += `\n\n🏡 *Criação:*\n` + montarias.criacao.map((p, i) => `${i + 1}. ${p}`).join('\n');
+  }
+  if (montarias.dicas && montarias.dicas.length) {
+    r += `\n\n💡 *Dicas:*\n` + montarias.dicas.map((d) => `• ${d}`).join('\n');
+  }
+  return r;
+}
+
 function fmtRota(nivel) {
   const n = parseInt(nivel, 10);
   if (!n) return 'Uso: /rota <nível> — ex.: /rota 120';
@@ -368,6 +419,18 @@ async function responder(texto) {
     case 'menujogos': return SUBMENUS.menujogos;
     case 'ajuda': case 'help': return AJUDA;
     case 'almanax': return fmtAlmanax(norm(resto).startsWith('amanha'));
+    case 'monstro': case 'monstros': {
+      if (!resto.trim()) return `👹 Tenho ${Object.keys(monstros).length} monstros. Uso: */monstro <nome>* — ex.: /monstro skeunk`;
+      const m = buscar(monstros, resto);
+      return m ? fmtMonstro(m) : `Não achei esse monstro. Tenta outro nome, ex.: /monstro minotot`;
+    }
+    case 'sets': case 'conjunto': case 'conjuntos': return fmtSets(resto);
+    case 'classe': case 'classes': {
+      if (!resto.trim()) return `⚔️ *Classes do Touch:* ${Object.values(classes).map((c) => c.nome).join(', ')}\nDetalhe: */classe <nome>*`;
+      const c = buscar(classes, resto);
+      return c ? fmtClasse(c) : `Não achei essa classe. As 16 do Touch: ${Object.values(classes).map((x) => x.nome).join(', ')}`;
+    }
+    case 'montaria': case 'montarias': case 'dragoperu': return fmtMontarias();
     case 'evento': case 'eventos': return EVENTOS;
     case 'profissoes': return `🛠️ *Profissões*\n${lista(profissoes)}\n\nDetalhe: /profissao <nome>`;
     case 'profissao': {

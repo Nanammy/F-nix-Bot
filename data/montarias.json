@@ -1,0 +1,114 @@
+{
+ "montarias": [
+  {
+   "nome": "Dragoperu Amêndoa (geração 1)",
+   "bonus": "Nv.100 da montaria: +2 Invocações, 1500 Iniciativa",
+   "como": "Capturável selvagem no Território dos Dragoperus Selvagens (Montanha dos Koalaks, zaap Vila dos Criadores [-16,1]); maturidade máx. 1000, gestação 48h"
+  },
+  {
+   "nome": "Dragoperu Ruivo (geração 1)",
+   "bonus": "Nv.100: 400 Vitalidade",
+   "como": "Capturável selvagem (mesma zona); maturidade 1000, gestação 48h"
+  },
+  {
+   "nome": "Dragoperu Dourado (geração 1, raro)",
+   "bonus": "Nv.100: 100 Vitalidade, 8% Golpes Críticos",
+   "como": "Capturável selvagem, bem raro na zona; exceção: maturidade 10000 e aprendizado lento, gestação 48h"
+  },
+  {
+   "nome": "Dragoperu Ébano (geração 3)",
+   "bonus": "Nv.100: ~80 Agilidade, 100 Vitalidade (confere no jogo)",
+   "como": "Cruza Amêndoa e Dourado x Dourado e Ruivo; maturidade 3000, gestação 72h"
+  },
+  {
+   "nome": "Dragoperu Índigo (geração 3)",
+   "bonus": "Nv.100: 80 Sorte, 100 Vitalidade",
+   "como": "Cruza Amêndoa e Dourado x Amêndoa e Ruivo; maturidade 3000, gestação 72h"
+  },
+  {
+   "nome": "Dragoperu Púrpura (geração 5)",
+   "bonus": "Nv.100: 80 Força, 100 Vitalidade",
+   "como": "Cruza Amêndoa e Ruivo x Ébano e Índigo; maturidade 5000, gestação 96h"
+  },
+  {
+   "nome": "Dragoperu Orquídea (geração 5)",
+   "bonus": "Inteligência + Vitalidade (valor exato confere no jogo; bicolor Orquídea e Ruivo nv.100: 60 Inteligência, 200 Vitalidade)",
+   "como": "Cruza de geração 5 (confere os pais na enciclopédia do jogo); maturidade 5000, gestação 96h"
+  },
+  {
+   "nome": "Dragoperu Marfim (geração 7)",
+   "bonus": "Nv.100: 70 Potência, 100 Vitalidade",
+   "como": "Cruza Índigo e Púrpura x Orquídea e Púrpura; maturidade 7000, gestação 120h"
+  },
+  {
+   "nome": "Dragoperu Turquesa (geração 7)",
+   "bonus": "Nv.100: 80 Prospecção, 100 Vitalidade",
+   "como": "Cruza Ébano e Orquídea x Orquídea e Púrpura; maturidade 7000, gestação 120h"
+  },
+  {
+   "nome": "Dragoperu Ameixa (geração 9)",
+   "bonus": "Nv.100: +2 Alcance, 250 Vitalidade",
+   "como": "Cruza Marfim e Turquesa x Turquesa e Orquídea; maturidade 9000, gestação 144h"
+  },
+  {
+   "nome": "Dragoperu Esmeralda (geração 9)",
+   "bonus": "Nv.100: +1 PM, 250 Vitalidade",
+   "como": "Cruza de geração 9 (confere os pais no jogo); maturidade 9000, gestação 144h"
+  },
+  {
+   "nome": "Dragoperu Esmeralda e Ruivo (geração 10)",
+   "bonus": "Nv.100: +1 PM, 400 Vitalidade — o mais usado em build",
+   "como": "Cruza Esmeralda x Ruivo; maturidade 10000, gestação 156h"
+  },
+  {
+   "nome": "Dragoperu Ameixa e Ruivo (geração 10)",
+   "bonus": "Nv.100: +1 Alcance, 400 Vitalidade",
+   "como": "Cruza Ameixa x Ruivo; maturidade 10000, gestação 156h"
+  },
+  {
+   "nome": "Dragoperu Ameixa e Esmeralda (geração 10)",
+   "bonus": "Nv.100: +1 Alcance, +1 PM, 250 Vitalidade",
+   "como": "Cruza Ameixa x Esmeralda; maturidade 10000, gestação 156h"
+  },
+  {
+   "nome": "Dragoperu com Armadura (especial)",
+   "bonus": "Nv.100: 5% resistência a cada elemento (Ar, Água, Fogo, Terra, Neutro), 70 Potência",
+   "como": "Não reproduz; obtenção rara (jogo de Lowe segundo a enciclopédia oficial; confere no jogo). Existe também o Emplumado, especial"
+  },
+  {
+   "nome": "Montiliers (mascotes montáveis)",
+   "bonus": "Variam por mascote; ocupam o lugar de mascote/montaria (não soma com Dragoperu)",
+   "como": "Categoria separada no Touch (guia Papycha): devoradores de alma ou sem comida, já montados; obtenção por missão/sucesso/loja conforme o mascote"
+  },
+  {
+   "nome": "Seemyool / Rhineetle (Muldo/Volkorne)",
+   "bonus": "NÃO existem no Dofus Touch — são do Dofus PC/3",
+   "como": "Nenhuma fonte Touch (Papycha, enciclopédia oficial) lista essas famílias; no Touch a montaria de criação é só o Dragoperu"
+  }
+ ],
+ "criacao": [
+  "Personagem nível 60+ pra montar; a montaria sobe de nível com XP do cavaleiro (20% base, dá pra doar até 90%; feitiço Domar Montaria dá +25% de XP pra ela)",
+  "Pegar o feitiço Domar Montaria no fim da Caverna do Koulosse, trocando 50 flores + 50 folhas de Kaliptus com o NPC",
+  "Comprar/fabricar Rede de Captura (Fabricante de Chaves nv.20+; NPC em [-17,0] confere no jogo), equipar como arma e NÃO estar com Dragoperu equipado",
+  "Capturar Amêndoa/Ruivo/Dourado selvagens no Território dos Dragoperus Selvagens (zaap Vila dos Criadores [-16,1]): lançar o feitiço e matar o último em até 4 turnos; chance ~10% por Dragoperu por pessoa",
+  "Dragoperu selvagem nunca é montável: só reproduz uma vez e vai embora (macho após cruzar, fêmea após parir). Filhotes nascem domésticos e montáveis",
+  "Cercados: públicos grátis em Bonta e Brakmar (5 vagas, itens fracos/longe, lento); privados são de guilda (líder compra, número limitado no mundo, itens de criação fabricados por Fabricante de Chaves)",
+  "Itens de cercado: Bebedouro sobe Maturidade, Comedouro sobe Energia, Dragofesse (chicote) sobe Amor, Foudroyeur (eletrocutador) sobe Resistência/Endurance, Caresseur (acariciador) sobe Serenidade, Baffeur (batedor) sobe Agressividade — nomes PT confere no jogo. Quanto maior a resistência/durabilidade do item, mais rápido aprende",
+  "Serenidade (equilíbrio -10000 a +10000) manda no que sobe: agressivo (-10000 a -2000) só Resistência; equilibrado (-2000 a +2000) Maturidade e Amor/Resistência conforme o sinal; sereno (+2000 a +10000) só Amor; em 0 só Maturidade. Macho tende a agressivo, fêmea a serena",
+  "Fértil = Maturidade no máximo + Amor 7500+ + Resistência 7500+ + nível 5 (selvagem dispensa nível). Montável = Maturidade no máximo (círculo azul cheio)",
+  "Cruzar: macho e fêmea férteis na mesma casa do cercado (emote pra mover); os dois perdem 7500 de Amor e Resistência. Gestação 48h (ger.1) +12h por geração até 156h (ger.10); filhotes recolher em até 7 dias",
+  "Cruzamento de raças puras: ~45% raça de cada pai, ~10% raça nova (valores empíricos da comunidade). Purificar a árvore genealógica aumenta a chance da cor desejada",
+  "Energia: perde 1 por mapa andando montado; zerou, não carrega mais. Alimentar com peixe/carne crus ou flor/folha de Kaliptus (10 de energia por item) ou Comedouro do cercado",
+  "Certificado vale 40 dias; pra renovar, passar pra montaria no cercado e voltar a certificado. Excedente vira pergaminho de característica com o Guarda Montay em [4,-6] (1 certificado = 1 pergaminho)",
+  "Capacidades raras ao nascer (~5%): Precoce (maturidade x2), Amorosa (amor x2), Resistente (resistência x2), Sábia (XP x2), Reprodutora (+1 filhote), Carregadora (pods x2), Incansável (energia x2) — nomes PT confere no jogo"
+ ],
+ "dicas": [
+  "Pra usar (sem criar): compra um Esmeralda e Ruivo nv.100 no HdV de animais, confere na ficha se é montável (maturidade cheia) e não confia só no nome do certificado",
+  "Trocar de montaria só pelo cercado; extras ficam no Estábulo sem risco de certificado vencer",
+  "Apito Saut Sifflard com Klako em [-17,0] (Vila dos Criadores) chama a montaria; nome PT confere no jogo",
+  "Criar em cercado público serve pra ocasional; Dourado e gerações altas pedem cercado de guilda com itens fortes",
+  "Quanto maior a geração, mais lenta a aprendizagem e maior a maturidade exigida: planeja dias, não horas",
+  "Cansaço (fatigue) é só pra criação e não impede montar; energia zerada impede"
+ ],
+ "nota": "Fontes Touch: Papycha guia Dragodindes págs.1-4 (papycha.fr/tuto-les-dragodindes/), enciclopédia oficial dofus-touch.com/fr/mmorpg/encyclopedie/montures/ (bônus nv.100, geração, maturidade, gestação), Papycha Familiers et Montilliers. Seemyool/Rhineetle sem nenhuma fonte Touch = conteúdo PC/3, fora. Nomes PT de itens de cercado/capacidades e alguns bônus mono (Orquídea/Esmeralda) marcados confere no jogo."
+}

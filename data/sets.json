@@ -1,0 +1,415 @@
+{
+ "faixas": [
+  {
+   "ate": 20,
+   "de": 1,
+   "sets": [
+    {
+     "foco": "Multi-elemento: Força, Inteligência, Sorte e Agilidade + danos em todos os elementos",
+     "nivel": 9,
+     "nome": "Conjunto do Jovem Aventureiro (Panoplie du Jeune Aventurier)",
+     "onde": "Craft (receitas na enciclopédia oficial do Touch; ingredientes básicos como trigo, linho e ferro). Drop de peças soltas: confere no jogo",
+     "pecas": "6 peças: capa (9), chapéu (8), anel (7), botas (7), cinto (8) e amuleto (8) do Aventureiro"
+    },
+    {
+     "foco": "Amarelo = Terra/Força, Vermelho = Fogo/Inteligência, Azul = Água/Sorte; peças começam no 18-20, completo no 23, com +1 PA",
+     "nivel": 23,
+     "nome": "Conjuntos Piou coloridos — transição (Panoplie du Piou Jaune/Rouge/Bleu)",
+     "onde": "Craft com penas do Piou da cor (Pious nos Arredores de Astrub, segundo a enciclopédia oficial do Touch)",
+     "pecas": "6 peças por cor: chapéu (18), capa (19), amuleto (20), cinto (20), sandálias (22) e anel (23)"
+    }
+   ]
+  },
+  {
+   "ate": 40,
+   "de": 20,
+   "sets": [
+    {
+     "foco": "Terra/Força + Vitalidade, +1 PA no conjunto",
+     "nivel": 23,
+     "nome": "Conjunto Piou Amarelo (Panoplie du Piou Jaune)",
+     "onde": "Craft com penas de Piou Amarelo (receitas na enciclopédia oficial do Touch)",
+     "pecas": "Chapéu, capa, amuleto, cinto, sandálias e anel do Piou Amarelo"
+    },
+    {
+     "foco": "Fogo/Inteligência + Vitalidade, +1 PA no conjunto",
+     "nivel": 23,
+     "nome": "Conjunto Piou Vermelho (Panoplie du Piou Rouge)",
+     "onde": "Craft com penas de Piou Vermelho (Pious nos Arredores de Astrub, enciclopédia oficial do Touch)",
+     "pecas": "Chapéu, capa, amuleto, cinto, sandálias e anel do Piou Vermelho"
+    },
+    {
+     "foco": "Água/Sorte + Vitalidade, +1 PA no conjunto",
+     "nivel": 23,
+     "nome": "Conjunto Piou Azul (Panoplie du Piou Bleu)",
+     "onde": "Craft com penas de Piou Azul (Pious nos Arredores de Astrub, enciclopédia oficial do Touch)",
+     "pecas": "Chapéu, capa, amuleto, cinto, sandálias e anel do Piou Azul"
+    },
+    {
+     "foco": "Multi-elemento via Potência + Vitalidade, Sabedoria e resistências fixas",
+     "nivel": 25,
+     "nome": "Conjunto do Piou Celeste (Panoplie du Piou Céleste)",
+     "onde": "Sucessos da Toca do Piou (vencer o Piou Celeste em menos de 5/7/10 turnos), segundo o Papycha",
+     "pecas": "6 peças: elmo, pingente, botas, anel, cinto e capa do Piou Celeste"
+    },
+    {
+     "foco": "Multi-elemento via Danos + Vitalidade, crítico, Alcance e Prospecção",
+     "nivel": 35,
+     "nome": "Conjunto da Agência de Turismo (Panoplie de l'Agence Touriste)",
+     "onde": "Sucessos da Toca do Ploup (vencer o Ploup Sanguin em menos de 5/7/10 turnos), segundo o Papycha",
+     "pecas": "4 peças: chapéu, escudo, capa e pá da Agência de Turismo"
+    }
+   ]
+  },
+  {
+   "ate": 60,
+   "de": 40,
+   "sets": [
+    {
+     "foco": "Terra = Força, Chamas = Inteligência, Vento = Agilidade; Gelo: confere no jogo. +1 PA, +1 PM e +2 Alcance no conjunto verificado",
+     "nivel": 42,
+     "nome": "Conjuntos Kwak elementais (Panoplie du Kwak de Terre/Flammes/Vent/Glace)",
+     "onde": "Craft (receitas com penas/garras de Kwak e Essência de Kwakwa, enciclopédia oficial do Touch); peças soltas dropam de Kwaks — taxa confere no jogo",
+     "pecas": "8 peças por elemento: mascote Bwak, chapéu, capa, espada, anel, botas, amuleto e cinto Kwak"
+    },
+    {
+     "foco": "Terra/Fogo: Força + Inteligência, Vitalidade, +1 PA e +1 invocação",
+     "nivel": 43,
+     "nome": "Conjunto do Bouftou (Panoplie du Bouftou)",
+     "onde": "Craft (receitas na enciclopédia oficial do Touch, com recursos de Bouftou)",
+     "pecas": "7 peças: coifa, capa, martelo, anel, botas, amuleto e cinto do Bouftou (peças 39-43)"
+    },
+    {
+     "foco": "Água/Sorte + Prospecção, retirada de PM e +1 Alcance",
+     "nivel": 45,
+     "nome": "Conjunto Moskito (Panoplie Moskito)",
+     "onde": "Craft (receitas na enciclopédia oficial do Touch)",
+     "pecas": "3 peças: anel Mos Kitano, chapéu Moskitogalurette e amuleto do Moskito"
+    },
+    {
+     "foco": "Multi-elemento via Potência + fuga, crítico, +1 Alcance e +1 invocação",
+     "nivel": 45,
+     "nome": "Conjunto do Tofu Celeste (Panoplie du Tofu Céleste)",
+     "onde": "Sucessos da Toca do Tofu (vencer o Tofu Celeste em menos de 5/7/10 turnos), segundo o Papycha",
+     "pecas": "6 peças: amuleto, coifa, botas, anel, capa e cinto do Tofu Celeste"
+    },
+    {
+     "foco": "Terra/Força + Vitalidade e Sabedoria",
+     "nivel": 46,
+     "nome": "Conjunto do Scarafeuille Verde (Panoplie du Scarafeuille Vert)",
+     "onde": "Craft com asas de Scarafeuille Verde (Planície/Masmorra dos Scarafeuilles, enciclopédia oficial do Touch); drop de peças soltas: confere no jogo",
+     "pecas": "4 peças: coifa (44), capa (45), anel (43) e cinto (46) Scarafeuille Verde"
+    },
+    {
+     "foco": "Reinette = Terra/Força, Griotte = Fogo/Inteligência, Indigo = Água/Sorte, Coco = Ar/Agilidade; +1 PA no conjunto",
+     "nivel": 50,
+     "nome": "Conjuntos Blop elementais (Panoplie Blop Reinette/Griotte/Indigo/Coco)",
+     "onde": "Craft (receitas pedem Essência do Blop Real da cor, enciclopédia oficial do Touch)",
+     "pecas": "4 peças por cor, todas nível 50: anel, amuleto, botas e cinto Blop da cor"
+    },
+    {
+     "foco": "Multi-elemento via Potência + Vitalidade, cura, +2 PM; Papycha recomenda completar com Gelano no 60",
+     "nivel": 55,
+     "nome": "Conjunto do Bouftou Celeste (Panoplie du Bouftou Céleste)",
+     "onde": "Sucessos da Toca do Bouftou (vencer o Bouftou Celeste em menos de 5/7/10 turnos), segundo o Papycha",
+     "pecas": "6 peças: amuleto, coifa, anel, botas, mochila e cinto do Bouftou Celeste"
+    }
+   ]
+  },
+  {
+   "ate": 80,
+   "de": 60,
+   "sets": [
+    {
+     "foco": "Inteligência + Prospecção e Vitalidade; o anel Gelano dá +1 PA sozinho",
+     "nivel": 60,
+     "nome": "Conjunto Gelax (Panoplie Gelax)",
+     "onde": "Craft com geléias e Essência de Gelée Royale (enciclopédia oficial do Touch; Papycha cita farmar nas Gelées Royales para craftar o Gelano)",
+     "pecas": "6 peças nível 60: capa, coifa, anel Gelano, botas, cinto e amuleto Gelax"
+    },
+    {
+     "foco": "Danos de empurrão + Potência, Vitalidade, +1 PM e +1 Alcance; Papycha alerta que é mais fraco que o Bouftou Celeste fora do empurrão",
+     "nivel": 65,
+     "nome": "Conjunto do Javali Celeste (Panoplie du Sanglier Céleste)",
+     "onde": "Sucessos da Toca do Javali (vencer o Sanglier Céleste em menos de 5/7/10 turnos), segundo o Papycha",
+     "pecas": "6 peças: amuleto, coifa, anel, botas, capa e cinto do Javali Celeste"
+    },
+    {
+     "foco": "confere no jogo (nível 70 confirmado na lista oficial de conjuntos do Touch; foco não verificado nesta pesquisa)",
+     "nivel": 70,
+     "nome": "Conjunto Aerdala (Panoplie Aerdala)",
+     "onde": "confere no jogo",
+     "pecas": "confere no jogo"
+    },
+    {
+     "foco": "Multi-elemento via Potência + retirada de PA/PM, crítico, +1 PA e +2 invocações",
+     "nivel": 75,
+     "nome": "Conjunto da Aranha Celeste (Panoplie de l'Arakne Céleste)",
+     "onde": "Sucessos da Toca da Aranha (vencer a Arakne Céleste em menos de 5/7/10 turnos), segundo o Papycha",
+     "pecas": "6 peças: amuleto, coifa, anel, botas, capa e cinto da Aranha Celeste"
+    },
+    {
+     "foco": "Terra/Força + Vitalidade; peças de 63 a 80, completo só no 83 (machado)",
+     "nivel": 83,
+     "nome": "Conjunto Terrdala — transição (Panoplie Terrdala)",
+     "onde": "Craft (receitas na enciclopédia oficial do Touch)",
+     "pecas": "7 peças: capa (63), cinto (72), chapéu (75), geta (76), anel (77), amuleto (80) e machado (83) Terrdala"
+    }
+   ]
+  },
+  {
+   "de": 80,
+   "ate": 100,
+   "sets": [
+    {
+     "nome": "Conjunto Blop Real Pippin (Royal Pippin Blop Set)",
+     "nivel": 80,
+     "foco": "Terra/Força, Sabedoria e crítico",
+     "pecas": "4 peças: anel, amuleto, botas e cinto Blop Real Pippin",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Blop Real Índigo (Royal Indigo Blop Set)",
+     "nivel": 80,
+     "foco": "Água/Sorte, Sabedoria e crítico",
+     "pecas": "4 peças: anel, amuleto, botas e cinto Blop Real Índigo",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Shika Ingalsse (Shika Ingalsse Set)",
+     "nivel": 80,
+     "foco": "Fogo/Inteligência com Sorte, PA/PM/alcance no bônus completo",
+     "pecas": "7 peças: amuleto, anel, cajado, botas, capa, cinto e chapéu da Shika",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Farle Ingalsse (Farle Ingalsse Set)",
+     "nivel": 80,
+     "foco": "Terra/Força com Agilidade, PA e crítico",
+     "pecas": "7 peças: amuleto, anel, cajado, botas, capa, cinto e chapéu de palha do Farle",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Wa Wobot (Wa Wobot Set)",
+     "nivel": 83,
+     "foco": "Terra/Fogo (Força/Inteligência), cura e alcance",
+     "pecas": "3 peças: coroa, capa e cinto Wa Wobot",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; ingredientes incluem essência Wa Wobot); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Blop Real Arco-Íris (Royal Rainbow Blop Set)",
+     "nivel": 90,
+     "foco": "Multi/potência, Sabedoria, cura e alcance",
+     "pecas": "4 peças: anel, amuleto, botas e cinto Blop Real Arco-Íris",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    }
+   ]
+  },
+  {
+   "de": 100,
+   "ate": 120,
+   "sets": [
+    {
+     "nome": "Conjunto Vassalo (Vassal Set)",
+     "nivel": 105,
+     "foco": "Fogo/Ar (Inteligência/Agilidade), PA e alcance no Touch",
+     "pecas": "4 peças: capa e capuz Ouassingual, Botas Kwish e amuleto Ouassulet",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Rato Negro (Black Rat Set)",
+     "nivel": 108,
+     "foco": "Ar/Agilidade, crítico, PA/PM/alcance",
+     "pecas": "7 peças: máscara, capa, adagas, colar, botas, cinto e anel do Rato Negro",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Dragão-Porco (Dragon Pig Set)",
+     "nivel": 108,
+     "foco": "Água/Ar (Sorte/Agilidade), Sabedoria, PA/PM",
+     "pecas": "6 peças no Touch: cinto Drasmuty, anel, colar, chinelos, capa e touca do Dragão-Porco",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Rato Branco (White Rat Set)",
+     "nivel": 109,
+     "foco": "Terra/Ar (Força/Agilidade) no Touch, PA/PM/alcance",
+     "pecas": "7 peças: espada, chapéu, capa, colar, luva/anel, cinto e botas do Rato Branco",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Ancestral (Ancestral Set / Panoplie Ancestrale)",
+     "nivel": 114,
+     "foco": "Água/Terra (Sorte/Força), Sabedoria, PA/PM/alcance",
+     "pecas": "6 peças: chapéu, capa, torque/amuleto, anel, protetor de tíbia/botas e cinto ancestrais",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; ingredientes incluem essência de Abraknyde Ancestral); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Doduvet (Doduvet Set)",
+     "nivel": 116,
+     "foco": "Multi Terra/Fogo/Água (Força/Inteligência/Sorte), PA e alcance",
+     "pecas": "4 peças: capa Doduveteuse, chapéu Dodukepi, cinto e botas Dodu",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    }
+   ]
+  },
+  {
+   "de": 120,
+   "ate": 140,
+   "sets": [
+    {
+     "nome": "Conjunto Mastic (Mastic Set / Panoplie Moutheuze)",
+     "nivel": 127,
+     "foco": "Água/Ar (Sorte/Agilidade), PA e dano Água/Ar",
+     "pecas": "4 peças: martelo, dois anéis e capa Mastic",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Elya Wood (Elya Wood Set)",
+     "nivel": 129,
+     "foco": "Fogo/Inteligência, cura, PA e alcance",
+     "pecas": "4 peças: varinha, aliança/anel, talismã/amuleto e capa Elya Wood",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Mastogob Real (Royal Mastogob Set / Panoplie du Royalmouth)",
+     "nivel": 130,
+     "foco": "Fogo/Água (Inteligência/Sorte), dano de colisão e PA",
+     "pecas": "4 peças: chapéu, amuleto, botas e cinto Mastogob Real",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Cerimonial do Senhor dos Ratos (Ceremonial Set)",
+     "nivel": 134,
+     "foco": "Fogo/Ar (Inteligência/Agilidade), PA/PM/alcance",
+     "pecas": "6 peças: chapéu, capa, colar, anel, cinto e botas cerimoniais do Senhor dos Ratos",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Claro (Light Set / Panoplie Claire)",
+     "nivel": 136,
+     "foco": "Terra/Ar (Força/Agilidade), PA e alcance",
+     "pecas": "4 peças: máscara, varinha, botinhas e cinto de Abrakleur claro",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    },
+    {
+     "nome": "Conjunto Zothicien (Zothician Set / Panoplie du Zothicien)",
+     "nivel": 139,
+     "foco": "Terra/Força, dano Terra e PM",
+     "pecas": "2 peças verificadas na ficha oficial: machado e capacete do Guerreiro Zoth",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo"
+    }
+   ]
+  },
+  {
+   "ate": 160,
+   "de": 140,
+   "sets": [
+    {
+     "foco": "Terra/Força, PA e alcance no bônus completo",
+     "nivel": 143,
+     "nome": "Conjunto do Meulou (Moowolf Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo",
+     "pecas": "6 peças: Amuleto Amoolet (143), chapéu (141), capa (139), botas (131), anel (126) e cinto (125) do Meulou"
+    },
+    {
+     "foco": "Terra/Fogo (Força/Inteligência), PA/PM e dano de colisão no bônus completo",
+     "nivel": 145,
+     "nome": "Conjunto do Carvalho Mole (Soft Oak Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; peças usam essência do Carvalho Mole/Kanigrula); drop exato confere no jogo",
+     "pecas": "6 peças: chapéu (145), capa gasta (142), cinto outonal (141), anel (139), talismã (138) e chinelos (136) do Carvalho Mole"
+    },
+    {
+     "foco": "Fogo/Inteligência, PA no bônus completo",
+     "nivel": 148,
+     "nome": "Conjunto do Espadachim Celestial (Celestial Swashbuckler Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo",
+     "pecas": "3 peças: capa (148), cinto (147) e waraji/botas (145) do Espadachim Celestial"
+    },
+    {
+     "foco": "Água/Sorte, PM e dano/resistência Água no bônus completo",
+     "nivel": 150,
+     "nome": "Conjunto Fluvial (Fluvial Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo",
+     "pecas": "4 peças na enciclopédia Touch: Anel Styxring (150), botas do Styx (120), pá do Styx (100) e mascote Kanigloopy (80); uso prático das peças baixas confere no jogo"
+    }
+   ]
+  },
+  {
+   "ate": 180,
+   "de": 160,
+   "sets": [
+    {
+     "foco": "Água/Fogo (Sorte/Inteligência), cura, PA e alcance no bônus completo; base clássica até perto do 200 para Sorte (uso no 184 confere no jogo)",
+     "nivel": 163,
+     "nome": "Conjunto do Minotot (Minotot Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; várias peças usam essência do Minotot, chefe nv.160 da Sala do Minotot segundo Papycha); drop exato confere no jogo",
+     "pecas": "7 peças: sandálias (163), colar (158), chapéu (157), capa (156), bracelete/anel (151), cetro (151) e cinto (149) do Minotot"
+    },
+    {
+     "foco": "Terra/Fogo (Força/Inteligência), PA e alcance no bônus completo (Frigost)",
+     "nivel": 167,
+     "nome": "Conjunto do Obsidemon (Obsidemon Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch); drop exato confere no jogo",
+     "pecas": "5 peças: botas (167), capacete (166), amuleto (164), capa (163) e anel (161) do Obsidemon"
+    },
+    {
+     "foco": "Fogo/Ar (Inteligência/Agilidade), PM e esquiva de PM no bônus completo (Frigost)",
+     "nivel": 178,
+     "nome": "Conjunto do Tengu Givrefoux (Tengu Snowfoux Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; ingredientes incluem essência nv.170); drop exato confere no jogo",
+     "pecas": "4 peças: capa (178), cinto (177), chapéu (175) e botas (173) do Tengu Givrefoux"
+    }
+   ]
+  },
+  {
+   "ate": 200,
+   "de": 180,
+   "sets": [
+    {
+     "foco": "Água/Ar (Sorte/Agilidade), retirada de PA, PA e invocação no bônus completo (Frigost)",
+     "nivel": 188,
+     "nome": "Conjunto do Korriandre (Korriander Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; ingredientes incluem essência nv.180); drop exato confere no jogo",
+     "pecas": "4 peças: machado (188), amuleto (184), capa (182) e anel (180) do Korriandre"
+    },
+    {
+     "foco": "Terra/Força, trava (lock), dano Terra/Neutro e PA no bônus completo (Frigost); bônus completo tem -10% de crítico na enciclopédia Touch",
+     "nivel": 193,
+     "nome": "Conjunto do Kolosso (Kolosso Set)",
+     "onde": "Craftável (receita na enciclopédia oficial do Dofus Touch; ingredientes incluem essência nv.190); drop exato confere no jogo",
+     "pecas": "3 peças: capacete (193), anel (192) e cinto (190) do Kolosso"
+    },
+    {
+     "foco": "confere no jogo (nível 195 verificado na lista oficial Touch; elemento/foco não verificado nesta frente)",
+     "nivel": 195,
+     "nome": "Conjunto do Fuji Givrefoux (Fuji Snowfoux Set)",
+     "onde": "confere no jogo",
+     "pecas": "confere no jogo"
+    },
+    {
+     "foco": "Terra/Força, PM e PA no total do Atlas Touch (endgame Frigost)",
+     "nivel": 200,
+     "nome": "Conjunto do Conde Harebourg (Count Harebourg Set)",
+     "onde": "confere no jogo (craft/drop não verificado nesta frente)",
+     "pecas": "3 peças: chapéu, anel e botas do Conde Harebourg (todas nv.200 no Atlas Touch)"
+    },
+    {
+     "foco": "Fogo/Água (Inteligência/Sorte), alcance, crítico e PA no total do Atlas Touch (endgame)",
+     "nivel": 200,
+     "nome": "Conjunto Criocrono (Cryochrone Set)",
+     "onde": "confere no jogo (craft/drop não verificado nesta frente)",
+     "pecas": "3 peças: chapéu, anel e amuleto Criocrono (todas nv.200 no Atlas Touch)"
+    },
+    {
+     "foco": "Terra/Fogo (Força/Inteligência), PA, alcance e invocação no total do Atlas Touch (endgame)",
+     "nivel": 200,
+     "nome": "Conjunto Abissal (Abyssal Set)",
+     "onde": "confere no jogo (craft/drop não verificado nesta frente)",
+     "pecas": "3 peças: chapéu, capa e amuleto Abissal (todas nv.200 no Atlas Touch)"
+    }
+   ]
+  }
+ ],
+ "nota": "Sets verificados na enciclopédia oficial do Dofus Touch e no Papycha; seleção por faixa/elemento, não ranking de popularidade. Nomes PT são tradução (original entre parênteses). Preço de HdV é do servidor."
+}

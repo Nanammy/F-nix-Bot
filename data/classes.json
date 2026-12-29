@@ -1,0 +1,884 @@
+{
+ "osamodas": {
+  "aliases": [
+   "osa",
+   "osamodas",
+   "invocador"
+  ],
+  "nome": "Osamodas",
+  "papel": "Invocador do grupo: luta ao lado das invocações (agora controláveis), buffa invocações/aliados, cura e pode ressuscitar um aliado. Ótimo solo e encaixa em qualquer composição PvM.",
+  "caminhos": [
+   {
+    "elemento": "Ar (Agilidade)",
+    "descricao": "Mobilidade e posicionamento: empurra, desloca e controla o campo com Tofu/Javali.",
+    "feiticos": [
+     "Invocação de Tofu — invoca Tofu que bate Ar e rouba Agilidade",
+     "Corvo — dano Ar sem precisar de linha de visão",
+     "Chicote — dano Ar e reduz o dano do alvo; em invocação própria, sacrifica e devolve PA (confere no jogo)",
+     "Invocação de Javali — invoca Javali que bate Ar e empurra",
+     "Rajada — dano Ar; numa invocação, bate nos inimigos ao redor e empurra quem está colado"
+    ]
+   },
+   {
+    "elemento": "Água (Sorte)",
+    "descricao": "Boost de dano: aumenta o dano seu e das invocações sobre o alvo.",
+    "feiticos": [
+     "Garra Cortante — dano Água e aumenta o dano das invocações no alvo",
+     "Invocação de Papatudo — invoca Papatudo que bate Água e tira Fuga",
+     "Determinação — dano Água e aumenta Potência sua e das invocações (confere no jogo)",
+     "Invocação de Craqueleur — invoca Craqueleur que bate Água em área, pode dar escudo e tirar PA (confere no jogo)",
+     "Mártir — se a invocação marcada morrer, bate em área e buffa aliados próximos"
+    ]
+   },
+   {
+    "elemento": "Fogo (Inteligência)",
+    "descricao": "Cura e debuff: bate curando aliados, bom para grupo.",
+    "feiticos": [
+     "Garra Espectral — dano Fogo nos inimigos e cura aliados na área",
+     "Substituição — troca de lugar com sua invocação e ela bate Fogo/cura ao chegar",
+     "Invocação de Koalak — invoca Koalak que bate Fogo e cura em área",
+     "Punho do Craqueleur — dano Fogo em área nos inimigos",
+     "Invocação de Dragãozinho Vermelho — invoca dragãozinho que bate Fogo e tira encantamentos do inimigo"
+    ]
+   },
+   {
+    "elemento": "Utilitários",
+    "descricao": "Suporte geral de qualquer caminho.",
+    "feiticos": [
+     "Deslocamento Felino — aumenta PM das invocações e um pouco dos aliados",
+     "Cura Bestial — sacrifica invocação própria para curar aliados em área",
+     "Favoritismo — buffa uma invocação com PA e dano crescente (confere no jogo)",
+     "Comunhão — reparte dano entre invocações e aumenta PA delas",
+     "Coleira Espiritual — ressuscita o último aliado morto (ele fica zumbi/incurável; confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começo fácil: Fogo/Inteligência com Garra Espectral, ou Água/Sorte se quiser mais dano com invocações. Aprenda a posicionar e controlar as invocações — elas herdam parte dos seus atributos, então equipar o elemento também fortalece elas.",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1025333-refonte-osamodas ; https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1679548-updated-spell-acquisition-levels-balancing-changes ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/"
+ },
+ "iop": {
+  "aliases": [
+   "iop",
+   "guerreiro"
+  ],
+  "nome": "Iop",
+  "papel": "Batedor corpo a corpo do grupo: maior dano de perto, buffa Potência/PA dos aliados e posiciona inimigos empurrando/puxando. Excelente solo e em PvM em grupo.",
+  "caminhos": [
+   {
+    "elemento": "Terra (Força)",
+    "descricao": "Dano bruto corpo a corpo, o caminho clássico.",
+    "feiticos": [
+     "Pressão — dano Terra e aplica Erosão; com estado Vitalidade vira roubo de vida",
+     "Concentração — dano Terra (mais em invocações) e puxa você até o alvo",
+     "Espada de Iop — dano Terra em cruz",
+     "Cólera de Iop — dano Terra que aumenta a cada uso seguido"
+    ]
+   },
+   {
+    "elemento": "Ar (Agilidade)",
+    "descricao": "Posicionamento e dano de empurrão: empurra, atrai e erode.",
+    "feiticos": [
+     "Perseguição — dano Ar e empurra o alvo",
+     "Tormenta — dano Ar em área e Erosão, sem linha de visão; com Vitalidade vira roubo de vida",
+     "Espada Celeste — dano Ar em área, tira resistência a empurrão e atrai para o centro",
+     "Espada do Julgamento — dano/roubo de vida Ar; se esperar para relançar, área e dano aumentam"
+    ]
+   },
+   {
+    "elemento": "Fogo (Inteligência)",
+    "descricao": "Mais distância e controle de PM, com dano baseado em vida erodida.",
+    "feiticos": [
+     "Tempestade de Potência — dano Fogo e rouba Potência",
+     "Sentença — dano Fogo em cruz à distância (confere no jogo)",
+     "Espada Destruidora — dano Fogo em linha e tira PM",
+     "Espada do Destino — dano Fogo com bônus pela vida erodida do alvo, cresce ao relançar"
+    ]
+   },
+   {
+    "elemento": "Utilitários / melhor elemento",
+    "descricao": "Mobilidade e buffs para qualquer caminho.",
+    "feiticos": [
+     "Salto — teleporta para a casa alvo; bônus de dano/defesa conforme posição",
+     "Potência — aumenta Potência do alvo",
+     "Vitalidade — aumenta Vitalidade e ativa roubo de vida em alguns feitiços",
+     "Espada Divina — dano em cruz no melhor elemento e buffa dano dos aliados na área",
+     "Intimidação — dano no melhor elemento e empurra",
+     "Precipitação — dá PA neste turno e tira no próximo"
+    ]
+   }
+  ],
+  "dica": "Começo fácil: Terra/Força com Pressão, Salto para colar no monstro e Potência antes de bater. Não fique cercado sem cura do grupo.",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1677498-refonte-iop ; https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1679548-updated-spell-acquisition-levels-balancing-changes ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/"
+ },
+ "cra": {
+  "aliases": [
+   "cra",
+   "crâ",
+   "arqueiro"
+  ],
+  "nome": "Cra",
+  "papel": "Arqueiro de longa distância: dano em alvo único ou área, aumenta o próprio alcance, reduz alcance/PM dos inimigos e usa Balizas Táticas como relé dos feitiços. Forte solo e em grupo.",
+  "caminhos": [
+   {
+    "elemento": "Fogo (Inteligência)",
+    "descricao": "Dano bruto e queimadura (estado Queimado), ótimo em área.",
+    "feiticos": [
+     "Flecha Flamejante — dano Fogo em área e empurra/aplica Queimado (confere no jogo)",
+     "Flecha Perfurante — dano Fogo forte, com bônus conforme vida do alvo (confere no jogo)",
+     "Flecha da Abolição — dano Fogo e interage destruindo baliza própria devolvendo PA (confere no jogo)",
+     "Flecha Cegante — dano Fogo, maior em alvo Queimado",
+     "Flecha Explosiva — grande dano Fogo em área à distância"
+    ]
+   },
+   {
+    "elemento": "Terra (Força)",
+    "descricao": "Dano pesado e dissuasão, agora integrado às balizas (sem estado Guardião desde a 1.72).",
+    "feiticos": [
+     "Flecha de Transfusão — rouba vida Terra; em aliado, cura conforme sua Força",
+     "Flecha de Barragem — dano Terra e empurrão/controle (confere no jogo)",
+     "Flecha de Concentração — dano Terra em área; numa baliza, atrai inimigos para ela e repete nas outras balizas",
+     "Flecha Hostilizante — dano Terra que cresce a cada uso no turno, custo sobe junto (1.72; confere no jogo)",
+     "Flecha Punitiva — dano Terra carregado ao longo dos turnos e aplica Gravidade"
+    ]
+   },
+   {
+    "elemento": "Ar (Agilidade)",
+    "descricao": "Assédio à distância: veneno, armadilha, empurrão e mobilidade.",
+    "feiticos": [
+     "Flecha de Recuo — dano Ar e empurra o alvo",
+     "Flecha Envenenada — veneno ao longo dos turnos (confere no jogo)",
+     "Flecha de Perseguição — dano Ar e rouba PM (confere no jogo)",
+     "Armadilha — marca/infecta o alvo e interage com outros feitiços Ar (confere no jogo)",
+     "Olho de Toupeira — rouba vida em área e reduz alcance dos inimigos (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Utilitários / balizas",
+    "descricao": "Base da classe em qualquer elemento.",
+    "feiticos": [
+     "Invocação de Baliza Tática — invoca baliza estática que serve de alvo/relé para seus feitiços",
+     "Maestria do Arco — aumenta seu dano (confere no jogo)",
+     "Flecha Gancho — atrai balizas/inimigos; numa baliza, puxa você até ela",
+     "Flecha de Dispersão — empurra em área a partir do centro",
+     "Sinalizador — troca de lugar com uma baliza e ganha escudo (1.72; confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começo fácil: Fogo/Inteligência, mantendo distância máxima e usando a baliza como relé. Se colarem em você, Flecha de Recuo/Dispersão para reabrir distância.",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/news/announcements/1767712-beta-1-72-dynamic-duo-hero-mode ; https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1679548-updated-spell-acquisition-levels-balancing-changes ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/"
+ },
+ "eniripsa": {
+  "aliases": [
+   "eniripsa",
+   "eni",
+   "curandeiro"
+  ],
+  "nome": "Eniripsa",
+  "papel": "Curandeiro principal do grupo: cura, dá PA, buffa com Marcas e o Lapino, e ainda bate à média distância. Quase indispensável em masmorra difícil/Kolizeu sem outra cura.",
+  "caminhos": [
+   {
+    "elemento": "Fogo (Inteligência)",
+    "descricao": "Curandeiro clássico: feitiços que batem nos inimigos e curam aliados.",
+    "feiticos": [
+     "Palavra Acolhedora — dano Fogo em inimigo ou cura em aliado; muda o Lapino para modo cura",
+     "Palavra Revitalizante — cura aliados em área e reduz dano de quem está com vida cheia",
+     "Palavra Cintilante — dano Fogo em área e cura aliados na área",
+     "Palavra Perfurante — dano Fogo em área + Marca Amaldiçoada; cura aliados + Marca Abençoada",
+     "Palavra Perturbadora — dano Fogo e troca de posição com o alvo"
+    ]
+   },
+   {
+    "elemento": "Água (Sorte)",
+    "descricao": "Arcanista: dano bruto com roubo de vida para se manter vivo.",
+    "feiticos": [
+     "Palavra Marcante — dano Água, marca o alvo e rouba vida",
+     "Palavra Concussiva — dano Água, empurra e pode tirar/roubar PM",
+     "Palavra Esmagadora — dano Água em área e marca os alvos; Lapino vira modo Potência",
+     "Palavra Vampírica — rouba vida Água",
+     "Palavra Esgotante — dano Água maior por inimigo marcado, consome as marcas"
+    ]
+   },
+   {
+    "elemento": "Ar (Agilidade)",
+    "descricao": "Alquimista: dano indireto com Frascos invocados e cura repartida.",
+    "feiticos": [
+     "Palavra Ressonante — dano Ar, atrai seu Frasco Tóxico e Lapino vira modo PM",
+     "Palavra Zombeteira — dano Ar conforme PM que o alvo gastou no turno e marca",
+     "Invocação de Frasco Tóxico — frasco que envenena inimigos próximos e explode ao morrer",
+     "Palavra Drenante — dano Ar e reparte parte da vida perdida entre aliados marcados",
+     "Invocação de Frasco de Remédio — frasco que marca e cura aliados, glifo de cura ao morrer"
+    ]
+   },
+   {
+    "elemento": "Utilitários",
+    "descricao": "Suporte essencial em qualquer caminho.",
+    "feiticos": [
+     "Palavra de Pavor — empurra o alvo",
+     "Palavra Estimulante — dá PA a você e ao aliado por alguns turnos e aplica Marca Abençoada",
+     "Invocação de Lapino — invoca Lapino que cura, buffa Potência ou dá PM conforme o modo",
+     "Palavra de Altruísmo — cura todos os aliados com Marca Abençoada",
+     "Palavra de Reconstituição — cura totalmente um aliado, que fica incurável por alguns turnos",
+     "Palavra de Regeneração — reduz duração de efeitos e cura no início do turno"
+    ]
+   }
+  ],
+  "dica": "Começo fácil: Fogo/Inteligência (Inteligência aumenta cura), Palavra Acolhedora desde o nível 1 e procure grupo para masmorras. Solo é mais lento: Água rouba vida e aguenta melhor sozinho.",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1334653-refonte-eniripsa ; https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1679548-updated-spell-acquisition-levels-balancing-changes ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/"
+ },
+ "feca": {
+  "aliases": [
+   "Féca",
+   "Le bouclier Féca",
+   "feca"
+  ],
+  "nome": "Feca",
+  "papel": "Protetor do grupo: escudos/armaduras que reduzem o dano dos aliados e glifos no chão que travam ou machucam quem entra neles. Indispensável em PvM em grupo e bom solo. No Touch atual tem 3 elementos: Água, Fogo e Terra.",
+  "caminhos": [
+   {
+    "elemento": "Fogo (Inteligência)",
+    "descricao": "Caminho clássico de começo: dano à distância e glifos de fogo; a Inteligência também reforça a redução de dano dos escudos.",
+    "feiticos": [
+     "Ataque Natural — dano de Fogo à distância e rouba Inteligência do alvo",
+     "Fornalha — dano de Fogo em alvo único e empurra o alvo",
+     "Glifo Flamejante — glifo de dano de Fogo em área (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Água (Sorte)",
+    "descricao": "Dano de Água à distância com controle de característica do alvo.",
+    "feiticos": [
+     "Bolha — dano de Água e rouba Sorte do alvo"
+    ]
+   },
+   {
+    "elemento": "Terra (Força)",
+    "descricao": "Dano de Terra/neutro mais de perto, apoiado nos escudos para aguentar o corpo a corpo (confere no jogo).",
+    "feiticos": [
+     "Retorno do Bastão — golpe de perto (efeito exato: confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Utilitários (proteção e glifos)",
+    "descricao": "O coração da classe, usado em qualquer caminho: proteger aliado que vai cair e controlar o mapa com glifos.",
+    "feiticos": [
+     "Escudo Feca — reduz o dano sofrido do alvo (confere no jogo)",
+     "Ataraxia — proteção forte num aliado (confere no jogo)",
+     "Trégua — protege todos no mapa por um tempo (confere no jogo)",
+     "Heroísmo — salva um aliado e dispara o efeito dos glifos do Feca",
+     "Glifo de Cegueira — glifo que tira Alcance de quem está dentro (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começa de Fogo: sobe Inteligência e o Ataque Natural, usa conjuntos de Piou Vermelho, Bouftou ou Scarafolha Vermelha e aprende a posicionar glifo onde o monstro vai passar.",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/1-feca ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; elementos 3 por classe: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch"
+ },
+ "sacrier": {
+  "aliases": [
+   "Sacrieur",
+   "Le sang de Sacrieur",
+   "sacri",
+   "sacrier"
+  ],
+  "nome": "Sacrier",
+  "papel": "Tank berserker: fica na linha de frente, apanha no lugar dos aliados e fica mais forte conforme recebe dano. Puxa inimigos para si, troca de lugar com aliado em perigo e se cura roubando vida. No Touch atual tem 3 elementos: Água, Terra e Ar (sem Fogo).",
+  "caminhos": [
+   {
+    "elemento": "Terra (Força)",
+    "descricao": "Caminho defensivo: tankar e roubar vida de perto, segurando os monstros colados.",
+    "feiticos": [
+     "Pé do Sacrier — rouba vida de Terra em área e aplica malus de Fuga",
+     "Coagulação — dano de Terra, reduz o dano sofrido e gera escudo conforme o dano causado",
+     "Condensação — puxa inimigos para perto (confere no jogo)",
+     "Fluxo — feitiço de Terra de nível alto (efeito exato: confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Água (Sorte)",
+    "descricao": "Caminho ofensivo: dano alto em área ao redor dele, sacrificando parte da própria vida.",
+    "feiticos": [
+     "Fúria — dano de Água (confere no jogo)",
+     "Punção — dano de Água (confere no jogo)",
+     "Dissolução — sacrifica parte da vida e rouba vida de Água ao redor, tirando Trava dos inimigos atingidos",
+     "Sangue Ligado — feitiço de Água de nível alto (efeito exato: confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Ar (Agilidade)",
+    "descricao": "Caminho de mobilidade: dano menor, mas grandes deslocamentos para chegar e sair do corpo a corpo.",
+    "feiticos": [
+     "Projeção — deslocamento/dano de Ar (confere no jogo)",
+     "Assalto — dano de Ar à distância em linha (confere no jogo)",
+     "Hemostático — rouba vida (confere no jogo)",
+     "Carnificina — sacrifica parte da própria vida para causar dano de Ar de perto",
+     "Fulguração — dano de Ar com bônus conforme a vida que falta ao Sacrier"
+    ]
+   },
+   {
+    "elemento": "Utilitários (posicionamento e proteção)",
+    "descricao": "Ferramentas de grupo em qualquer caminho.",
+    "feiticos": [
+     "Atração — puxa o alvo para perto do Sacrier",
+     "Transposição — troca de lugar com um aliado",
+     "Sacrifício — sofre no lugar dos aliados atingidos",
+     "Punição — dano que cresce conforme a vida perdida (confere no jogo)",
+     "Espada Voadora — invocação que avança nos inimigos (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Solo, Água se cura batendo em área; em grupo, Terra segura a frente. Não sobe Inteligência (não tem feitiço de Fogo) e investe em Vitalidade junto do elemento escolhido. Atenção: guias antigos falam em 4 elementos e Castigo Ousado — isso não vale mais no Touch atual.",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/11-sacrieur ; refonte Touch (3 vias): https://www.gamosaurus.com/jeux/dofus-touch/dofus-refonte-du-sacrieur-sur-touch ; 1.72 Carnificina/Hemostático: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1767627-beta-1-72-duo-choc-mode-heros"
+ },
+ "sadida": {
+  "aliases": [
+   "Sadida",
+   "Le soulier de Sadida",
+   "sadi"
+  ],
+  "nome": "Sadida",
+  "papel": "Invocador da natureza: bonecas que travam, tiram PA/PM e curam, árvores que bloqueiam passagem e visão, e o estado Infectado — feitiço lançado num inimigo Infectado também atinge os outros Infectados. Versátil, ótimo solo e útil em grupo tirando PM e curando. No Touch atual tem 3 elementos: Água, Fogo e Terra.",
+  "caminhos": [
+   {
+    "elemento": "Terra (Força)",
+    "descricao": "Caminho principal e mais simples: dano direto à distância explorando o Infectado.",
+    "feiticos": [
+     "Espinho — dano de Terra; num inimigo Infectado, causa dano de Terra reduzido em todos os Infectados",
+     "Espinhos Agressivos — dano de Terra forte (confere no jogo)",
+     "Terremoto — dano em área ao redor (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Água (Sorte)",
+    "descricao": "Dano de Água à distância, também aproveita o Infectado.",
+    "feiticos": [
+     "Lágrima do Sadida — dano de Água (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Fogo (Inteligência)",
+    "descricao": "Veneno e trava de PM em área.",
+    "feiticos": [
+     "Veneno Paralisante — veneno de Fogo quando o alvo usa PA (confere no jogo)",
+     "Erva Selvagem — dano de Fogo em área e tira PM (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Utilitários (bonecas, árvores e suporte)",
+    "descricao": "Usados em qualquer caminho: controlar o mapa e apoiar o grupo.",
+    "feiticos": [
+     "A Louca — boneca que incomoda os inimigos e tira PA (confere no jogo)",
+     "A Bloqueadora — boneca-obstáculo que trava a passagem dos inimigos",
+     "A Inflável — boneca que dá PM e cura (confere no jogo)",
+     "Árvore — invoca árvore que bloqueia passagem e linha de visão (confere no jogo)",
+     "Espinho Calmante — tira PM do inimigo e cura aliado (confere no jogo)",
+     "Espinho Insolente — remove encantamentos do alvo (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começa de Terra: sobe Força e o Espinho, com conjuntos de Piou Amarelo, Bouftou ou Scarafolha Verde; usa a Bloqueadora para travar monstro e bate de longe em segurança.",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/10-sadida ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; elementos 3 por classe: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch"
+ },
+ "ecaflip": {
+  "aliases": [
+   "Ecaflip",
+   "La pièce d'Ecaflip",
+   "eca"
+  ],
+  "nome": "Ecaflip",
+  "papel": "Felino do caos: dano alto no corpo a corpo e média distância, muita mobilidade e efeitos aleatórios em alguns feitiços — com sorte, rende muito. Move a si e aos inimigos pelo mapa. No Touch atual tem 3 elementos: Água, Terra e Ar (sem Fogo; o Topkaj atual é de Água).",
+  "caminhos": [
+   {
+    "elemento": "Terra (Força)",
+    "descricao": "Caminho recomendado para começar: dano direto e forte de perto e de média distância.",
+    "feiticos": [
+     "Cara ou Coroa — dano de Terra à distância, com lado aleatório (confere no jogo)",
+     "Espírito Felino — dano de Terra de perto (confere no jogo)",
+     "Garra Brincalhona — dano de Terra em linha/área (confere no jogo)",
+     "Garra de Ceangal — dano de Terra com efeito no crítico (confere no jogo)",
+     "Destino do Ecaflip — dano de Terra e trava de PM no crítico (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Água (Sorte)",
+    "descricao": "Roubo de vida e jogo com crítico.",
+    "feiticos": [
+     "Topkaj — rouba vida de Água; no lançamento normal reduz o crítico do alvo e no crítico aumenta o crítico do Ecaflip",
+     "Língua Áspera — dano e malus de Alcance no crítico (confere no jogo; elemento atual confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Ar (Agilidade)",
+    "descricao": "Dano aleatório entre elementos e bônus de Agilidade/mobilidade.",
+    "feiticos": [
+     "Blefe — dano aleatório de Ar ou Água (confere no jogo)",
+     "Reflexos — bônus de Agilidade/dano (confere no jogo)"
+    ]
+   },
+   {
+    "elemento": "Utilitários (sorte e mobilidade)",
+    "descricao": "Ferramentas de qualquer caminho.",
+    "feiticos": [
+     "Salto Felino — ganha movimento para se deslocar mais longe",
+     "Roleta — efeitos aleatórios em aliados e inimigos (confere no jogo)",
+     "Percepção — revela armadilhas e personagens escondidos e dá bônus de Potência (confere no jogo)",
+     "Trevo — aumenta chance de crítico (confere no jogo)",
+     "Garra Invocadora — invoca um felino para lutar ao lado (confere no jogo)",
+     "Rekop — dano multi-elemento com risco aleatório (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começa de Terra: sobe Força e o Cara ou Coroa, com conjuntos de Piou Amarelo, Bouftou ou Scarafolha Verde. Não monte Fogo por guia antigo: no Touch atual o Ecaflip não tem caminho de Fogo.",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/6-ecaflip ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; elementos 3 por classe: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch"
+ },
+ "enutrof": {
+  "aliases": [
+   "enutrof",
+   "enu",
+   "caçador de tesouros",
+   "Lancer de Pièces",
+   "Maladresse",
+   "Coffre Animé"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Dano à distância e controle de PM; caminho clássico, ligado a Prospecção/drop pela Sorte.",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Lançamento de Moedas — dano Água de longe",
+     "Pá do Julgamento — dano Água e reduz PM do alvo",
+     "Pá Massacrante — dano Água alto num alvo (confere no jogo o formato atual)",
+     "Jazida — feitiço Água do caminho (efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Dano com área e pressão de perto, sem perder o controle.",
+    "elemento": "Terra (Força)",
+    "feiticos": [
+     "Lançamento de Pá — dano Terra à distância num alvo",
+     "Aterro — dano Terra em área, à distância",
+     "Força da Idade — dano Terra de perto e reduz a resistência à perda de PM (confere no jogo)",
+     "Pá Cegante — dano Terra com dano adicional disparado por efeito (confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Dano com utilidade em grupo: desencanta, bate em invocações e cura aliados próximos com alguns feitiços.",
+    "elemento": "Fogo (Inteligência)",
+    "feiticos": [
+     "Pá Fantasma — dano Fogo e pode remover efeitos mágicos do alvo",
+     "Beijo da Pá — dano Fogo sem precisar de linha de visão e cura aliados em cruz ao redor com parte do dano",
+     "Desinvocação — dano Fogo, mais forte contra invocações e também atinge o invocador delas",
+     "Pá Enfraquecedora — dano em área pequena e cura aliados em cruz com parte do dano (elemento/efeito completo confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Controle e suporte de qualquer caminho.",
+    "elemento": "Utilitários",
+    "feiticos": [
+     "Saco Animado — invoca um saco que serve de escudo vivo para os aliados",
+     "Aceleração — aumenta os PM dele ou de um aliado",
+     "Chave Redutora — reduz o Alcance de um alvo",
+     "Torpeza — reduz os PM de um alvo",
+     "Corrupção — num inimigo reduz o dano que ele causa mas aumenta os PA dele; num aliado reduz o dano dele e o cura",
+     "Baú Animado — invocação utilitária; atenção: ele NÃO aumenta o drop desde a atualização 1.54, drop vem da Prospecção (efeito atual confere no jogo)",
+     "Retirada Antecipada — coloca os combatentes em estado de Gravidade e trava o deslocamento (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começo recomendado: Água/Sorte com Lançamento de Moedas, conjuntos Piou azul, Moskito ou Scarafeuille azul. Jogue de longe, tire PM/Alcance dos inimigos e deixe o grupo bater com segurança.",
+  "nome": "Enutrof",
+  "nota": "fonte: https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; https://dofustouch.fandom.com/wiki/Enutrof ; https://www.dofus-touch.com/en/forum/16-changelogs/11734-balancing-strength-5-changes-classes ; https://www.dofus-touch.com/en/mmorpg/news/announcements/1772713-how-do-i-get-started-dofus-touch (elementos Água/Fogo/Terra). Fandom é antigo: feitiços novos/efeitos atuais marcados confere no jogo.",
+  "papel": "Controlador à distância do grupo: é o principal entrave de PM do jogo, também reduz Alcance e PA, protege aliados com invocações animadas e ajuda a manter os inimigos longe. Quase indispensável em grupo para travar o deslocamento inimigo; solo o jogo dele é mais reduzido."
+ },
+ "sram": {
+  "aliases": [
+   "sram",
+   "assassino",
+   "armadilhas",
+   "Piège Sournois",
+   "Invisibilité",
+   "Guet-Apens"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Dano direto e armadilhas pesadas; caminho principal recomendado para começar.",
+    "elemento": "Terra (Força)",
+    "feiticos": [
+     "Ataque Sorrateiro — dano Terra à distância; com estado de Contrato, bate mais no alvo marcado e menos nos outros",
+     "Armadilha Mortal — armadilha que, ao disparar, causa dano em círculo ao redor",
+     "Emboscada — dano causado no fim do turno dele, conta como dano indireto (elemento confere no jogo)",
+     "Perfídia — feitiço Terra do caminho (efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Empurrão e armadilhas que puxam, para jogar o inimigo dentro da rede de armadilhas.",
+    "elemento": "Fogo (Inteligência)",
+    "feiticos": [
+     "Golpe Sorrateiro — dano Fogo e empurra o alvo (confere no jogo)",
+     "Armadilha Sorrateira — armadilha de dano Fogo que atrai quem está nela para o centro ao disparar",
+     "Furto — feitiço Fogo do caminho (efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Venenos e dano ao longo do tempo, batendo sem se expor tanto; caminho mais arriscado.",
+    "elemento": "Ar (Agilidade)",
+    "feiticos": [
+     "Enganação — dano Ar à distância (confere no jogo)",
+     "Veneno Insidioso — veneno Ar no alvo (duração/efeito exato confere no jogo)",
+     "Toxinas — veneno com dano disparado ligado a armadilhas (efeito exato confere no jogo)",
+     "Armadilha Envenenada — ao disparar, aplica o efeito em área (elemento/efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Furtividade e posicionamento de qualquer caminho.",
+    "elemento": "Utilitários",
+    "feiticos": [
+     "Invisibilidade — fica invisível para se reposicionar e preparar armadilhas (detalhes confere no jogo)",
+     "Duplo — invoca um duplo dele para distrair/posicionar (confere no jogo)",
+     "Medo — empurra um aliado ou inimigo para a casa alvo, ótimo para jogar em armadilha (confere no jogo)",
+     "Contrato — marca um alvo para concentrar o dano nele (efeito exato confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começo recomendado: Terra/Força, conjuntos Piou amarelo, Bouftou ou Scarafeuille verde. Aprenda a pôr armadilha e empurrar o inimigo para dentro dela, usando a invisibilidade para sair do perigo.",
+  "nome": "Sram",
+  "nota": "fonte: https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; https://www.dofus-touch.com/en/mmorpg/encyclopedia/classes/4-sram ; https://www.dofus-touch.com/en/forum/16-changelogs/11734-balancing-strength-5-changes-classes ; https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1679548-updated-spell-acquisition-levels-balancing-changes ; https://www.dofus-touch.com/en/mmorpg/news/announcements/1772713-how-do-i-get-started-dofus-touch (elementos Fogo/Terra/Ar). Efeitos não lidos na fonte Touch marcados confere no jogo.",
+  "papel": "Assassino de armadilhas e invisibilidade: bate forte ficando em segurança, controla o campo com armadilhas e venenos e posiciona inimigos empurrando. Excelente PvM solo; em grupo é menos procurado, mas ajuda com dano, posicionamento e controle."
+ },
+ "xelor": {
+  "aliases": [
+   "xelor",
+   "xélor",
+   "mago do tempo",
+   "Cadran de Xélor",
+   "Téléfrag",
+   "Aiguille"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Dano com cura: cura aliados ou a si ao gerar Telefrag ou usar a Variação Prismática pelo Mostrador.",
+    "elemento": "Fogo (Inteligência)",
+    "feiticos": [
+     "Raio Obscuro — dano Fogo e rouba Alcance; pelo Mostrador vira dano Fogo em área e cura aliados na área",
+     "Punho do Xelor — dano Fogo e teleporta ele simetricamente em relação ao alvo; aliado teleportado é curado",
+     "Mão — dano Fogo maior em alvo com Telefrag; pelo Mostrador, num inimigo vira dano Ar e num aliado cura",
+     "Conservação — cura o aliado alvo cada vez que um Telefrag é gerado; pelo Mostrador a área vira cruz"
+    ]
+   },
+   {
+    "descricao": "Dano indireto com empurrão e veneno, jogando com Telefrag e teletransportes.",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Ampulheta do Xelor — dano Água e teleporta o alvo simetricamente em relação a ele; se gerar Telefrag, o alvo ainda sofre veneno Água; pelo Mostrador vira dano Fogo em área",
+     "Defasagem — dano Água e repele alvos com Telefrag; pelo Mostrador empurra mesmo sem Telefrag",
+     "Tremor Temporal — dano Água cada vez que um Telefrag é gerado; pelo Mostrador a área vira cruz",
+     "Pêndulo — teleporta ele simetricamente, causa dano Água em área ao redor do destino, teleporta quem está na área e volta à posição anterior"
+    ]
+   },
+   {
+    "descricao": "Entrave: reduz PA ou PM dos inimigos, trocando o efeito ao lançar pelo Mostrador.",
+    "elemento": "Ar (Agilidade)",
+    "feiticos": [
+     "Geladura — dano Ar e teleporta o alvo para a posição anterior dele; pelo Mostrador sai simetricamente em relação ao Mostrador",
+     "Lentidão — remove PA e causa dano Ar; pelo Mostrador remove PM em vez de PA",
+     "Relógio — dano Ar e remove PM; pelo Mostrador remove PA em área em anel ao redor do Mostrador",
+     "Poeira Temporal — dano Ar em quadrado e rouba Sabedoria; pelo Mostrador o dano vira Água"
+    ]
+   },
+   {
+    "descricao": "Teletransportes, Mostrador e estados, base de qualquer caminho.",
+    "elemento": "Utilitários",
+    "feiticos": [
+     "Mostrador do Xelor — invoca o Mostrador: feitiços lançados nele são projetados simetricamente e podem mudar de forma, efeito ou elemento (Variação Prismática)",
+     "Teletransporte — teleporta ele simetricamente em relação ao alvo e pode gerar Telefrag",
+     "Fuga — teleporta ele para a posição anterior dele",
+     "Rebobinar — no fim do turno do aliado alvo, teleporta esse aliado de volta para onde ele começou o turno",
+     "Mumificação — aumenta dano e PA e reduz dano sofrido, mas aplica Gravidade e impede gerar Telefrag",
+     "Volta ao Início — teleporta todo mundo para as posições anteriores e pode gerar Telefrag"
+    ]
+   }
+  ],
+  "dica": "Começo recomendado: Fogo/Inteligência, conjuntos Piou vermelho, Bouftou ou Scarafeuille vermelho. É a classe mais difícil de pegar o jeito: treine primeiro o Mostrador, a simetria dos teletransportes e o Telefrag antes de tentar combos.",
+  "nome": "Xelor",
+  "nota": "fonte: https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1655958-xelor-revamp ; https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; https://www.dofus-touch.com/en/mmorpg/news/announcements/1772713-how-do-i-get-started-dofus-touch (elementos Água/Fogo/Ar, dificuldade máxima pelo Mostrador). Níveis de obtenção mudaram depois da refonte, por isso não foram incluídos.",
+  "papel": "Mago do tempo e do posicionamento: teleporta a si, aliados e inimigos por simetria, gera o estado Telefrag, reduz PA/PM e bate à distância. No grupo ele reorganiza o campo, dá PA a aliados com Telefrag e aumenta o dano que inimigos com Telefrag recebem. Classe difícil de dominar."
+ },
+ "pandawa": {
+  "aliases": [
+   "pandawa",
+   "panda",
+   "Karcham",
+   "Gueule de Bois",
+   "Vulnérabilité"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Dano de perto e em área, caminho clássico para começar.",
+    "elemento": "Terra (Força)",
+    "feiticos": [
+     "Ressaca — dano Terra, feitiço principal do caminho (interação com o estado Ébrio confere no jogo)",
+     "Pandatak — dano Terra em área e reduz a Potência do alvo (confere no jogo)",
+     "Devassidão — feitiço Terra do caminho (efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Dano em área com empurrão e controle de posição.",
+    "elemento": "Ar (Agilidade)",
+    "feiticos": [
+     "Sopro Alcoólico — dano Ar (empurrão/estado confere no jogo)",
+     "Schnaps — dano Ar em área (efeito conforme Sóbrio/Ébrio confere no jogo)",
+     "Absinto — dano Ar com empurrão (confere no jogo)",
+     "Licor — feitiço Ar do caminho (efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Dano à distância e em área, mexendo com Alcance.",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Golinho — dano Água (efeito de Alcance conforme Sóbrio/Ébrio confere no jogo)",
+     "Melancolia — dano Água em área (confere no jogo)",
+     "Coquetel — dano Água em área (nome/efeito exato confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Estados Sóbrio/Ébrio, carregar/jogar e suporte de qualquer caminho.",
+    "elemento": "Utilitários",
+    "feiticos": [
+     "Bebedeira — entra no estado Ébrio (bônus e troca de estado confere no jogo)",
+     "Karcham — carrega uma entidade e, lançando de novo, joga ela; para jogar precisa de linha de visão",
+     "Vulnerabilidade — reduz as resistências do adversário para o grupo bater mais (confere no jogo)",
+     "Leite de Bambu — reduz a duração de encantamentos e ajuda a sair do estado Ébrio (confere no jogo)",
+     "Pandiniuras — dá PM a ele ou a um aliado (estado exigido confere no jogo)",
+     "Elo Espiritual — invoca o Pandawasta para travar inimigos (confere no jogo)",
+     "Embriaguez — invoca um tonel que atrai inimigos e pode curar ao ser carregado (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Começo recomendado: Terra/Força com Ressaca, conjuntos Piou amarelo, Bouftou ou Scarafeuille verde. Aprenda a alternar: Sóbrio para carregar/jogar e posicionar o grupo, Ébrio para bater. Atenção: no Touch atual o Pandawa não tem caminho de Fogo, os elementos dele são Água, Terra e Ar.",
+  "nome": "Pandawa",
+  "nota": "fonte: https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; https://www.dofus-touch.com/en/mmorpg/news/devblog/tickets/1679548-updated-spell-acquisition-levels-balancing-changes ; https://www.dofus-touch.com/en/forum/16-changelogs/11734-balancing-strength-5-changes-classes ; https://www.dofus-touch.com/en/mmorpg/news/announcements/1772713-how-do-i-get-started-dofus-touch (elementos Água/Terra/Ar). O guia Papycha ainda cita Fogo, desatualizado: vale o oficial. Efeitos não lidos na fonte Touch marcados confere no jogo.",
+  "papel": "Suporte de posicionamento indispensável em PvM em grupo: carrega e joga aliados e inimigos, aplica Vulnerabilidade nos adversários e causa dano em área. Joga com dois estados, Sóbrio para posicionar e Ébrio para bater/encarar; também se vira bem solo."
+ },
+ "ladino": {
+  "aliases": [
+   "roublard",
+   "rogue",
+   "ladino",
+   "bombas"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Caminho principal segundo o Papycha: dano alto a média distância com a bomba de Fogo e roubo de vida.",
+    "elemento": "Fogo (Inteligência)",
+    "feiticos": [
+     "Explobomba — bomba de Fogo; alinhada com outra igual forma muro de Fogo que fere quem atravessa ou fica nele",
+     "Extração — rouba vida em Fogo à distância, em linha",
+     "Pulsar — dano Fogo forte e situacional (confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Dano em área a longa distância, muitas vezes em ângulos estranhos, com redução de PM pela bomba de Ar.",
+    "elemento": "Ar (Agilidade)",
+    "feiticos": [
+     "Tornabomba — bomba de Ar; o muro de Ar fere e tira PM de quem atravessa ou fica nele",
+     "Adagas Bumerangue — dano Ar em área em arco de círculo à distância",
+     "Espingarda — feitiço de Ar do kit (efeito atual: confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Dano em área de perto, redução de PA e enfraquecimento do inimigo; no equilíbrio atual a via Água também ajuda as bombas a sobreviverem (redução de Potência e escudo nas bombas).",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Bomba de Água — bomba de Água; o muro de Água fere e tira PA de quem atravessa ou fica nele",
+     "Resquilha — dano Água em área ao redor do Ladino e tira PA (confere no jogo)",
+     "Bacamarte — dano Água e aplica escudo nas bombas na área de efeito"
+    ]
+   },
+   {
+    "descricao": "O coração da classe: posicionar bombas e inimigos, depois detonar.",
+    "elemento": "Utilitário (bombas e posicionamento)",
+    "feiticos": [
+     "Detonador — faz uma bomba explodir à distância",
+     "Chute — empurra bombas e personagens; aliado empurrado ganha bônus de dano temporário (confere no jogo)",
+     "Magnetização — atrai bombas/aliados/inimigos na área (confere no jogo)",
+     "Trapaça — troca de lugar com uma das suas bombas (confere no jogo)",
+     "Ladineza — cria imagens do Ladino para enganar e permite se deslocar/teleportar; encerra o turno (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Classe técnica, não recomendada para iniciante pelo Papycha. Comece Fogo subindo a Explobomba, aprenda a alinhar duas bombas iguais para formar o muro e a puxar/empurrar o inimigo para dentro antes de detonar.",
+  "nome": "Ladino",
+  "nota": "fonte: https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; http://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/13-roublard ; https://dofustouch.fandom.com/wiki/Rogue ; elementos Água/Fogo/Ar: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch . Nomes PT são tradução; números/efeitos atuais marcados 'confere no jogo' não foram verificados em fonte Touch atual.",
+  "papel": "Dano tático e posicionamento em grupo: planta bombas que formam muros de dano, atrai/empurra inimigos para dentro deles e detona as bombas para finalizar. Muito forte em jogo em grupo, mas técnico: montar o combo leva tempo e planejamento."
+ },
+ "zobal": {
+  "aliases": [
+   "zobal",
+   "masqueraider",
+   "máscaras",
+   "mascaras"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Caminho indicado pelo Papycha para começar: roubo de vida e pressão de perto, com redução de PM.",
+    "elemento": "Terra (Força)",
+    "feiticos": [
+     "Martelo — rouba vida em Terra (feitiço a subir no começo, segundo o Papycha)",
+     "Fúria — dano Terra e aumenta os danos do lançador (confere no jogo)",
+     "Apatia — dano Terra e reduz PM/penaliza o alvo (confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Roubo de vida à distância e posicionamento, atraindo ou empurrando alvos.",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Chamariz — rouba vida em Água nos inimigos e atrai o alvo em linha se estiver com a Máscara do Vigoroso",
+     "Boliche — feitiço de Água de posicionamento citado no equilíbrio oficial (efeito atual: confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Mobilidade e entrave: feitiços de Ar do kit, com redução de PA/PM citada em fontes Touch (confere no jogo).",
+    "elemento": "Ar (Agilidade)",
+    "feiticos": [
+     "Picada — feitiço ofensivo de Ar citado nas fontes Touch (efeito atual: confere no jogo)",
+     "Retenção — feitiço ofensivo citado nas fontes Touch (elemento/efeito atual: confere no jogo)",
+     "Cabriola — deslocamento ofensivo do Zobal (efeito atual: confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Máscaras mudam bônus e efeitos; escudos protegem o grupo e a Mascarada prepara o turno de dano do aliado.",
+    "elemento": "Utilitário (máscaras e escudos)",
+    "feiticos": [
+     "Máscara do Vigoroso — bônus de PA e libera efeitos secundários como a atração do Chamariz (confere no jogo)",
+     "Peitoral — escudo forte em si e no aliado próximo (confere no jogo)",
+     "Carnavalo — efeito varia conforme a máscara: dano alto com a do Psicopata ou escudo com a do Vigoroso (confere no jogo)",
+     "Mascarada — prepara/buffa o aliado para o turno de dano em grupo (confere no jogo)",
+     "Ímpeto — ajuda a se destravar do corpo a corpo / contraria mecânicas de monstros (confere no jogo)",
+     "Careta — invocação nova que substituiu Difração no equilíbrio da 1.68 (efeito: confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Classe técnica, não recomendada para iniciante pelo Papycha. Comece Terra subindo o Martelo, fique perto do aliado que bate de corpo a corpo para escudar com Peitoral/Carnavalo e só depois aprenda a trocar de máscara no meio do turno.",
+  "nome": "Zobal",
+  "nota": "fonte: https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; https://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/14-zobal ; https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1763463-etats-lieux-equilibrage-classes ; elementos Água/Terra/Ar: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch . Nomes PT são tradução; feitiços marcados 'confere no jogo' não tiveram efeito/elemento atual confirmado em fonte Touch permitida.",
+  "papel": "Protetor e suporte de grupo quase indispensável em PvM em grupo: troca de máscaras para mudar o modo de jogo, põe escudos em si e nos aliados, buffa dano de corpo a corpo e ajuda a posicionar. No Touch atual pode usar os feitiços ofensivos com qualquer máscara; a máscara dá bônus e libera efeitos secundários."
+ },
+ "steamer": {
+  "aliases": [
+   "steamer",
+   "foggernaut",
+   "torretas"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Caminho indicado pelo Papycha para começar, com a Ancoragem; dano e empurrão, ativando o elemento Terra na torreta ofensiva.",
+    "elemento": "Terra (Força)",
+    "feiticos": [
+     "Ancoragem — dano Terra e ativa Terra na Arpoadora (confere no jogo)",
+     "Ressaca — dano Terra em diagonal que empurra o alvo (confere no jogo)",
+     "Fisga — dano Terra com dano extra ligado a empurrão (confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Roubo de vida, dano em área e apoio à cura: Inteligência também melhora a torreta que cura.",
+    "elemento": "Fogo (Inteligência)",
+    "feiticos": [
+     "Saque — rouba vida em Fogo em diagonal e ativa Fogo na Arpoadora",
+     "Vapor — dano Fogo em área e ativa Fogo na Arpoadora",
+     "Salitre — dano Fogo forte em um alvo e penaliza os danos dele (confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Posicionamento: atrai alvos e bate em área, ativando Água na torreta ofensiva.",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Corrente — dano Água em diagonal que atrai o alvo e ativa o modo de atração da torreta tática (confere no jogo)",
+     "Periscópio — dano Água e bônus de alcance aos aliados (confere no jogo)",
+     "Espuma — dano Água em área (confere no jogo)"
+    ]
+   },
+   {
+    "descricao": "Três torretas, uma de cada tipo por combate, que evoluem e ganham alcance/efeitos; desde o equilíbrio recente a torreta ofensiva não fere aliados e a defensiva não cura inimigos.",
+    "elemento": "Utilitário (torretas)",
+    "feiticos": [
+     "Arpoadora — torreta ofensiva; precisa de feitiço elementar para ativar o elemento de ataque",
+     "Guardiã — torreta defensiva que cura, com cura ligada à vida máxima do alvo e à Inteligência/bônus de cura",
+     "Torreta Tática — empurra ou atrai entidades conforme o modo ativado (confere no jogo)",
+     "Evolução — melhora a torreta alvo: mais alvos/alcance e efeitos, com bônus de Potência temporário (confere no jogo)",
+     "Escafandro — aumenta Danos e Danos de Colisão do lançador e aliados na área; retiros de PA recebidos viram PM",
+     "Armadura de Sal — protege a si/aliado e ajuda contra deslocamentos (confere no jogo)",
+     "Emboscada — dano nos três elementos e marca o alvo para o feitiço especial da Arpoadora evoluída (confere no jogo)",
+     "Primeiros Socorros — dispara a cura especial da Guardiã evoluída (confere no jogo)"
+    ]
+   }
+  ],
+  "dica": "Classe técnica, não recomendada para iniciante pelo Papycha. Comece Terra subindo a Ancoragem, plante a Arpoadora, ative o elemento dela batendo com feitiço do seu elemento e evolua uma torreta por vez em vez de espalhar pontos em tudo.",
+  "nome": "Steamer",
+  "nota": "fonte: https://papycha.fr/tuto-modes-de-jeu-et-choix-de-classes/ ; https://www.dofus-touch.com/fr/forum/23-vapeur-steamer/21786-guide-complet-steamer ; https://www.dofus-touch.com/fr/mmorpg/encyclopedie/classes/15-steamer ; https://dofustouch.fandom.com/wiki/Foggernaut ; elementos Água/Fogo/Terra: https://www.dofus-touch.com/fr/mmorpg/actualites/news/1772714-como-empezar-bien-dofus-touch . Nomes PT são tradução; números de evolução/alcance do guia antigo do fórum não foram reaproveitados e o marcado 'confere no jogo' não foi verificado no Touch atual.",
+  "papel": "Engenheiro tático e versátil: joga com três torretas que batem, curam e posicionam, podendo preencher dano, cura e colocação no grupo. Exige domínio, mas se adapta a todos os modos; as características do Steamer influenciam as torretas."
+ },
+ "belefone": {
+  "aliases": [
+   "bellaphone",
+   "beléfone",
+   "belefone",
+   "aura"
+  ],
+  "caminhos": [
+   {
+    "descricao": "Dano Terra com cura de aliados e empurrão, mexendo no tamanho da Aura e podendo mudar o elemento dela para Terra.",
+    "elemento": "Terra (Força)",
+    "feiticos": [
+     "Xilema — dano Terra em aliados e inimigos",
+     "Arcose — dano Terra em área, cura aliados em Terra e reduz o tamanho da Aura",
+     "Alios — dano Terra em área e muda o elemento da Aura para Terra",
+     "Istmo — dano Terra, empurra o alvo e aumenta o tamanho da Aura",
+     "Sopro de Terrakourial — Aura de Terra que empurra os alvos ao disparar",
+     "Sopro de Dardondakal — Aura de Terra que cura os aliados ao disparar"
+    ]
+   },
+   {
+    "descricao": "Dano Água com escudo, roubo de vida sem linha de visão e cura de aliado, mudando o elemento da Aura para Água.",
+    "elemento": "Água (Sorte)",
+    "feiticos": [
+     "Hidrólise — dano Água em área em aliados e inimigos, exceto o lançador",
+     "Lagoa — dano Água em linha, escudo no lançador conforme o dano e reduz o tamanho da Aura",
+     "Talasso — rouba vida em Água sem precisar de linha de visão e muda o elemento da Aura para Água",
+     "Pancada de Chuva — dano Água, cura o alvo se for aliado e aumenta o tamanho da Aura",
+     "Sopro de Aguabrial — Aura de Água que cura os aliados ao disparar",
+     "Sopro de Grougalorasalar — Aura de Água que dá escudo ao disparar"
+    ]
+   },
+   {
+    "descricao": "Dano Ar com atração, troca de lugar e escudo conforme o dano, mudando o elemento da Aura para Ar.",
+    "elemento": "Ar (Agilidade)",
+    "feiticos": [
+     "Zéfiro — dano Ar em área em aliados e inimigos, exceto o lançador",
+     "Murmúrio — dano Ar, atrai os alvos e reduz o tamanho da Aura",
+     "Ânima — troca de lugar com o alvo, dano Ar e muda o elemento da Aura para Ar",
+     "Aquilão — dano Ar, escudo no lançador conforme o dano e aumenta o tamanho da Aura",
+     "Sopro de Aerafal — Aura de Ar que dá escudo ao disparar",
+     "Sopro de Ignemikhal — Aura de Ar que atrai para o portador da Aura ao disparar"
+    ]
+   },
+   {
+    "descricao": "Seis linhagens dos Dragões Primordiais definem efeito, elemento e tamanho inicial da Aura; a primeira é escolhida no tutorial e uma nova pode ser desbloqueada a cada 40 níveis no Templo Beléfone. Maturidade sobe nos níveis 70 e 140, fortalecendo dano e efeitos da Aura. Não há caminho de Fogo no Touch.",
+    "elemento": "Utilitário (Aura e linhagens)",
+    "feiticos": [
+     "Expansão de Aura — aumenta o tamanho da Aura e os PM dos aliados dentro dela",
+     "Concentração de Aura — reduz o tamanho da Aura e aumenta Fuga e PA dos aliados dentro dela",
+     "Dom da Aura — coloca a Aura em outra entidade aliada ou inimiga e a dispara; em si mesmo, traz a Aura de volta",
+     "Vocalizações — devolve à Aura o tamanho e o elemento iniciais",
+     "Invocação de Beliboi — invoca um Beliboi parado para prender a Aura nele com Dom da Aura",
+     "Ira — empurra as entidades da Aura para fora dela, sem dano de colisão",
+     "Exaltação Beléfone — aumenta progressivamente a potência dos feitiços e depois dá PA extra pelo combate (confere no jogo)",
+     "Nogdra — dano no melhor elemento, com efeito extra conforme a linhagem (escudo, tira PM, cura, reduz duração de efeitos, protege de deslocamento ou torna inimigos incuráveis)",
+     "Domoko — dano no melhor elemento em aliados e inimigos e dispara a Aura",
+     "Drósera — dano no melhor elemento; conforme o elemento da Aura, cura aliados, dá escudo ou atrai o aliado alvo até a Aura"
+    ]
+   }
+  ],
+  "dica": "Escolha a primeira linhagem no tutorial pensando no grupo: escudo/cura para aguentar, atração/empurrão para posicionar. Em combate, posicione-se para o alvo estar dentro da Aura antes de bater, porque é o dano do feitiço dentro dela que dispara o efeito; encolha a Aura para efeito forte em poucos alvos e expanda para cobrir o grupo. Cuidado: vários feitiços também ferem aliados.",
+  "nome": "Beléfone",
+  "nota": "fonte: https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1772618-aura-bellaphones (devblog oficial Touch da classe, papéis Tank/Cura/Posicionamento e elementos Terra/Ar/Água). Nomes PT são tradução; valores de dano/PA/alcance não constam do devblog e ficam para conferir no jogo.",
+  "papel": "Tank, cura e posicionamento (papéis oficiais no Touch), dificuldade média. Tudo gira em torno da Aura: uma zona ao redor dele que se move junto, fere inimigos e beneficia aliados quando é disparada ao causar dano com feitiço de classe numa entidade dentro dela, uma vez por alvo por turno. Aura maior alcança mais gente, mas bate/cura/escuda mais fraco; aura menor é mais forte."
+ }
+}
