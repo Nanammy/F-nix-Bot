@@ -95,7 +95,7 @@ async function iniciar() {
         console.log('❌ Sessão desconectada pelo WhatsApp. Apaga a pasta auth/ e roda de novo pra conectar outra vez (código ou QR).');
         metodoLogin = null;
       } else {
-        console.log('🔄 Conexão caiu, reconectando em 5s...');
+        console.log('🔄 Conexão caiu (código ' + codigo + '), reconectando em 5s...');
         setTimeout(iniciar, 5000);
       }
     }
