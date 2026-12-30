@@ -1,0 +1,142 @@
+{
+ "dofawa": {
+  "nome": "Dofawa (Dofawa)",
+  "efeito": "+1 Vitalidade",
+  "onde": "Missão: recompensa no fim de «Seu primeiro Dofus?» (Votre premier Dofus ?). Falso Dofus de truqueiros Pandawa.",
+  "nivel": "6 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ + enciclopédia oficial do Touch (lista de Dofus, nv.6): https://www.dofus-touch.com/fr/mmorpg/encyclopedie/equipements?EFFECTMAIN_and_or=AND&EFFECT_and_or=AND&display=mosaic&object_level_max=200&object_level_min=1&sort=1A&type_id[0]=23"
+ },
+ "prateado": {
+  "nome": "Dofus Prateado (Dofus Argenté)",
+  "efeito": "Se começar o turno abaixo de 20% dos PV, cura 20% dos PV máximos atuais; só 1 vez por combate",
+  "onde": "Missões: cadeia principal de Astrub; entregue no fim de «O dragão de Astrub» (Le dragon d'Astrub), sucesso «Tornar-se uma lenda». Criado pelo dragão Rathrosk.",
+  "nivel": "40 (equipar); missão final faixa 50-60",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Atlas Touch (missão final, recompensa Silver Dofus): https://dofustouchatlas.com/en/misiones/4680-el-dragon-de-astrub.html — nome PT confere no jogo"
+ },
+ "cenowa": {
+  "nome": "Dofus Cenowa (Dofus Cawotte)",
+  "efeito": "+25 em cada elemento (Força, Inteligência, Sorte e Agilidade) + modificador de XP potência 1 (+25% do XP base)",
+  "onde": "Missões: cadeia da Ilha dos Wabbit; missão final «O ovo ou a Cenowa» (L'œuf ou la Cawotte ?) — fazer a Toca do Wa Wabbit com o conjunto do Wa (coroa, capa e cajado) equipado e falar com o Guardião do Dofus no fim do calabouço.",
+  "nivel": "40 (equipar); missão final recomendada 80+",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Ankama Touch oficial 1.60 (mudança do bônus e nível 6→40): https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1624527-separation-sagesse-experience-combat ; Atlas Touch: https://dofustouchatlas.com/en/misiones/835-el-huevo-o-la-zanahowia.html"
+ },
+ "dolmanax": {
+  "nome": "Dolmanax (Dolmanax)",
+  "efeito": "+60 em cada elemento (Força, Inteligência, Sorte e Agilidade) e +60 Sabedoria",
+  "onde": "Missões/Almanax: ofertas diárias no Templo do Almanax [-4,-24] juntando Páginas de Calendário; missão «Ano do Dragão» e sucesso final do Almanax entregam o Dolmanax.",
+  "nivel": "120 (equipar)",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ (efeito; nível 6 e 365 páginas ali estão desatualizados) ; enciclopédia oficial do Touch lista nv.120: https://www.dofus-touch.com/fr/mmorpg/encyclopedie/equipements?EFFECTMAIN_and_or=AND&EFFECT_and_or=AND&display=mosaic&object_level_max=200&object_level_min=1&sort=1A&type_id[0]=23 ; Atlas Touch fala em 300 páginas para o marco final: https://dofustouchatlas.com/en/misiones/almanax.html — total de páginas confere no jogo"
+ },
+ "dokille": {
+  "nome": "Dokille (Dokille / Grofus)",
+  "efeito": "+10 Prospecção",
+  "onde": "Missões de evento: Arquipélago de Vulkania (abertura de verão), cadeia «Safari das almas» com Nevark, o Caçador [-47,42] — entregar 20 almas raras de Krokilles no total (4 safaris), sucesso «Troféu de caça».",
+  "nivel": "6 (equipar); obtenção recomendada 150+",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Atlas Touch (recompensa Grofus, 20 almas, Nevark [-47,42]): https://dofustouchatlas.com/en/misiones/740-el-safari-de-las-almas-nesicas.html — nome PT (Dokille ou Grofus) confere no jogo"
+ },
+ "jyfus": {
+  "nome": "Jyfus (Jyfus)",
+  "efeito": "Lança a magia «Surpresa» no início do combate e dá o título «À antiga» (efeito da Surpresa sem número confirmado)",
+  "onde": "Missão: Feira do Trool — o Trool Rieur entrega no fim de «Uma viagem que valeu a pena» (Un voyage qui en valait la peine), que pede 10 Balões Multiman pelo Mundo dos Doze.",
+  "nivel": "10 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ — efeito da magia Surpresa e disponibilidade atual da missão: confere no jogo"
+ },
+ "kaliptus": {
+  "nome": "Dofus Kaliptus (Dofus Kaliptus)",
+  "efeito": "+40 Prospecção",
+  "onde": "Calabouço: entregue no fim do Refúgio do Skeunk (Montanha dos Koalaks) — ao sair, falar com o Skeunk e escolher recuperar o Dofus. Sem cadeia de missões.",
+  "nivel": "80 (equipar)",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Papycha (calabouço): https://papycha.fr/repaire-de-skeunk/"
+ },
+ "gelado": {
+  "nome": "Dofus Gelado (Dofus des Glaces)",
+  "efeito": "+20 Danos em cada elemento de golpe (Terra, Água, Fogo, Ar e Neutro)",
+  "onde": "Missões: longa cadeia de Frigost; a cópia é entregue por Jiva no fim da série ligada ao sucesso «Recém-posto» (Fraichement pondu).",
+  "nivel": "180 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ — atenção: +20 no Touch segundo o Papycha (não usar valor de outra versão); confere no jogo"
+ },
+ "ocre": {
+  "nome": "Dofus Ocre (Dofus Ocre)",
+  "efeito": "+1 PA. Dofus Primordial (Terrakourial)",
+  "onde": "Missão: «A Colheita Eterna» (L'Éternelle Moisson) do Otomaï — capturar a alma de um exemplar de cada espécie de monstro (Atlas Touch conta 579 almas, 257 arquimonstros reais).",
+  "nivel": "6 (equipar); obtenção é de fim de jogo",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Atlas Touch (contador da Colheita Eterna): https://dofustouchatlas.com/archimonstruos/index.html?lang=en"
+ },
+ "gelado-atemporal": {
+  "nome": "Dofus Gelado Atemporal (Dofus des Glaces intemporel)",
+  "efeito": "+5 Danos em cada elemento de golpe (Terra, Água, Fogo, Ar e Neutro)",
+  "onde": "Missões: pequena série de missões do Krozmoz (anomalias temporais do Epsilon); fragmento defasado do Dofus Gelado.",
+  "nivel": "120 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ — nome PT confere no jogo"
+ },
+ "dofushu": {
+  "nome": "Dofushu (Dofushu)",
+  "efeito": "+1 Alcance e libera a magia «Sangue Binário» (1 PA): a cada fim de turno dá +1 Alcance no turno seguinte (não acumula), revela inimigos em contato e, por inimigo/aliado em contato no fim do turno, -1 Alcance e +20 Trava por 1 turno (acumula até 4x)",
+  "onde": "Farm: juntar 1000 fragmentos de Dofushu fazendo a Ilha da Ascensão várias vezes.",
+  "nivel": "100 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/"
+ },
+ "domakuro": {
+  "nome": "Domakuro (Domakuro)",
+  "efeito": "+30 Danos Críticos; bônus de 0% a 10% de danos à distância que sobe ao ser golpeado corpo a corpo, e 0% a 10% de danos corpo a corpo que sobe ao ser golpeado à distância",
+  "onde": "Missões: cadeia de Pandala (Akwadala, Terrdala, Feudala e Aerdala); entregue no fim de «Sangue de tinta» (Sang d'encre). Dofus de tinta do dragão Orukam.",
+  "nivel": "180 (equipar)",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Papycha (ordem das missões de Pandala): https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "dorigami": {
+  "nome": "Dorigami (Dorigami)",
+  "efeito": "+35 Resistência Crítica; lança a magia Dorigami no início do combate: +5 Danos e -10 Danos Críticos por turno, acumulando até 5x (turno 5: +25 Danos e -50 Danos Críticos), depois o ciclo recomeça",
+  "onde": "Missões: cadeia de Pandala (Plantala e trama principal), pré-requisito ter o Domakuro; entregue no fim de «O dragão branco de olhos negros» (Le dragon blanc aux yeux noirs). Dofus de papel do dragão Imagiro.",
+  "nivel": "180 (equipar)",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Papycha (ordem das missões de Pandala): https://papycha.fr/domakurodorigami-et-dofus-tachete/"
+ },
+ "manchado": {
+  "nome": "Dofus Manchado (Dofus Tacheté)",
+  "efeito": "+1 Invocação; lança a magia Dofus Manchado no início do combate: +1 nos efeitos de empurrão e atração causados ou sofridos pelo portador",
+  "onde": "Missões: fim da cadeia de Pandala/Grobe, pré-requisito ter o Dorigami; entregue em «A via do Wukin ou A via do Wukang» (La voie du Wukin ou La voie du Wukang), conforme a escolha.",
+  "nivel": "200 (equipar)",
+  "nota": "Fontes: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Papycha (ordem das missões de Pandala): https://papycha.fr/domakurodorigami-et-dofus-tachete/ ; Ankama Touch oficial 1.65 anunciou «um novo Dofus» na reformulação de Grobe: https://www.dofus-touch.com/en/mmorpg/news/announcements/1711476-beta-bodies-souls"
+ },
+ "ebano": {
+  "nome": "Dofus Ébano (Dofus Ébène)",
+  "efeito": "+10% de danos indiretos causados (veneno, glifos, infecção, replicação de balizas etc. contam como indiretos). Dofus Primordial (Grougalorasalar)",
+  "onde": "Missões: cadeia própria de missões; entregue no fim de «Não resta de sombra senão a sua» (Ne reste d'Ombre que la vôtre).",
+  "nivel": "180 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ ; Atlas Touch publicou a rota completa da cadeia do Ébano em jun/2026: https://dofustouchatlas.com/en/noticias/index.html"
+ },
+ "esmeralda": {
+  "nome": "Dofus Esmeralda (Dofus Émeraude)",
+  "efeito": "+300 Vitalidade. Dofus Primordial (Aerafal)",
+  "onde": "Drop: Hell Mina — taxa base 0,01% sem Bonus Pack, 0,025% com Bonus Pack. Sem missão no Touch.",
+  "nivel": "140 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ (taxas base com/sem Bonus Pack; prospecção e desafios influenciam)"
+ },
+ "turquesa": {
+  "nome": "Dofus Turquesa (Dofus Turquoise)",
+  "efeito": "+11% a 20% Golpes Críticos (valor sorteado). Dofus Primordial (Aguabrial)",
+  "onde": "Drop: Dragão Porco (Dragon Cochon) e Carvalho Mole (Chêne Mou) — taxa base 0,01% sem Bonus Pack, 0,025% com Bonus Pack. Sem missão no Touch.",
+  "nivel": "6 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ (taxas base com/sem Bonus Pack; prospecção e desafios influenciam)"
+ },
+ "carmesim": {
+  "nome": "Dofus Carmesim (Dofus Pourpre)",
+  "efeito": "+100 Potência. Dofus Primordial (Ignemikhal)",
+  "onde": "Drop: Minotoror (calabouço do Minotoror) — taxa base 0,01% sem Bonus Pack, 0,02% com Bonus Pack segundo o Papycha. Sem missão no Touch.",
+  "nivel": "6 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ — taxa com Bonus Pack (0,02%) confere no bestiário do jogo"
+ },
+ "vulbis": {
+  "nome": "Dofus Vulbis (Dofus Vulbis)",
+  "efeito": "+1 PM",
+  "onde": "Drop: Crocabulia (Santuário da Crocabulia) — taxa base raríssima, 0,003% com Bonus Pack segundo o Papycha. Sem missão no Touch.",
+  "nivel": "6 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ — taxa base sem Bonus Pack está sem % claro na fonte: confere no bestiário do jogo"
+ },
+ "magmatico": {
+  "nome": "Dofus Magmático (Dofus Magmatique)",
+  "efeito": "91 a 120 Resistência a Empurrão (valor sorteado)",
+  "onde": "Drop: raid Dark Vlad — taxa base 0,05% sem Bonus Pack, 0,125% com Bonus Pack. Sem missão no Touch.",
+  "nivel": "180 (equipar)",
+  "nota": "Fonte: https://papycha.fr/les-dofus-sur-dofus-touch/ (taxas base com/sem Bonus Pack; prospecção e desafios influenciam)"
+ }
+}

@@ -11,6 +11,8 @@ const mecanicas = require('../data/mecanicas.json');
 const cargos = require('./cargos');
 const mascotes = require('../data/mascotes.json');
 const mascoteMec = require('../data/mascote-mec.json');
+const dofusLista = require('../data/dofus.json');
+const conquistasLista = require('../data/conquistas.json');
 const { almanax } = require('./almanax');
 const { definirAviso, avisoLigado } = require('./aviso-almanax');
 const { tratarMidia } = require('./midia');
@@ -568,6 +570,25 @@ async function responder(texto, ctx) {
       const m = buscar(mascotes, resto);
       if (!m) return `Não achei esse mascote. Lista: !mascotes`;
       return `🐾 *${m.nome}*\n🍽️ Come: ${m.come}\n⭐ Atributos: ${m.atributos}\n🏁 Estágio final: ${m.final}`;
+    }
+    case 'dofus': {
+      if (!resto) {
+        const nomes = Object.values(dofusLista).map((d) => d.nome);
+        return `🥚 *Dofus do Dofus Touch* (${nomes.length})\n${nomes.join(', ')}\n\nDetalhe: !dofus <nome>`;
+      }
+      const d = buscar(dofusLista, resto);
+      if (!d) return 'Não achei esse Dofus. Lista: !dofus';
+      return `🥚 *${d.nome}* (nv. ${d.nivel})\n⭐ Efeito: ${d.efeito}\n📍 Onde pega: ${d.onde}`;
+    }
+    case 'conquistas': {
+      const faixas = {};
+      for (const c of Object.values(conquistasLista)) (faixas[c.faixa] = faixas[c.faixa] || []).push(c);
+      let txt = '🏆 *Conquistas fáceis (kamas/XP)*\n_Recompensa exata: confere no jogo._';
+      for (const f of Object.keys(faixas)) {
+        txt += `\n\n*Nível ${f}*`;
+        for (const c of faixas[f]) txt += `\n• ${c.nome} — ${c.como}`;
+      }
+      return txt;
     }
     case 'menumidia': return SUBMENUS.menumidia;
     case 'menulider': return SUBMENUS.menulider;
