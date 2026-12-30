@@ -24,6 +24,12 @@ console.log = (...args) => { if (!ehSpamDecrypt(args)) _log(...args); };
 console.error = (...args) => { if (!ehSpamDecrypt(args)) _err(...args); };
 const { escolherMetodo, pedirCodigoPareamento } = require('./src/login');
 const { iniciarAvisoAlmanax } = require('./src/aviso-almanax');
+const { deveReconectar, proximaEsperaMs } = require('./src/reconexao');
+
+// Reconexão com espera crescente (ver src/reconexao.js): sem loop de
+// conectar-e-cair a noite toda. Zera quando a conexão abre de verdade.
+let tentativasReconexao = 0;
+let reconexaoAgendada = false;
 
 // Método escolhido na primeira vez (vale pras reconexões, sem perguntar de novo).
 // O número fica só na memória: não é salvo em arquivo nenhum.
@@ -65,6 +71,9 @@ async function iniciar() {
     auth: state,
     logger: pino({ level: 'silent' }),
     browser: ['Mac OS', 'Chrome', '14.4.1'],
+    // Ping mais frequente pra sessão não esfriar dormindo no Android.
+    keepAliveIntervalMs: 15000,
+    connectTimeoutMs: 60000,
   });
 
   sock.ev.on('creds.update', saveCreds);
@@ -87,16 +96,26 @@ async function iniciar() {
       console.log('\n📱 Escaneia este QR com o WhatsApp do NÚMERO SEPARADO do bot:\n');
       qrcode.generate(qr, { small: true });
     }
-    if (connection === 'open') { console.log('✅ Fênix Bot conectado! Digita !menu num grupo pra testar.'); iniciarAvisoAlmanax(sock); }
+    if (connection === 'open') {
+      tentativasReconexao = 0;
+      console.log('✅ Fênix Bot conectado! Digita !menu num grupo pra testar.');
+      iniciarAvisoAlmanax(sock);
+    }
     if (connection === 'close') {
       const codigo = lastDisconnect && lastDisconnect.error && lastDisconnect.error.output
         ? lastDisconnect.error.output.statusCode : 0;
-      if (codigo === DisconnectReason.loggedOut) {
-        console.log('❌ Sessão desconectada pelo WhatsApp. Apaga a pasta auth/ e roda de novo pra conectar outra vez (código ou QR).');
+      if (!deveReconectar(codigo)) {
+        console.log('❌ Sessão encerrada pelo WhatsApp (código ' + codigo + '). Não vou insistir sozinho: ' +
+          'desconecta o aparelho no WhatsApp, apaga a pasta auth/ e roda de novo pra parear outra vez.');
         metodoLogin = null;
-      } else {
-        console.log('🔄 Conexão caiu (código ' + codigo + '), reconectando em 5s...');
-        setTimeout(iniciar, 5000);
+      } else if (!reconexaoAgendada) {
+        // Uma reconexão por vez: quedas repetidas não empilham timers.
+        reconexaoAgendada = true;
+        tentativasReconexao += 1;
+        const espera = proximaEsperaMs(tentativasReconexao, codigo);
+        console.log('🔄 Conexão caiu (código ' + codigo + '), tentativa ' + tentativasReconexao +
+          ': reconectando em ' + Math.round(espera / 1000) + 's...');
+        setTimeout(() => { reconexaoAgendada = false; iniciar(); }, espera);
       }
     }
   });
