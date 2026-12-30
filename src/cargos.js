@@ -48,16 +48,23 @@ function ehNumero(ctxOuId, numeroConfig) {
 function ehLiderSupremo(ctxOuId) {
   return ehNumero(ctxOuId, config().liderSupremo);
 }
+const LIDERES_PATH = path.join(__dirname, '..', 'data', 'lideres.json');
+function lideresNomeados() {
+  try { const l = JSON.parse(fs.readFileSync(LIDERES_PATH, 'utf8')); return Array.isArray(l) ? l : []; }
+  catch (e) { return []; }
+}
+function salvarLideres(l) { fs.writeFileSync(LIDERES_PATH, JSON.stringify(l, null, 1)); }
 function numerosLider(c) {
-  return [c.liderSupremo, c.dono, c.liderDesafios, ...(c.admins || [])].filter((n) => digitos(n));
+  return [c.liderSupremo, c.dono, c.liderDesafios, ...(c.admins || []), ...lideresNomeados()]
+    .filter((n) => digitos(n));
 }
 function temLider() {
   return numerosLider(config()).length > 0;
 }
-// Líder 👑 inclui o Mônica (ele pode tudo que o líder pode).
+// Líder 👑 inclui a Mônica (ela pode tudo que o líder pode).
 function ehLider(ctxOuId) {
   const c = config();
   return numerosLider(c).some((n) => ehNumero(ctxOuId, n));
 }
 
-module.exports = { config, digitos, variantes, mesmoNumero, ehLiderSupremo, ehLider, temLider };
+module.exports = { config, digitos, variantes, mesmoNumero, ehLiderSupremo, ehLider, temLider, lideresNomeados, salvarLideres };

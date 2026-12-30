@@ -8,6 +8,7 @@ const sets = require('../data/sets.json');
 const classes = require('../data/classes.json');
 const montarias = require('../data/montarias.json');
 const mecanicas = require('../data/mecanicas.json');
+const cargos = require('./cargos');
 const { almanax } = require('./almanax');
 const { definirAviso, avisoLigado } = require('./aviso-almanax');
 const { tratarMidia } = require('./midia');
@@ -217,6 +218,16 @@ _!video link do vídeo_
   menulider: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *LÍDER*
 *!aprovacoes*
+_!aprovacoes_
+
+*!lider*
+_!lider @pessoa_
+
+*!lideres*
+_!lideres_
+
+*!tirarlider*
+_!tirarlider @pessoa_
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
   menujogos: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *JOGOS*
@@ -545,6 +556,31 @@ async function responder(texto) {
       return mecanicas[cmd] ? mecanicas[cmd].texto : null;
     case 'menumidia': return SUBMENUS.menumidia;
     case 'menulider': return SUBMENUS.menulider;
+    case 'lider': {
+      if (!cargos.ehLiderSupremo(ctx)) return '🔒 Só a *Mônica* 👑 pode dar cargo de líder.';
+      const alvo = (ctx.mencoes && ctx.mencoes[0]) || '';
+      const numero = cargos.digitos(String(alvo).split('@')[0]);
+      if (!numero) return 'Uso: *!lider @pessoa* — marca a pessoa na mensagem.';
+      const lista = cargos.lideresNomeados();
+      if (lista.some((n) => cargos.mesmoNumero(n, numero))) return '👑 Essa pessoa já é líder.';
+      lista.push(numero);
+      cargos.salvarLideres(lista);
+      return `👑 Pronto! @${numero} agora é *líder* do Fênix Bot.`;
+    }
+    case 'tirarlider': {
+      if (!cargos.ehLiderSupremo(ctx)) return '🔒 Só a *Mônica* 👑 pode tirar cargo de líder.';
+      const alvo = (ctx.mencoes && ctx.mencoes[0]) || '';
+      const numero = cargos.digitos(String(alvo).split('@')[0]);
+      if (!numero) return 'Uso: *!tirarlider @pessoa* — marca a pessoa na mensagem.';
+      const lista = cargos.lideresNomeados().filter((n) => !cargos.mesmoNumero(n, numero));
+      cargos.salvarLideres(lista);
+      return `👑 @${numero} não é mais líder.`;
+    }
+    case 'lideres': {
+      const lista = cargos.lideresNomeados();
+      if (!lista.length) return '👑 Nenhum líder nomeado ainda. A Mônica nomeia com *!lider @pessoa*.';
+      return '👑 *Líderes do Fênix Bot*\n' + lista.map((n) => '• @' + n).join('\n');
+    }
     case 'menujogos': return SUBMENUS.menujogos;
     case 'ajuda': case 'help': return AJUDA;
     case 'almanax': return fmtAlmanax(norm(resto).startsWith('amanha'));
