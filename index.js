@@ -117,7 +117,12 @@ async function iniciar() {
             msg.message.extendedTextMessage.contextInfo &&
             msg.message.extendedTextMessage.contextInfo.mentionedJid) || [],
           chatId: msg.key.remoteJid,
-          userId: msg.key.participant || msg.key.remoteJid,
+          // Identidade estável: se o WhatsApp entregar LID + número real
+          // (participantAlt), usa o número real como userId — perfil,
+          // kamenis e AlmaHero não se dividem entre as duas identidades.
+          userId: (msg.key.participantAlt && String(msg.key.participant || '').endsWith('@lid'))
+            ? msg.key.participantAlt
+            : (msg.key.participant || msg.key.remoteJid),
           userIdAlt: msg.key.participantAlt || msg.key.remoteJidAlt || undefined,
           userName: msg.pushName || undefined,
           participantes: async () => {
