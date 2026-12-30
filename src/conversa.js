@@ -54,9 +54,14 @@ function config() {
 }
 function configIA() {
   const ia = config().ia || {};
+  // Chave em arquivo separado (data/chave-gemini.txt): a atualização do
+  // GitHub sobrescreve o config.json, mas não toca nesse arquivo.
+  let chaveArquivo = '';
+  try { chaveArquivo = fs.readFileSync(path.join(__dirname, '..', 'data', 'chave-gemini.txt'), 'utf8').trim(); } catch (e) { /* sem arquivo */ }
+  const chaveConfig = /cola-tua-chave/i.test(String(ia.chave || '')) ? '' : String(ia.chave || '').trim();
   return {
     url: String(ia.url || '').trim() || 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
-    chave: /cola-tua-chave/i.test(String(ia.chave || '')) ? '' : String(ia.chave || '').trim(),
+    chave: chaveArquivo || chaveConfig,
     modelo: String(ia.modelo || '').trim() || 'gemini-3.5-flash-lite',
   };
 }
