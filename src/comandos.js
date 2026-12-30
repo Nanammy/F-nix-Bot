@@ -532,7 +532,7 @@ async function fmtAlmanax(amanha) {
 }
 
 // Recebe o texto da mensagem; retorna a resposta ou null (ignora).
-async function responder(texto) {
+async function responder(texto, ctx) {
   const t = (texto || '').trim();
   if (!t.startsWith('!')) return null;
   const partes = t.slice(1).split(/\s+/);
@@ -653,7 +653,7 @@ async function tratarMensagem(texto, ctx) {
     return `📅 Aviso do Almanax aqui: *${avisoLigado(ctx.chatId) ? 'ligado' : 'desligado'}* (9h, 13h e 19h).\nUsa *!avisoalmanax on* ou *!avisoalmanax off*.`;
   }
   if (ctx) { const conv = await tratarConversa(texto, ctx); if (conv) return conv; }
-  return responder(texto);
+  return responder(texto, ctx);
 }
 
 module.exports = { responder, tratarMensagem, MENU };
