@@ -36,6 +36,13 @@ const MENU = `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
    🦉 *FÊNIX BOT*
 _Dofus Touch_
 
+🔥 *Guia Fênix chegou!* 🔥
+Tudo do Dofus Touch num lugar só, em português e verificado: 382 missões, 92 calabouços, profissões, monstros, sets, classes e mecânicas, com busca rápida.
+A diferença pro bot: aqui tu navega, filtra por nível, favorita e marca o que já fez, sem esperar resposta no grupo. O Almanax do dia já aparece na tela inicial.
+👇👇👇
+*https://is.gd/IJcq9h*
+👆👆👆
+
 🌷 *TODO DIA*
 *!menudia*
 
