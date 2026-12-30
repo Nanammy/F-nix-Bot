@@ -151,7 +151,11 @@ async function perguntarIA(texto, ctx) {
         signal: ctrl.signal,
       });
       if (resp.status === 429) return AVISO_LIMITE;
-      if (!resp.ok) return AVISO_ERRO;
+      if (!resp.ok) {
+        const detalhe = await resp.text().catch(() => '');
+        console.log('[conversa] Gemini respondeu', resp.status, detalhe.slice(0, 300));
+        return AVISO_ERRO;
+      }
       const dados = await resp.json();
       resposta = dados && dados.choices && dados.choices[0] &&
         dados.choices[0].message && dados.choices[0].message.content;
@@ -159,6 +163,7 @@ async function perguntarIA(texto, ctx) {
       clearTimeout(timer);
     }
   } catch (e) {
+    console.log('[conversa] erro de rede:', e && e.message);
     return AVISO_ERRO;
   }
   resposta = String(resposta || '').trim();
