@@ -46,7 +46,11 @@ function ehNumero(ctxOuId, numeroConfig) {
 }
 
 function ehLiderSupremo(ctxOuId) {
-  return ehNumero(ctxOuId, config().liderSupremo);
+  const c = config();
+  if (ehNumero(ctxOuId, c.liderSupremo)) return true;
+  // No grupo o WhatsApp entrega a Mônica como LID (sem número): aceita o LID dela.
+  const lid = digitos(c.liderSupremoLid);
+  return Boolean(lid) && idsDe(ctxOuId).some((id) => digitos(String(id).split('@')[0]) === lid);
 }
 const LIDERES_PATH = path.join(__dirname, '..', 'data', 'lideres.json');
 function lideresNomeados() {
