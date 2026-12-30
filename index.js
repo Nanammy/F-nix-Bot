@@ -158,7 +158,7 @@ async function iniciar() {
           },
           enviar: (payload) => sock.sendMessage(msg.key.remoteJid, payload, { quoted: msg }),
         };
-        if (/^!(lider|tirarlider|aprovacoes|conversa|jogos)\b/i.test(texto)) {
+        if (/^!(l[ií]der|tirarl[ií]der|aprova[cç][oõ]es|conversa|jogos)/i.test(texto)) {
           console.log('[cargo]', texto.split(' ')[0], 'de', ctx.userId, 'alt', ctx.userIdAlt || '-');
         }
         const resposta = await tratarMensagem(texto, ctx);
