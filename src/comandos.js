@@ -9,6 +9,8 @@ const classes = require('../data/classes.json');
 const montarias = require('../data/montarias.json');
 const mecanicas = require('../data/mecanicas.json');
 const cargos = require('./cargos');
+const mascotes = require('../data/mascotes.json');
+const mascoteMec = require('../data/mascote-mec.json');
 const { almanax } = require('./almanax');
 const { definirAviso, avisoLigado } = require('./aviso-almanax');
 const { tratarMidia } = require('./midia');
@@ -206,6 +208,9 @@ _!invocacoes_
 
 *!xp-profissao*
 _!xp-profissao_
+
+*!mascotemec*
+_!mascotemec_
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
   menumidia: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *MÍDIA*
@@ -554,6 +559,16 @@ async function responder(texto, ctx) {
     case 'critico': case 'iniciativa': case 'sabedoria': case 'invocacoes':
     case 'desafios': case 'xp-profissao':
       return mecanicas[cmd] ? mecanicas[cmd].texto : null;
+    case 'mascotemec': return mascoteMec.texto;
+    case 'mascotes': {
+      const nomes = Object.values(mascotes).map((m) => m.nome);
+      return `🐾 *Mascotes do Dofus Touch* (${nomes.length})\n${nomes.join(', ')}\n\nDetalhe: !mascote <nome> · Mecânica: !mascotemec`;
+    }
+    case 'mascote': {
+      const m = buscar(mascotes, resto);
+      if (!m) return `Não achei esse mascote. Lista: !mascotes`;
+      return `🐾 *${m.nome}*\n🍽️ Come: ${m.come}\n⭐ Atributos: ${m.atributos}\n🏁 Estágio final: ${m.final}`;
+    }
     case 'menumidia': return SUBMENUS.menumidia;
     case 'menulider': return SUBMENUS.menulider;
     case 'lider': {

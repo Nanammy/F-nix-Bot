@@ -1,0 +1,695 @@
+{
+ "amphibulle": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "30 Sorte, 10 Fuga",
+  "nome": "Anfibolha (Amphibulle)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + Atlas (Amphibubble fixo)"
+ },
+ "atouin": {
+  "atributos": "Cura ou Dano conforme o alimento; ganho por refeição: confere no jogo",
+  "come": "bolota, castanha-de-caju, noz-pecã, avelã (gland, noix de cajou, noix de pécan, noisette); intervalo 5–720h",
+  "final": "17 Cura OU 17 Dano (máx. sob hormônio; escolher um, não soma)",
+  "nome": "Atouin (Atouin)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ (tabelas atualizadas 01/11/2024)"
+ },
+ "bebe-pandawa": {
+  "atributos": "+1 Potência por refeição válida (enciclopédia oficial Touch)",
+  "come": "avelã, arroz (noisette, riz); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Bebê Pandawa (Bébé Pandawa)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + enciclopédia oficial dofus-touch.com (Bébé Pandawa)"
+ },
+ "bwak-agua": {
+  "atributos": "+1 Sorte, +1% Resistência Água ou +1 Vitalidade por refeição válida, conforme o alimento (oficial Touch)",
+  "come": "Sorte: sementes de gergelim/girassol selvagem/papoula/linho/cânhamo; % Água: castanha-de-caju/pecã; Vitalidade: bolota, avelã; intervalo 5–720h",
+  "final": "110 Sorte OU 27% Resistência Água OU 110 Vitalidade (máx. sob hormônio; não soma)",
+  "nome": "Bwak de Água (Bwak d'Eau)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + enciclopédia oficial dofus-touch.com (Bwak d'Eau) + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en"
+ },
+ "bwak-ar": {
+  "atributos": "+1 Agilidade, +1% Resistência Ar ou +1 Vitalidade por refeição válida, conforme o alimento (oficial Touch)",
+  "come": "Agilidade: sementes de gergelim/girassol selvagem/papoula/linho/cânhamo; % Ar: castanha-de-caju/pecã; Vitalidade: bolota, avelã; intervalo 5–720h",
+  "final": "110 Agilidade OU 27% Resistência Ar OU 110 Vitalidade (máx. sob hormônio; não soma)",
+  "nome": "Bwak de Ar (Bwak d'Air)",
+  "nota": "fonte https://www.dofus-touch.com/fr/mmorpg/encyclopedie/familiers/2076-air-bwak + https://papycha.fr/familiers-et-montilliers/"
+ },
+ "bwak-fogo": {
+  "atributos": "+1 Inteligência, +1% Resistência Fogo ou +1 Vitalidade por refeição válida, conforme o alimento (oficial Touch)",
+  "come": "Inteligência: sementes de gergelim/girassol selvagem/papoula/linho/cânhamo; % Fogo: castanha-de-caju/pecã; Vitalidade: bolota, avelã; intervalo 5–720h",
+  "final": "110 Inteligência OU 27% Resistência Fogo OU 110 Vitalidade (máx. sob hormônio; não soma)",
+  "nome": "Bwak de Fogo (Bwak de Feu)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + enciclopédia oficial dofus-touch.com (Bwak de Feu; corrige o 'terra' da tabela do Papycha)"
+ },
+ "bwak-terra": {
+  "atributos": "+1 Força, +1% Resistência Terra ou +1 Vitalidade por refeição válida, conforme o alimento (oficial Touch)",
+  "come": "Força: sementes de gergelim/girassol selvagem/papoula/linho/cânhamo; % Terra: castanha-de-caju/pecã; Vitalidade: bolota, avelã; intervalo 5–720h",
+  "final": "110 Força OU 27% Resistência Terra OU 110 Vitalidade (máx. sob hormônio; não soma)",
+  "nome": "Bwak de Terra (Bwak de Terre)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + enciclopédia oficial dofus-touch.com (Bwak de Terre)"
+ },
+ "bworky": {
+  "atributos": "Pods; alimento exato e ganho por refeição: confere no jogo",
+  "come": "Papycha lista peixe/carne, mas isso não bate com o bônus de pods — confere no jogo; intervalo 5–720h",
+  "final": "1100 Pods (máx. sob hormônio)",
+  "nome": "Bworky (Bworky)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en (cresce comendo, +1100 Pods)"
+ },
+ "chacha": {
+  "atributos": "Cada alimento sobe só o atributo dele; ganho por refeição: confere no jogo",
+  "come": "Agilidade: pena/ovo de Tofu, asa de Tofu maligno; Força: orelha de Tiwabbit/Grand Pa Wabbit; Inteligência: pena de Kwak (gelo/chama/vento/terra), camarão esvaziado (greuvette), goujon esvaziado; Sorte: dente de larva campestre, truta esvaziada; Vitalidade: sangue de vampiro; % Neutro: geleia de morango/menta/azulada; intervalo 5–720h",
+  "final": "110 Agilidade OU 110 Força OU 110 Inteligência OU 110 Sorte OU 110 Vitalidade OU 27% Resistência Neutra (máx. sob hormônio; não soma)",
+  "nome": "Chacha (Chacha)",
+  "nota": "fonte https://www.dofus-touch.com/fr/mmorpg/encyclopedie/familiers/1728-chacha + https://papycha.fr/familiers-et-montilliers/ + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en"
+ },
+ "chacha-angora": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "peixe, carne (só carne e peixe, oficial Touch); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Chacha Angorá (Chacha Angora)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + enciclopédia oficial dofus-touch.com (Chacha Angora) + Atlas (+75 Power)"
+ },
+ "chacha-branco": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "15 Vitalidade",
+  "nome": "Chacha Branco (Chacha Blanc)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "chacha-tigrado": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "peixe; intervalo 5–720h — Papycha diz que não se encontra no jogo, embora esteja na enciclopédia: confere no jogo",
+  "final": "75 Potência (Papycha)",
+  "nome": "Chacha Tigrado (Chacha Tigré)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ (existência no Touch atual não confirmada)"
+ },
+ "chienchien": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "60 Vitalidade",
+  "nome": "Cãozinho (Chienchien)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "corbac-malvado": {
+  "atributos": "Prospecção; ganho por refeição: confere no jogo",
+  "come": "ossos (os); intervalo 5–720h",
+  "final": "90 Prospecção (máx. sob hormônio)",
+  "nome": "Corbac Malvado (Vilain Petit Corbac)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "cromeugnon": {
+  "atributos": "Vitalidade em patamares de 10; ganho por refeição: confere no jogo",
+  "come": "Frostiz; intervalo 5–720h",
+  "final": "550 Vitalidade (máx. sob hormônio)",
+  "nome": "Cromeugnon (Cromeugnon)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "croum": {
+  "atributos": "Cada minério sobe a resistência do elemento dele; ganho por refeição: confere no jogo",
+  "come": "% Ar: lingote de ouro, aluminita; % Água: ebonita, criptonita; % Terra: magnesita, cobalita; % Fogo: baquelita, piruta; % Neutro: quartzo (kouartz), rutilo; intervalo 5–720h",
+  "final": "26% Resistência (um elemento: Ar, Água, Terra, Fogo ou Neutro)",
+  "nome": "Croum (Croum)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "dragoune-dourada": {
+  "atributos": "+1 Sabedoria a cada 12 Dopeuls (Papycha)",
+  "come": "almas de Dopeuls (devoradora de almas: equipada em combate)",
+  "final": "220 Sabedoria (máx. sob hormônio)",
+  "nome": "Dragoune Dourada (Dragoune Dorée)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en (+220 Wisdom)"
+ },
+ "dragoune-preta": {
+  "atributos": "+1 Sabedoria a cada 100 coquilles, 12 dragoeufs comuns, 10 nomeados do subterrâneo, 8 mobs do santuário, 5 nomeados do santuário ou 1 Crocabulia (Papycha)",
+  "come": "almas de monstros do santuário dos Dragoeufs (devoradora de almas: equipada em combate); coquille explosiva/curativa, dragoeufs imaturos/normais/despertos/nomeados",
+  "final": "220 Sabedoria (máx. sob hormônio)",
+  "nome": "Dragoune Preta (Dragoune Noire)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en (+220 Wisdom, cresce lutando)"
+ },
+ "dragoune-rosa": {
+  "atributos": "Sabedoria; ganho por refeição: confere no jogo",
+  "come": "fantasma de mascote (fantôme de familier); intervalo 5–720h",
+  "final": "220 Sabedoria (máx. sob hormônio, Papycha)",
+  "nome": "Dragoune Rosa (Dragoune Rose)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ (devblog oficial 1.60 cita 200 sem hormônio)"
+ },
+ "ecumouth": {
+  "atributos": "Dano; ganho por refeição: confere no jogo",
+  "come": "madeira de tremble (bois de tremble); intervalo 5–720h",
+  "final": "17 Dano (máx. sob hormônio)",
+  "nome": "Ecumouth (Ecumouth)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "esquilo-chenapan": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Esquilo Travesso (Ecureuil Chenapan)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "feanor": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "goujon (peixe); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Fëanor (Fëanor)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "flambourou": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "30 Inteligência, 10 Fuga",
+  "nome": "Flambourou (Flambourou)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "fotome": {
+  "atributos": "Vitalidade em patamares de 10; ganho por refeição: confere no jogo",
+  "come": "ossos (os); intervalo 5–720h",
+  "final": "550 Vitalidade (máx. sob hormônio)",
+  "nome": "Fotome (Fotome)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "givrefoux": {
+  "atributos": "Sabedoria; ganho por refeição: confere no jogo",
+  "come": "poisskaille em fricassée (prato de peixe); intervalo 5–720h",
+  "final": "220 Sabedoria (máx. sob hormônio)",
+  "nome": "Givrefoux (Givrefoux)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "gwo-tofu-barrigudo": {
+  "atributos": "+1 Sabedoria a cada 25 Tofus pequenos/doente/Halouine, 8 Tofus gordos, 5 Batofu ou 1 Tofu Real (Papycha)",
+  "come": "almas de Tofus (pequenos, doente, de Halouine, gordos, Batofu, Tofu Real) (devorador de almas)",
+  "final": "220 Sabedoria (máx. sob hormônio)",
+  "nome": "Gwo Tofu Barrigudo (Gwo Tofu Ventripotent)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "javali-combate": {
+  "atributos": "fixo",
+  "come": "não come; regenera PV ao desconectar (Papycha)",
+  "final": "70 Potência, 5% Resistência (Ar, Água, Terra, Fogo, Neutro)",
+  "nome": "Javali de Combate (Marcassin de Combat)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "koalak-sanguinario": {
+  "atributos": "Sabedoria; ganho por refeição: confere no jogo",
+  "come": "medida de sal, bumerangue Dok Alako/Mestre Koalak/Warko Marrom, tecido do Fauchalak; intervalo 5–720h",
+  "final": "220 Sabedoria (máx. sob hormônio)",
+  "nome": "Koalak Sanguinário (Koalak Sanguin)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + Atlas (Bloody Koalak, cresce comendo)"
+ },
+ "kouin-kouin": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "20 Prospecção, 200 Iniciativa",
+  "nome": "Kouin-Kouin (Kouin-Kouin)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "leopardo": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "carne (viande); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Leopardo (Léopardo)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "md-12": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "25 Prospecção",
+  "nome": "MD-12 (MD-12)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + Atlas (pré-registro servidores Tiliwan/Talok/Epsilon)"
+ },
+ "medugivre": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "55 Cura",
+  "nome": "Medugivre (Médugivre)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "mimistrale": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "30 Agilidade, 10 Fuga",
+  "nome": "Mimistrale (Mimistrale)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "mini-wa": {
+  "atributos": "Cada alimento sobe só o atributo dele; ganho por refeição: confere no jogo",
+  "come": "Inteligência: peixe; Agilidade: semente; Sorte: óleo; Força: carne; intervalo 5–720h",
+  "final": "110 Inteligência OU 110 Agilidade OU 110 Sorte OU 110 Força (máx. sob hormônio; não soma)",
+  "nome": "Mini Wa (Mini Wa)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "minimino": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "pena de Tofu, ovo de Tofu, asa de Tofu maligno; intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Minimino (Minimino)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "nomoon": {
+  "atributos": "Prospecção; ganho por refeição: confere no jogo",
+  "come": "flor de Gloutovore, pétala de Trukikol, folha de Grokoko, broto de Fourbasse; intervalo 5–720h",
+  "final": "90 Prospecção (máx. sob hormônio)",
+  "nome": "Nomoon (Nomoon)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "peki": {
+  "atributos": "Vitalidade em patamares de 10; ganho por refeição: confere no jogo",
+  "come": "madeira de bambu (normal/sombria/dourada), arroz, semente de pandouille; intervalo 5–720h",
+  "final": "550 Vitalidade (máx. sob hormônio)",
+  "nome": "Péki (Péki)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "pequeno-cao-preto": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "peixe (poisson); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Pequeno Cãozinho Preto (Petit Chienchien Noir)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "pequeno-chacha-branco": {
+  "atributos": "Iniciativa em patamares de 10; ganho por refeição: confere no jogo",
+  "come": "carne (viande); intervalo 5–720h",
+  "final": "2100 Iniciativa (máx. sob hormônio)",
+  "nome": "Pequeno Chacha Branco (Petit Chacha Blanc)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "piu-amarelo": {
+  "atributos": "Agilidade; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "110 Agilidade (máx. sob hormônio)",
+  "nome": "Piu Amarelo (Pioute Jaune)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "piu-azul": {
+  "atributos": "Sorte; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "110 Sorte (máx. sob hormônio)",
+  "nome": "Piu Azul (Pioute Bleu)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en (Blue Piwin +110 Chance, cresce comendo)"
+ },
+ "piu-rosa": {
+  "atributos": "Cura; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "55 Cura (máx. sob hormônio)",
+  "nome": "Piu Rosa (Pioute Rose)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "piu-verde": {
+  "atributos": "Força; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "110 Força (máx. sob hormônio)",
+  "nome": "Piu Verde (Pioute Vert)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "piu-vermelho": {
+  "atributos": "Inteligência; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "110 Inteligência (máx. sob hormônio)",
+  "nome": "Piu Vermelho (Pioute Rouge)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "piu-violeta": {
+  "atributos": "Dano; ganho por refeição: confere no jogo",
+  "come": "sementes (graine); intervalo 5–720h",
+  "final": "17 Dano (máx. sob hormônio)",
+  "nome": "Piu Violeta (Pioute Violet)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "platypus": {
+  "atributos": "Dano; ganho por refeição: confere no jogo",
+  "come": "vertgely, rougely, blugely, multygely (geleias); intervalo 5–720h — obtenção incerta no Papycha: confere no jogo",
+  "final": "17 Dano (Papycha)",
+  "nome": "Ornitorrinco (Platypus)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "ross": {
+  "atributos": "Cura; ganho por refeição: confere no jogo",
+  "come": "cenoura (cawotte), plantas; intervalo 5–720h",
+  "final": "55 Cura (máx. sob hormônio)",
+  "nome": "Ross (Ross)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tapipou": {
+  "atributos": "fixo",
+  "come": "não come (fixo, Papycha: N/A)",
+  "final": "30 Força, 10 Fuga",
+  "nome": "Tapipou (Tapipou)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tirubim": {
+  "atributos": "Pods em patamares de 10; ganho por refeição: confere no jogo",
+  "come": "peixe (poisson); intervalo 5–720h",
+  "final": "1100 Pods (máx. sob hormônio)",
+  "nome": "Tirubim (Tirubim)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tofu-barrigudo": {
+  "atributos": "+1 Inteligência a cada 30 Kannibouls ou 1 Kanniboul Ebil (Papycha)",
+  "come": "almas de Kannibouls (devorador de almas)",
+  "final": "110 Inteligência (máx. sob hormônio)",
+  "nome": "Tofu Barrigudo (Tofu Ventru)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tofu-bontariano": {
+  "atributos": "+10 Iniciativa a cada 5 monstros (Papycha)",
+  "come": "almas de Chevaucheur de Karne e Gobelin (devorador de almas: equipado em combate)",
+  "final": "2100 Iniciativa (máx. sob hormônio)",
+  "nome": "Tofu Bontariano (Tofu Bontarien)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + https://dofustouchatlas.com/mascotas/index.html?tipo=mascota&lang=en (+2100 Initiative)"
+ },
+ "tofu-brakmariano": {
+  "atributos": "+1 Potência a cada 35 Craqueleurs comuns ou 1 Craqueleur Lendário (Papycha)",
+  "come": "almas de Craqueleurs (comum/das planícies, craqueboule, craquebille, lendário) (devorador de almas)",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Tofu Brakmariano (Tofu Brâkmarien)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + Atlas (+75 Power)"
+ },
+ "tofu-encantador": {
+  "atributos": "+1 Sorte a cada 30 Bworks pequenos, 10 do posto avançado ou 2 Bworkette (Papycha)",
+  "come": "almas dos Bworks da vila dos Bworks (devorador de almas; oficial Touch)",
+  "final": "110 Sorte (máx. sob hormônio)",
+  "nome": "Tofu Encantador (Tofu Charmant)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/ + enciclopédia oficial dofus-touch.com (Tofu Charmant) + Atlas (+110 Chance)"
+ },
+ "tofu-gelado": {
+  "atributos": "+1 Esquiva PM a cada 30–50 mobs do Havre, 15–20 da Terre, 8–10 da Taïga, 5 pelúcias, 5 Sapik, 3 Papa Nowel, 2 Minotoboule de Nowel ou 1 Père Fwetar (Papycha)",
+  "come": "almas de monstros de Nowel (Havre de Noël, Terre de Nowel, Taïga, pelúcias do Papai Nowel) (devorador de almas)",
+  "final": "54 Esquiva PM (máx. sob hormônio)",
+  "nome": "Tofu Gelado (Tofu Givré)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tofu-grudento": {
+  "atributos": "+1 Força a cada 40 mobs comuns da praia OU +1 Inteligência a cada 1 arquimonstro (oficial Touch)",
+  "come": "almas dos monstros da praia de Moon (devorador de almas; oficial Touch: Tikokoko, Kokoko, NodKoko, tartarugas, Grokoko e arquimonstros)",
+  "final": "110 Força OU 110 Inteligência (máx. sob hormônio; não soma)",
+  "nome": "Tofu Grudento (Tofu Poisseux)",
+  "nota": "fonte https://www.dofus-touch.com/fr/mmorpg/encyclopedie/familiers/14838-tofu-poisseux + https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tofu-moderado": {
+  "atributos": "+1 Agilidade a cada 25 mobs das planícies ou 1 Silf le Rasboul Majeur (Papycha)",
+  "come": "almas de monstros das planícies de Otomaï (devorador de almas)",
+  "final": "110 Agilidade (máx. sob hormônio)",
+  "nome": "Tofu Moderado (Tofu Mesuré)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "wabbit": {
+  "atributos": "Sabedoria em patamares de 2, demais atributos conforme o alimento; ganho por refeição: confere no jogo",
+  "come": "Sabedoria: cenoura (cawotte), coxa de Wabbit; Sorte: folha de menta selvagem; Inteligência: trevo de 5 folhas; Força: fruto de palmeira, seiva de Abraknyde retrabalhada; Agilidade: flor de Blop coco/reinette/griotte/indigo; intervalo 5–720h",
+  "final": "110 Sabedoria OU 110 Sorte OU 110 Inteligência OU 110 Força OU 110 Agilidade (máx. sob hormônio; não soma)",
+  "nome": "Wabbit (Wabbit)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "walk": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "peixe (poisson); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Walk (Walk)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "willy-relou": {
+  "atributos": "Potência; ganho por refeição: confere no jogo",
+  "come": "carne (viande); intervalo 5–720h",
+  "final": "75 Potência (máx. sob hormônio)",
+  "nome": "Willy, o Chato (Willy le Relou)",
+  "nota": "fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "contador-belefones-aparencia-1": {
+  "nome": "Aparência de mascote do Contador de Beléfones n.º 1 (nome confere no jogo na loja)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Patamar de 25.000 Beléfones criados desbloqueado em 28/nov; grátis na loja do Touch até 5/jan/2027 8h Paris; nome individual não consta no texto oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773129-compteur-bellaphones"
+ },
+ "contador-belefones-aparencia-2": {
+  "nome": "Aparência de mascote do Contador de Beléfones n.º 2 (nome confere no jogo na loja)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Patamar de 50.000 Beléfones criados desbloqueado em 3/dez; grátis na loja do Touch até 5/jan/2027 8h Paris; nome individual não consta no texto oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773129-compteur-bellaphones"
+ },
+ "contador-belefones-aparencia-3": {
+  "nome": "Aparência de mascote do Contador de Beléfones n.º 3 (nome confere no jogo na loja)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Patamar de 100.000 Beléfones criados desbloqueado em 9/dez; grátis na loja do Touch até 5/jan/2027 8h Paris; nome individual não consta no texto oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773129-compteur-bellaphones"
+ },
+ "contador-belefones-aparencia-4": {
+  "nome": "Aparência de mascote do Contador de Beléfones n.º 4 (nome confere no jogo na loja)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Patamar de 150.000 Beléfones criados desbloqueado em 11/dez; grátis na loja do Touch até 5/jan/2027 8h Paris; nome individual não consta no texto oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773129-compteur-bellaphones"
+ },
+ "contador-belefones-aparencia-5": {
+  "nome": "Aparência de mascote do Contador de Beléfones n.º 5 (nome confere no jogo na loja)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Patamar de 225.000 Beléfones criados desbloqueado em 23/dez; grátis na loja do Touch até 5/jan/2027 8h Paris; nome individual não consta no texto oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773129-compteur-bellaphones"
+ },
+ "contador-belefones-aparencia-6": {
+  "nome": "Aparência de mascote do Contador de Beléfones n.º 6 (nome confere no jogo na loja)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Próximo patamar anunciado: 250.000 Beléfones criados (ainda não desbloqueado na fonte, crawled 23/dez/2026); grátis na loja até 5/jan/2027 8h Paris se desbloqueado; nome individual não consta no texto oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773129-compteur-bellaphones"
+ },
+ "aglagland": {
+  "nome": "Aglagland",
+  "come": "confere no jogo (fonte oficial só confirma que é um dos 6 mascotes de inverno da Mystery Box de Nowel; não diz se é aparência ou mascote com stats)",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "Mystery Box de Nowel, brinde em compra Prestige 24-29/dez na notícia oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773695-nowel-adoptez-familier"
+ },
+ "cadob-hermann": {
+  "nome": "Cadob’Hermann",
+  "come": "confere no jogo (fonte oficial só confirma que é um dos 6 mascotes de inverno da Mystery Box de Nowel; não diz se é aparência ou mascote com stats)",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "Mystery Box de Nowel, brinde em compra Prestige 24-29/dez na notícia oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773695-nowel-adoptez-familier"
+ },
+ "pikip": {
+  "nome": "Pikip",
+  "come": "confere no jogo (fonte oficial só confirma que é um dos 6 mascotes de inverno da Mystery Box de Nowel; não diz se é aparência ou mascote com stats)",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "Mystery Box de Nowel, brinde em compra Prestige 24-29/dez na notícia oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773695-nowel-adoptez-familier"
+ },
+ "pykagla": {
+  "nome": "Pykagla",
+  "come": "confere no jogo (fonte oficial só confirma que é um dos 6 mascotes de inverno da Mystery Box de Nowel; não diz se é aparência ou mascote com stats)",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "Mystery Box de Nowel, brinde em compra Prestige 24-29/dez na notícia oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773695-nowel-adoptez-familier"
+ },
+ "roqueleon": {
+  "nome": "Roquéléon",
+  "come": "confere no jogo (fonte oficial só confirma que é um dos 6 mascotes de inverno da Mystery Box de Nowel; não diz se é aparência ou mascote com stats)",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "Mystery Box de Nowel, brinde em compra Prestige 24-29/dez na notícia oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773695-nowel-adoptez-familier"
+ },
+ "storf": {
+  "nome": "Storf",
+  "come": "confere no jogo (fonte oficial só confirma que é um dos 6 mascotes de inverno da Mystery Box de Nowel; não diz se é aparência ou mascote com stats)",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "Mystery Box de Nowel, brinde em compra Prestige 24-29/dez na notícia oficial. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773695-nowel-adoptez-familier"
+ },
+ "rafal": {
+  "nome": "Rafal",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mascote de aparência dragonete inspirado em Aerafal; Mystery Box Dragon de loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773061-dragon-cadeau-rien"
+ },
+ "brial": {
+  "nome": "Brial",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mascote de aparência dragonete inspirado em Aguabrial; Mystery Box Dragon de loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773061-dragon-cadeau-rien"
+ },
+ "dakal": {
+  "nome": "Dakal",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mascote de aparência dragonete inspirado em Dardondakal; Mystery Box Dragon de loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773061-dragon-cadeau-rien"
+ },
+ "mikhal": {
+  "nome": "Mikhal",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mascote de aparência dragonete inspirado em Ignemikhal; Mystery Box Dragon de loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773061-dragon-cadeau-rien"
+ },
+ "kourial": {
+  "nome": "Kourial",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mascote de aparência dragonete inspirado em Terrakourial; Mystery Box Dragon de loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773061-dragon-cadeau-rien"
+ },
+ "salar": {
+  "nome": "Salar",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mascote de aparência dragonete inspirado em Grougalorasalar; Mystery Box Dragon de loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1773061-dragon-cadeau-rien"
+ },
+ "tofu-viajante": {
+  "nome": "Tofu Viajante (Tofu Voyageur)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mystery Box do Viajante, loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1768845-retour-boutique-mystery-box-voyageur-offerte"
+ },
+ "floraxol": {
+  "nome": "Floraxol",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "FloraPack, loja. fonte https://dofus-touch.com/fr/mmorpg/actualites/news/1766229-saison-fleurs-polters"
+ },
+ "pol-vervaine": {
+  "nome": "Pol Vervaine",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mystery Box Polter, loja; fonte lista como 'Familier Pol Vervaine' sem dizer aparência/stats — confere no jogo. fonte https://dofus-touch.com/fr/mmorpg/actualites/news/1766229-saison-fleurs-polters"
+ },
+ "decisse": {
+  "nome": "Décisse",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Mystery Box Twitch (Twitch Drops); fonte não diz aparência/stats — confere no jogo. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1763005-twitch-drops-celebrer-arrivee-compagnons"
+ },
+ "chachorigami": {
+  "nome": "Chachorigami",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Evento do Dédale: terminar uma run. fonte https://dofus-touch.com/fr/mmorpg/actualites/news/1770662-evenement-collectez-recits-dedale-gagnez-familier"
+ },
+ "dragovention": {
+  "nome": "Dragovention",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Ankama Convention/Japan Expo, cartão raspável. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1770037-ankama-convention-25-ans-dofus-touch"
+ },
+ "dragziel": {
+  "nome": "Dragziel",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Recompensa da Joute des Abîmes (PvP). fonte https://www.dofus-touch.com/fr/mmorpg/actualites/devblog/billets/1761861-joute-abimes-4"
+ },
+ "faon-elante": {
+  "nome": "Filhotinho Élante (Faon Élante)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Pack Bestiale (assinatura). fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1763541-bestiale-maintenant-streaming-ankama-launcher-krosmoz"
+ },
+ "mao-de-cera": {
+  "nome": "Mão de Cera (Main de Cire)",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Pack Lance Dur (assinatura). fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1765057-derniere-aventure-lance-dur-version-longue"
+ },
+ "tutuyutu": {
+  "nome": "Tutuyutu",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Recompensa de beta (colorível). fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1696042-gagnez-recompense-beta"
+ },
+ "gelatile": {
+  "nome": "Gélatile",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "TemporiX: recompensa ligada ao Dofus Ocre na missão principal. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1771532-temporix-exploits-recompenses"
+ },
+ "shuricorbac": {
+  "nome": "Shuricorbac",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Pack Ninja Mestre Nunchaku, loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1765849-packs-ninjas"
+ },
+ "lalame": {
+  "nome": "Lalame",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Packs Imaculados/Herói, loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1768418-packs-immacules-arrive-fois-vie-aventurier"
+ },
+ "lalafange": {
+  "nome": "Lalafange",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Pack Herói Imaculado, loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1768418-packs-immacules-arrive-fois-vie-aventurier"
+ },
+ "ankadrak": {
+  "nome": "Ankadrak",
+  "come": "Mascote de aparência: não come por si — quem come é o mascote equipado por baixo (confere no jogo)",
+  "atributos": "Sem atributo próprio na fonte Touch; vale o do mascote equipado por baixo — confere no jogo",
+  "final": "Sem stats próprias na fonte Touch (aparência) — confere no jogo",
+  "nota": "Pack dos 25 anos, loja. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1766453-pack-25-pack-primordial"
+ },
+ "shubi": {
+  "nome": "Shubi",
+  "come": "confere no jogo",
+  "atributos": "confere no jogo",
+  "final": "confere no jogo",
+  "nota": "TemporiX: passar o primeiro patamar da Ilha da Ascensão. fonte https://www.dofus-touch.com/fr/mmorpg/actualites/news/1771532-temporix-exploits-recompenses"
+ },
+ "bontique": {
+  "nome": "Bontique",
+  "come": "Almas de monstros dos esgotos (equipado em combate)",
+  "atributos": "Vitalidade: +10 a cada X almas conforme o monstro (ex.: 100/60/35/25; chefes 5/1)",
+  "final": "550 de Vitalidade",
+  "nota": "Evento Guerra das Cidades / abertura de servidores novos. Tabelas Papycha atualizadas 01/11/2024; confere no jogo se mudou depois. fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "brakarien": {
+  "nome": "Brakariano (Brâkarien)",
+  "come": "Almas de monstros dos esgotos (equipado em combate)",
+  "atributos": "Vitalidade: +10 a cada X almas conforme o monstro (ex.: 100/60/35/25; chefes 5/1)",
+  "final": "550 de Vitalidade",
+  "nota": "Evento Guerra das Cidades / abertura de servidores novos. Tabelas Papycha atualizadas 01/11/2024; confere no jogo se mudou depois. fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "gerbouille": {
+  "nome": "Gerbouille",
+  "come": "Almas de monstros da orla/floresta dos Abraknydes (equipado em combate)",
+  "atributos": "Potência: +1 a cada 45/30/20 almas conforme a zona; Abraknyde Ancestral 5, Chêne Mou 1",
+  "final": "70 de Potência",
+  "nota": "Prémio de torneios/concursos; Papycha nota que hoje o prémio de torneio passou a ser Frelourson de aparência. Tabelas Papycha atualizadas 01/11/2024; confere no jogo se mudou depois. fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "fenix-mascote": {
+  "nome": "Fénix (Phénix)",
+  "come": "Almas de Bwak/Kwak/Kwakere (equipado em combate)",
+  "atributos": "Sabedoria + Prospecção: +1/+1 a cada 100/80/60 almas; Kwakwa 5",
+  "final": "45 de Prospecção e 45 de Sabedoria",
+  "nota": "Oferecido após longa inatividade (3 ou 6 meses, segundo Papycha). Tabelas Papycha atualizadas 01/11/2024; confere no jogo se mudou depois. fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "chacha-das-glaces": {
+  "nome": "Chacha das Neves (Chacha des Glaces)",
+  "come": "Almas de Wabbits (equipado em combate)",
+  "atributos": "Prospecção: +1 a cada 40 almas (ilhas Wabbit) / 30 (subterrâneos); Wa Wabbit/Wobot 1",
+  "final": "90 de Prospecção",
+  "nota": "Mystery Box de Mascotes / Calendário do Advento. Tabelas Papycha atualizadas 01/11/2024; confere no jogo se mudou depois. fonte https://papycha.fr/familiers-et-montilliers/"
+ },
+ "tofu-givre": {
+  "nome": "Tofu Gelado (Tofu Givré)",
+  "come": "Almas de monstros de Nowel (equipado em combate)",
+  "atributos": "Esquiva de PM: +1 a cada 30-50 almas (Havre) / 15-20 (Terra de Nowel) / 8-10 (Taiga), chefes menos",
+  "final": "54 de Esquiva de PM (Papycha nota Kokiroule com +1)",
+  "nota": "Mystery Box de Mascotes / Calendário do Advento. Tabelas Papycha atualizadas 01/11/2024; confere no jogo se mudou depois. fonte https://papycha.fr/familiers-et-montilliers/"
+ }
+}
