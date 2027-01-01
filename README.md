@@ -81,9 +81,17 @@ Atalho pra quem não quer digitar toda vez que apagar a sessão: `NUMERO_BOT=556
 | `/perfil` ou `!perfil` | só consulta: fichas, kamenis 🪙, AlmaHero 🤝, desafio do dia e Almanax feito ou não |
 | `/jogos on/off/status` | (só ADM do grupo ou líder 👑) liga/desliga os jogos da conversa |
 | `/conversa on/off/status` | (só ADM do grupo ou líder 👑) liga/desliga o modo conversa: ligado, o bot só responde quando chamam ele no fim da mensagem com `fênix?.` (com ou sem acento) |
+| `!dica <texto>` / `!bug <texto>` / `!sugestao <texto>` / `!comentario <texto>` | manda dica, bug, sugestão ou comentário pra Mônica e pros líderes; o bot confirma com o número do relato |
+| `!relatos` / `!relatos todos` / `!relato <número>` / `!resolver relato <número>` | (só a Mônica 👑 e líderes) lista relatos abertos ou todos, abre um relato e marca como resolvido |
 | `/ajuda` | como usar |
 
 Sem acento e com maiúscula funciona igual (`!CALABOUCO SKEUNK`).
+
+## Dicas, bugs, sugestões e comentários 📝
+
+Qualquer pessoa pode mandar `!dica <texto>`, `!bug <texto>`, `!sugestao <texto>` ou `!comentario <texto>` (acentos também funcionam). O bot guarda tipo, texto, autor, data/hora e origem, e confirma com o número do relato. Os relatos ficam em `data/relatos.json`, arquivo de runtime preservado nas atualizações.
+
+Só a **Mônica** 👑 e os líderes nomeados veem e gerenciam: `!relatos` lista os abertos, `!relatos todos` lista tudo, `!relatos resolvidos` lista os resolvidos, `!relato <número>` abre o detalhe e `!resolver relato <número>` marca como resolvido.
 
 ## Música e vídeo
 
@@ -108,6 +116,7 @@ fenix-bot/
 │   ├── almahero.js     # pontos de quem ajuda outros players
 │   ├── perfil.js       # fichas (até 5), /perfil, /atualizar perfil e bônus diário
 │   ├── conversa.js     # modo conversa 💬: responde quando chamam "fênix?." via Gemini gratuito
+│   ├── relatos.js      # dicas, bugs, sugestões e comentários (runtime em data/relatos.json)
 │   └── login.js        # login sem QR: código de pareamento (um celular só)
 └── data/               # conteúdo em JSON, fácil de ampliar
     ├── profissoes.json
@@ -145,7 +154,7 @@ Os pontos do bot se chamam **kamenis** 🪙 — valem pros desafios, pros jogos,
 
 Sem ninguém configurado, o bot recusa aprovar qualquer coisa e o `/aprovacoes` pede a configuração. Quem não é líder recebe recusa educada.
 
-**Cargo de LÍDER SUPREMO 👑:** o campo `"liderSupremo"` de `data/config.json` (já preenchido com o número do Hikary) tem **acesso a tudo**: tudo que o líder pode (`/aprovacoes`, aprovar/recusar) **e** tudo que ADM de grupo pode (`/jogos on/off`, `/conversa on/off`), em **qualquer grupo, mesmo sem ser ADM dele**. O `/perfil` dele mostra o cargo. O bot reconhece o número com ou sem o 9 depois do DDD (`556992655740` = `5569992655740`). Limitação: se o WhatsApp entregar só o LID (identificador interno, sem o número de telefone) e o Baileys não entregar o número alternativo, o bot não tem como reconhecer o cargo naquela mensagem — nesse caso, mandar de novo costuma resolver.
+**Cargo de MÔNICA 👑:** o campo `"liderSupremo"` de `data/config.json` (já preenchido com o número do Hikary) tem **acesso a tudo**: tudo que o líder pode (`/aprovacoes`, aprovar/recusar) **e** tudo que ADM de grupo pode (`/jogos on/off`, `/conversa on/off`), em **qualquer grupo, mesmo sem ser ADM dele**. O `/perfil` dele mostra o cargo. O bot reconhece o número com ou sem o 9 depois do DDD (`556992655740` = `5569992655740`). Limitação: se o WhatsApp entregar só o LID (identificador interno, sem o número de telefone) e o Baileys não entregar o número alternativo, o bot não tem como reconhecer o cargo naquela mensagem — nesse caso, mandar de novo costuma resolver.
 
 **Editar prêmios e desafios:** prêmios em `data/premios.json` (troca nome/preço em kamenis pelos que tu vai entregar de verdade); desafios em `data/desafios.json` (pool por faixa, respeitando a regra de ouro). Estado/histórico fica em `data/desafios-estado.json`, criado sozinho.
 

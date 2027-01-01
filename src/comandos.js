@@ -21,6 +21,7 @@ const { tratarDesafios } = require('./desafios');
 const { tratarAlmaHero } = require('./almahero');
 const { tratarPerfil } = require('./perfil');
 const { tratarConversa } = require('./conversa');
+const relatos = require('./relatos');
 
 const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
 
@@ -71,6 +72,9 @@ A diferença pro bot: aqui tu navega, filtra por nível, favorita e marca o que 
 
 🌷 *CONVERSA*
 *!menuconversa*
+
+📝 *DICAS E BUGS*
+*!menurelatos*
 
 🌼 *MECÂNICAS DOFUS*
 *!menumecanicas*
@@ -176,6 +180,22 @@ _!almahero top_
 *!conversa off*
 _como consigo asas de scarafolhas fênix?._
 *🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
+  menurelatos: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
+📝 *DICAS E BUGS*
+*!dica*
+_!dica tua dica pro Guia ou pro bot_
+
+*!bug*
+_!bug o que deu errado e onde_
+
+*!sugestao*
+_!sugestao tua ideia_
+
+*!comentario*
+_!comentario o que tu achou_
+
+_A Mônica e os líderes recebem e organizam os relatos._
+*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*`,
   menumecanicas: `*🌺ᬽ     •ᯏꪶ⳹  🐦‍🔥  ⳼ꫂᯟ•     🌺ᬽ*
 🌷 *MECÂNICAS DOFUS*
 *!bonusexp*
@@ -226,6 +246,15 @@ _!video link do vídeo_
 🌷 *LÍDER*
 *!aprovacoes*
 _!aprovacoes_
+
+*!relatos*
+_!relatos todos_
+
+*!relato*
+_!relato 1_
+
+*!resolver relato*
+_!resolver relato 1_
 
 *!lider*
 _!lider @pessoa_
@@ -279,6 +308,8 @@ const AJUDA = `ℹ️ *Como usar*
 • !ajudou @amigo masmorra — registra quem te ajudou (líder aprova e credita AlmaHero 🤝)
 • !almahero / !almahero tabela / !almahero top — saldo, valores e ranking de ajuda
 • !aprovacoes — (só líder 👑) lista única de entregas, resgates e ajudas pendentes, com o comando de aprovar/recusar de cada um
+• !dica <texto> / !bug <texto> / !sugestao <texto> / !comentario <texto> — manda um relato pra Mônica e pros líderes; o bot confirma com o número dele
+• !relatos / !relato <número> / !resolver relato <número> — (só a Mônica 👑 e líderes) lista, abre e resolve relatos
 • !registrar nome_classe_lvl — cria uma ficha de personagem (até 5 por pessoa; ex.: !registrar Hikary-Chan_osamodas_185)
 • !personagens — lista tuas fichas; !principal <número> escolhe o principal ⭐; !apagar personagem <número> apaga uma (pede confirmação)
 • !atualizar perfil — atualização do dia guiada, pergunta em sequência: subiu de nível? trocou de set? quantas kamas você tem? (opcional) fez o Almanax? (pular pula; no fim +10 kamenis 🪙 uma vez por dia e resumo). Atalhos: !atualizar perfil <número> <novo_nível>, !kamas <número> <quantidade> (50k, 1.5kk, 2.314.041), !set <número> <nome do set>
@@ -495,6 +526,13 @@ Reunir no WhatsApp tudo o que um jogador de Dofus Touch precisa consultar no dia
 *💬 Conversa*
 • *!conversa on* — a Fênix responde mensagens terminadas em "fênix?."
 
+*📝 Dicas e bugs*
+• *!dica <texto>* — manda uma dica
+• *!bug <texto>* — relata um erro do Guia ou do bot
+• *!sugestao <texto>* — manda uma ideia
+• *!comentario <texto>* — deixa um comentário
+• *!relatos* — a Mônica e os líderes veem e organizam tudo
+
 *🎵 Mídia*
 • *!musica <nome>* — baixa MP3
 • *!video <link>* — baixa vídeo
@@ -555,6 +593,46 @@ async function responder(texto, ctx) {
     case 'menudesafios': return SUBMENUS.menudesafios;
     case 'menualmahero': return SUBMENUS.menualmahero;
     case 'menuconversa': return SUBMENUS.menuconversa;
+    case 'menurelatos': return SUBMENUS.menurelatos;
+    case 'dica': case 'bug': case 'sugestao': case 'comentario': {
+      const tipo = relatos.TIPOS[cmd];
+      if (!resto.trim()) {
+        return 'Uso: *!' + cmd + ' <texto>* — ex.: !' + cmd + ' conta aqui o que aconteceu.';
+      }
+      const relato = relatos.criarRelato(cmd, resto, ctx);
+      if (relato && relato.erro === 'texto-longo') {
+        return '📝 Esse relato ficou grande demais. Resume em até *' + relato.limite + ' caracteres* e manda de novo.';
+      }
+      return '✅ Recebido! ' + tipo.emoji + ' *' + tipo.rotulo + ' #' + relato.numero +
+        '* guardada pra Mônica e pros líderes. Obrigado! 🐦‍🔥';
+    }
+    case 'relatos': {
+      if (!relatos.podeGerenciar(ctx)) return '🔒 Só a *Mônica* 👑 e os líderes podem ver os relatos.';
+      const arg = norm(resto);
+      const filtro = arg === 'todos' || arg === 'todas'
+        ? 'todos'
+        : arg === 'resolvidos' || arg === 'resolvidas'
+          ? 'resolvidos'
+          : 'abertos';
+      return relatos.formatarLista(relatos.listarRelatos(filtro), filtro);
+    }
+    case 'relato': {
+      if (!relatos.podeGerenciar(ctx)) return '🔒 Só a *Mônica* 👑 e os líderes podem ver os relatos.';
+      const numero = parseInt(resto, 10);
+      if (!numero) return 'Uso: *!relato <número>* — ex.: !relato 1';
+      const relato = relatos.obterRelato(numero);
+      return relato ? relatos.formatarDetalhe(relato) : '📝 Não achei o relato *#' + numero + '*. Lista: *!relatos todos*';
+    }
+    case 'resolver': {
+      if (!relatos.podeGerenciar(ctx)) return '🔒 Só a *Mônica* 👑 e os líderes podem resolver relatos.';
+      const numero = parseInt(norm(resto).replace(/^relato\s+/, ''), 10);
+      if (!numero) return 'Uso: *!resolver relato <número>* — ex.: !resolver relato 1';
+      const resultado = relatos.resolverRelato(numero, ctx);
+      if (!resultado) return '📝 Não achei o relato *#' + numero + '*. Lista: *!relatos todos*';
+      if (resultado.jaResolvido) return '✅ O relato *#' + numero + '* já estava resolvido.';
+      const tipo = relatos.TIPOS[resultado.relato.tipo];
+      return '✅ Pronto! ' + tipo.emoji + ' *' + tipo.rotulo + ' #' + numero + '* marcada como resolvida.';
+    }
     case 'menumecanicas': case 'mecanicas': return SUBMENUS.menumecanicas;
     case 'bonusexp': case 'bonusxp': return BONUSEXP;
     case 'prospeccao': case 'trava-fuga': case 'resistencias': case 'pa-pm':

@@ -52,7 +52,7 @@ function ehLiderSupremo(ctxOuId) {
   const lid = digitos(c.liderSupremoLid);
   return Boolean(lid) && idsDe(ctxOuId).some((id) => digitos(String(id).split('@')[0]) === lid);
 }
-const LIDERES_PATH = path.join(__dirname, '..', 'data', 'lideres.json');
+const LIDERES_PATH = process.env.FENIX_LIDERES || path.join(__dirname, '..', 'data', 'lideres.json');
 function lideresNomeados() {
   try { const l = JSON.parse(fs.readFileSync(LIDERES_PATH, 'utf8')); return Array.isArray(l) ? l : []; }
   catch (e) { return []; }
